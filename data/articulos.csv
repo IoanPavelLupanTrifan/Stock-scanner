@@ -1,0 +1,1501 @@
+﻿codigo_ean;nombre;marca;categoria;proveedor;unidad;precio_coste;precio_venta;iva;stock;stock_minimo;fecha_caducidad;ubicacion
+2000001000007;Nata para cocinar 1 L;El Molino;Lácteos;Lácteos del Norte;ud;3.17;3.77;4;55;27;2027-01-27;P01-E1
+2000001000373;Suavizante pack 2;Valdeoro;Limpieza;Higiénicos Levante;ud;4.53;6.21;21;161;17;;P09-E2
+2000001000748;Croquetas 300 g;Brisa;Congelados;Frío Pirineos;ud;7.32;10.99;10;39;8;2027-12-07;P07-E2
+2000001001110;Guisantes 600 g;Valdeoro;Congelados;Frío Pirineos;ud;4.74;7.28;10;95;6;2028-03-23;P07-E6
+2000001001486;Sardinas en tomate 80 g;El Molino;Conservas;Conservas Cantábrico;ud;2.14;3.18;10;65;16;2030-09-24;P03-E7
+2000001001851;Patata granel;Doña Pilar;Frutas y verduras;Huerta del Jalón;kg;4.16;5.60;4;180;21;2027-01-10;P05-E7
+2000001002223;Lomo de cerdo bandeja 300 g;Valdeoro;Carnes;Cárnicas Moncayo;kg;16.23;27.02;10;78;14;2027-01-10;P06-E7
+2000001002599;Queso fresco 200 g;Valdeoro;Lácteos;Lácteos del Norte;ud;4.21;5.44;4;15;20;2027-01-30;P01-E4
+2000001002964;Pan integral 250 g;Campo Claro;Panadería;Panificadora Aragonesa;ud;3.10;4.41;10;77;26;2027-02-11;P04-E1
+;;;;;;;;;;;;
+2000001003701;Espaguetis 2 kg;Mi Despensa;Despensa;Alimentación Ibérica;ud;3.61;5.21;10;109;22;2027-07-28;P08-E2
+2000001004074;Lentejas 1 kg;Valdeoro;Despensa;Alimentación Ibérica;ud;1.52;2.11;10;191;5;2028-02-15;P08-E4
+2000001004449;Cebolla malla 2 kg;Brisa;Frutas y verduras;Huerta del Jalón;kg;4.19;7.07;4;79;11;2027.05.10;P05-E3
+2000001004814;Cerveza rubia 2 L;Campo Claro;Bebidas;Distribuciones Ebro;ud;1.24;1.70;21;5;21;2027-08-18;P02-E5
+2000001005187;Chuletas de cordero bandeja 1 kg;Brisa;Carnes;Cárnicas Moncayo;kg;17.53;23.14;10;123;5;2027-01-04;P06-E6
+2000001005552;Espárragos blancos 80 g;Sierra Azul;Conservas;Conservas Cantábrico;ud;3.36;5.45;10;151;22;2030-05-24;P03-E6
+2000001005929;Menestra 300 g;Campo Claro;Congelados;Frío Pirineos;ud;4.84;7.51;10;183;7;2028-01-13;P07-E5
+2000001006290;Pera extra;Sierra Azul;Frutas y verduras;Huerta del Jalón;kg;2.12;2.78;4;180;6;2027-01-21;P05-E1
+2000001006665;Pera malla 2 kg;Brisa;Frutas y verduras;Huerta del Jalón;kg;4.00;4.71;4;2;25;2027-01-18;P05-E6
+2000001007037;Espárragos blancos 200 g;Brisa;Conservas;Conservas Cantábrico;ud;1.34;1.63;10;63;20;2030-05-10;P03-E3
+2000001007402;Desodorante 300 ml;El Molino;Higiene;Higiénicos Levante;ud;4.17;6.54;21;171;13;;P10-E3
+2000001007778;Queso fresco 1 L;Mi Despensa;Lácteos;Lácteos del Norte;ud;3.54;5.16;4;190;19;2027-01-11;P01-E6
+2000001008140;Naranja bandeja 500 g;La Ribera;Frutas y verduras;Huerta del Jalón;kg;1.35;1.73;4;11;30;2027-01-07;P05-E3
+2000001008515;Menestra 600 g;La Ribera;Congelados;Frío Pirineos;ud;8.41;12.73;10;63;14;2028-05-20;P07-E7
+2000001008881;Galletas María 500 g;Sierra Azul;Despensa;Alimentación Ibérica;ud;6.58;8.93;10;86;22;2028-11-24;P08-E7
+2000001009253;Cerveza tostada 33 cl;Mi Despensa;Lacteoss;Distribuciones Ebro;ud;4.91;6.76;21;16;11;2027-06-29;P02-E6
+2000001009628;Tomate extra;Valdeoro;Frutas y verduras;Huerta del Jalón;kg;1.64;2.38;4;-9;19;2027-01-08;P05-E5
+2000001009994;Menestra 300 g;Doña Pilar;Congelados;Frío Pirineos;ud;1.64;2.09;10;101;6;2028-06-21;P07-E3
+2000001010365;Magdalenas 450 g;Valdeoro;Panadería;Panificadora Aragonesa;ud;2.39;3.73;10;66;17;2027-02-05;P04-E1
+2000001010730;Yogur natural 1 L;Sierra Azul;Lácteos;Lácteos del Norte;ud;1.88;2.71;4;191;9;2027-05-09;P01-E8
+2000001011102;Pizza de jamón 450 g;Doña Pilar;Congelados;Frío Pirineos;ud;1.45;1.72;10;167;17;2028-05-06;P07-E8
+2000001011478;Pan integral pack 6;Mi Despensa;Panadería;Panificadora Aragonesa;ud;3.82;4.94;10;109;11;2027-02-07;P04-E5
+2000001011843;Lavavajillas 750 ml;Valdeoro;Limpieza;Higiénicos Levante;ud;8.96;11.54;21;78;22;;P09-E7
+2000001012215;Bolsas de basura 500 ml;Mi Despensa;Limpieza;Higiénicos Levante;ud;3.87;4.62;21;19;20;;P09-E4
+2000001012581;Cerveza rubia 1 L;Sierra Azul;Bebidas;Distribuciones Ebro;ud;3.70;5.75;21;33;21;2028-06-02;P02-E8
+2000001012956;Bebida isotónica 1,5 L;Doña Pilar;Bebidas;Distribuciones Ebro;ud;0.58;0.83;21;101;16;2027-04-04;P02-E7
+2000001013328;Carne picada mixta al corte;Valdeoro;Carnes;Cárnicas Moncayo;kg;12.50;20.88;10;119;20;2027-01-17;P06-E6
+2000001013694;Patata malla 1 kg;La Ribera;Frutas y verduras;Huerta del Jalón;kg;1.46;2.45;4;178;23;2027-01-26;P05-E8
+2000001014066;Yogur natural 1 L;La Ribera;Lácteos;Lácteos del Norte;ud;3.50;5.02;4;153;18;2027-04-04;P01-E3
+2000001014431;Manzana malla 1 kg;Campo Claro;Frutas y verduras;Huerta del Jalón;kg;1.70;2.68;4;29;15;2027-01-09;P05-E1
+2000001014806;Papel higiénico pack 12;Doña Pilar;Higiene;Higiénicos Levante;ud;2.16;2.64;21;123;16;;P10-E6
+2000001015179;Refresco de limón 1,5 L;Sierra Azul;Bebidas;Distribuciones Ebro;ud;0.63;0.75;21;36;22;2028-10-15;P02-E8
+2000001015544;Cerveza rubia 2 L;Doña Pilar;Bebidas;Distribuciones Ebro;ud;4.32;6.70;21;61;29;2028-05-09;P02-E1
+2000001015919;Arroz redondo pack 3;Valdeoro;Despensa;Alimentación Ibérica;ud;2.10;2.80;10;34;22;2029-01-19;P08-E5
+2000001016282;Refresco de limón pack 6;Doña Pilar;Bebidas;Distribuciones Ebro;ud;2.20;2.69;21;195;7;2027-06-28;P02-E2
+2000001016657;Patata bandeja 500 g;Sierra Azul;Frutas y verduras;Huerta del Jalón;kg;3.33;4.80;4;13;9;2027-01-21;P05-E8
+2000001017026;Detergente líquido 500 ml;Mi Despensa;Limpieza;Higiénicos Levante;ud;1.23;2.10;21;1;25;;P09-E8
+2000001017395;Cebolla granel;Brisa;Frutas y verduras;Huerta del Jalón;kg;1.02;1.72;4;98;20;2027-01-18;P05-E8
+2000001017760;Refresco de limón 33 cl;Sierra Azul;Bebidas;Distribuciones Ebro;ud;3.21;4.62;21;76;22;2027-04-17;P02-E4
+2000001018132;Pasta de dientes 750 ml;Doña Pilar;Higiene;Higiénicos Levante;ud;6.68;8.61;21;69;7;;P10-E4
+2000001018507;Pera extra;La Ribera;Frutas y verduras;Huerta del Jalón;kg;1.53;2.53;4;82;22;2027-01-09;P05-E6
+2000001018873;Tostadas 450 g;Valdeoro;Panadería;Panificadora Aragonesa;ud;2.82;3.33;10;119;28;2027-02-15;P04-E3
+2000001019245;Detergente líquido 500 ml;Valdeoro;Limpieza;Higiénicos Levante;ud;7.49;9.09;21;165;30;;P09-E4
+2000001019610;Lentejas pack 3;La Ribera;Despensa;Alimentación Ibérica;ud;2.79;4.47;10;156;29;2029-01-03;P08-E3
+2000001019986;Macarrones 2 kg;Sierra Azul;Despensa;Alimentación Ibérica;ud;5.09;8.38;10;40;6;2028-11-01;P08-E7
+2000001020357;Manzana granel;La Ribera;Frutas y verduras;Huerta del Jalón;kg;4.91;8.35;4;59;16;2027-01-11;P05-E1
+2000001020722;Desodorante 75 ml;El Molino;Higiene;Higiénicos Levante;ud;4.44;6.88;21;28;8;;P10-E3
+2000001021095;Pera malla 2 kg;Campo Claro;Frutas y verduras;Huerta del Jalón;kg;0.89;1.52;4;6;12;2027-01-18;P05-E5
+2000001021460;Espárragos blancos 400 g;Sierra Azul;Conservas;Conservas Cantábrico;ud;4.64;7.21;10;61;21;2030-07-29;P03-E4
+2000001021835;Lomo de cerdo pack familiar;Campo Claro;Carnes;Cárnicas Moncayo;kg;15.49;21.95;10;20;30;2027-01-15;P06-E4
+2000001022207;Helado de vainilla 600 g;Brisa;Congelados;Frío Pirineos;ud;2.56;3.52;10;126;5;2027-09-15;P07-E2
+2000001022573;Tónica 1,5 L;El Molino;Bebidas;Distribuciones Ebro;ud;0.95;1.51;21;165;10;2027-12-06;P02-E2
+2000001022948;Espárragos blancos pack 3;Brisa;Conservas;Conservas Cantábrico;ud;5.58;8.69;10;164;13;2028-08-01;P03-E7
+2000001023310;Pera malla 2 kg;El Molino;Frutas y verduras;Huerta del Jalón;kg;1.81;3.03;4;;7;2027-01-11;P05-E2
+2000001023686;Helado de vainilla 1 kg;Mi Despensa;Congelados;Frío Pirineos;ud;6.10;7.72;10;149;24;2028-01-12;P07-E5
+2000001024058;Refresco de limón 2 L;Sierra Azul;Bebidas;Distribuciones Ebro;ud;3.59;4.67;21;182;24;2028-10-22;P02-E4
+2000001024423;Cerveza rubia 1 L;Mi Despensa;Bebidas;Distribuciones Ebro;ud;0.45;0.69;21;126;27;2028-07-08;P02-E7
+2000001024799;Lejía pack 2;Campo Claro;Limpieza;Higiénicos Levante;ud;1.64;2.57;21;165;10;;P09-E6
+2000001025161;Pera bandeja 500 g;Valdeoro;Frutas y verduras;Huerta del Jalón;kg;3.29;3.94;4;101;18;2027-01-15;P05-E6
+2000001025536;Zanahoria malla 1 kg;Valdeoro;Frutas y verduras;Huerta del Jalón;kg;4.33;6.66;4;199;24;2027-01-06;P05-E7
+2000001025901;Pechuga de pollo bandeja 300 g;Brisa;Carnes;Cárnicas Moncayo;kg;10.39;14.88;10;86;22;2027-01-12;P06-E1
+2000001026274;Queso fresco pack 6;El Molino;Lácteos;Lácteos del Norte;ud;4.69;7.58;4;19;9;2027-03-08;P01-E5
+2000001026649;Croquetas 450 g;Brisa;Congelados;Frío Pirineos;ud;6.49;8.66;10;158;9;2028-01-14;P07-E6
+2000001027011;Macarrones 500 g;Mi Despensa;Despensa;Alimentación Ibérica;ud;4.02;5.79;10;94;21;2028-12-26;P08-E8
+2000001027387;Croissants 600 g;La Ribera;Panadería;Panificadora Aragonesa;ud;1.89;2.93;10;18;14;2027-01-22;P04-E2
+2000001027752;Nata para cocinar 500 g;El Molino;Lácteos;Lácteos del Norte;ud;5.83;7.42;4;55;8;2027-02-16;P01-E1
+2000001028124;Pan integral 600 g;La Ribera;Panadería;Panificadora Aragonesa;ud;3.67;5.95;10;106;18;2027-02-27;P04-E5
+2000001028490;Merluza en filetes 1 kg;Doña Pilar;Congelados;Frío Pirineos;ud;1.17;1.43;10;182;5;2027-06-24;P07-E8
+2000001028865;Papel higiénico pack 4;Brisa;Higiene;Higiénicos Levante;ud;3.92;4.66;21;196;15;;P10-E7
+2000001029237;Bebida isotónica pack 6;Doña Pilar;Bebidas;Distribuciones Ebro;ud;1.97;2.31;21;66;6;2028-11-18;P02-E8
+2000001029602;Refresco de cola 1,5 L;Doña Pilar;Bebidas;Distribuciones Ebro;ud;5.08;7.85;21;132;15;2027-10-09;P02-E8
+2000001029978;Filetes de ternera al corte;El Molino;Carnes;Cárnicas Moncayo;kg;7.78;12.63;10;185;7;2027-01-06;P06-E7
+2000001030349;Carne picada mixta pack familiar;Valdeoro;Carnes;Cárnicas Moncayo;kg;3.98;5.13;10;121;27;2027-01-21;P06-E4
+2000001030714;Harina de trigo 250 g;Valdeoro;Despensa;Alimentación Ibérica;ud;2.68;3.75;10;110;5;2029-01-09;P08-E4
+2000001031087;Filetes de ternera bandeja 500 g;El Molino;Carnes;Cárnicas Moncayo;kg;14.29;21.38;10;142;16;2027-01-08;P06-E6
+2000001031452;Gel de ducha 750 ml;Mi Despensa;Higiene;Higiénicos Levante;ud;2.10;2.51;21;11;13;;P10-E1
+2000001031827;Cerveza tostada 1,5 L;Valdeoro;Bebidas;Distribuciones Ebro;ud;-0.81;1.38;21;183;14;2027-06-25;P02-E8
+2000001032190;Refresco de cola 50 cl;Campo Claro;Bebidas;Distribuciones Ebro;ud;1.10;1.71;21;90;21;2028-05-08;P02-E7
+2000001032565;Macarrones 500 g;Doña Pilar;Despensa;Alimentación Ibérica;ud;0.79;1.07;10;62;25;2029-03-23;P08-E1
+2000001032930;Espárragos blancos pack 3;Doña Pilar;Conservas;Conservas Cantábrico;ud;3.28;4.77;10;10;5;2028-05-02;P03-E1
+2000001033302;Bizcocho 450 g;La Ribera;Panadería;Panificadora Aragonesa;ud;0.95;1.22;10;164;22;2027-01-07;P04-E7
+2000001033678;Macarrones 500 g;Valdeoro;Despensa;Alimentación Ibérica;ud;4.40;7.32;10;65;7;2028-01-25;P08-E7
+2000001034040;Lentejas 1 kg;Campo Claro;Despensa;Alimentación Ibérica;ud;6.97;8.55;10;144;21;2027-12-10;P08-E5
+2000001034415;Cebolla granel;Sierra Azul;Frutas y verduras;Huerta del Jalón;kg;0.97;1.32;4;155;13;2027-01-25;P05-E4
+2000001034781;Bebida isotónica 33 cl;Campo Claro;Bebidas;Distribuciones Ebro;ud;1.64;2.22;21;155;22;2028-08-06;P02-E8
+2000001035153;Desodorante pack 12;Mi Despensa;Higiene;Higiénicos Levante;ud;4.38;5.26;21;108;25;;P10-E7
+2000001035528;Zanahoria bandeja 500 g;El Molino;Frutas y verduras;Huerta del Jalón;kg;1.77;2.98;4;85;8;2027-01-19;P05-E5
+2000001035894;Carne picada mixta bandeja 500 g;Doña Pilar;Carnes;Cárnicas Moncayo;kg;3.41;5.40;10;53;16;2027-01-14;P06-E7
+2000001036266;;Sierra Azul;Limpieza;Higiénicos Levante;ud;4.93;7.59;21;153;17;;P09-E5
+2000001036631;Lomo de cerdo pack familiar;Mi Despensa;Carnes;Cárnicas Moncayo;kg;14.64;21.96;10;31;6;2027-01-13;P06-E1
+2000001037003;Cebolla granel;Campo Claro;Frutas y verduras;Huerta del Jalón;kg;0.91;1.55;4;20;14;2027-01-10;P05-E3
+2000001037379;Pizza de jamón 1 kg;Sierra Azul;Congelados;Frío Pirineos;ud;7.01;8.82;10;166;12;2027-08-13;P07-E7
+2000001037744;Lejía 2 L;Doña Pilar;Limpieza;Higiénicos Levante;ud;6.99;11.59;21;65;9;;P09-E6
+2000001038116;Helado de vainilla 1 kg;Valdeoro;Congelados;Frío Pirineos;ud;6.40;7.76;10;193;30;2027-12-13;P07-E5
+2000001038482;Pizza de jamón 450 g;Mi Despensa;Congelados;Frío Pirineos;ud;3.64;4.97;10;141;10;2028-05-29;P07-E7;EXTRA
+2000001038857;Tostadas 600 g;Brisa;Panadería;Panificadora Aragonesa;ud;3.07;4.34;10;2;21;2027-01-04;P04-E1
+2000001039229;Pera ecológico;Sierra Azul;Frutas y verduras;Huerta del Jalón;kg;2.21;2.75;4;51;14;2027-01-18;P05-E4
+2000001039595;Zanahoria malla 2 kg;Valdeoro;Frutas y verduras;Huerta del Jalón;kg;2.01;2.68;4;150;23;2027-01-17;P05-E1
+2000001039960;Menestra 600 g;Campo Claro;Congelados;Frío Pirineos;ud;3.33;4.64;10;23;19;2028-05-20;P07-E1
+2000001040331;Cerveza tostada pack 6;Mi Despensa;Bebidas;Distribuciones Ebro;ud;3.78;5.96;21;51;30;2027-05-04;P02-E1
+2000001040706;Bebida isotónica pack 6;La Ribera;Bebidas;Distribuciones Ebro;ud;3.66;5.46;21;136;30;2028-06-17;P02-E4
+2000001041079;Bebida isotónica 50 cl;Mi Despensa;Bebidas;Distribuciones Ebro;ud;4.38;5.71;21;149;13;2028-10-12;P02-E7
+2000001041444;Limpiacristales pack 2;Campo Claro;Limpieza;Higiénicos Levante;ud;3.01;4.66;21;27;9;;P09-E7
+2000001041819;Pan de molde 250 g;Sierra Azul;Panadería;Panificadora Aragonesa;ud;1.05;1.62;10;5;7;2027-02-21;P04-E3
+2000001042182;Maíz dulce pack 3;Valdeoro;Conservas;Conservas Cantábrico;ud;1.72;2.89;10;181;8;2028-02-06;P03-E1
+2000001042557;Lejía 750 ml;El Molino;Limpieza;Higiénicos Levante;ud;8.91;15.13;21;114;23;;P09-E3
+2000001042922;Limpiacristales 750 ml;Campo Claro;Limpieza;Higiénicos Levante;ud;6.38;9.61;21;158;22;;P09-E7
+2000001043295;Cerveza tostada 2 L;Campo Claro;Bebidas;Distribuciones Ebro;ud;4.52;7.21;21;89;13;2028-05-08;P02-E8
+2000001043660;Croissants 350 g;Valdeoro;Panadería;Panificadora Aragonesa;ud;1.88;3.09;10;150;29;2027-01-24;P04-E8
+2000001044032;Gel de ducha 750 ml;Brisa;Higiene;Higiénicos Levante;ud;1.14;1.47;21;65;7;2027-13-01;P10-E7
+;Chuletas de cordero bandeja 500 g;Brisa;Carnes;Cárnicas Moncayo;kg;6.82;9.79;10;4;21;2027-01-21;P06-E5
+2000001044773;Macarrones pack 3;La Ribera;Despensa;Alimentación Ibérica;ud;7.07;8.35;10;131;9;2029-02-11;P08-E3
+2000001045145;Maíz dulce 200 g;El Molino;Conservas;Conservas Cantábrico;ud;2.03;3.17;10;2;13;2028-09-20;P03-E2
+2000001045510;Yogur natural pack 4;Doña Pilar;Lácteos;Lácteos del Norte;ud;1.98;2.73;4;184;18;2027-05-28;P01-E6
+20000AB045886;Longaniza bandeja 1 kg;Sierra Azul;Carnes;Cárnicas Moncayo;kg;15.39;21.70;10;156;30;2027-01-11;P06-E8
+2000001046258;Pan integral pack 6;Brisa;Panadería;Panificadora Aragonesa;ud;3.78;5.98;10;87;10;2027-02-01;P04-E2
+2000001046623;Pera extra;Campo Claro;Frutas y verduras;Huerta del Jalón;kg;3.10;3.83;4;96;27;2027-01-17;P05-E8
+2000001046999;Queso curado pack 4;Mi Despensa;Lácteos;Lácteos del Norte;ud;0.66;1.01;4;152;29;2027-03-08;P01-E1
+2000001047361;Bebida isotónica 1 L;Doña Pilar;Bebidas;Distribuciones Ebro;ud;1.72;2.56;21;127;9;2027-10-25;P02-E7
+2000001047736;Lomo de cerdo bandeja 1 kg;Sierra Azul;Carnes;Cárnicas Moncayo;kg;14.58;21.03;10;30;26;2027-01-18;P06-E3
+2000001048108;Limpiacristales pack 2;Brisa;Limpieza;Higiénicos Levante;ud;9.31;14.77;21;54;26;;P09-E8
+2000001048474;Jabón de manos 75 ml;Mi Despensa;Higiene;Higiénicos Levante;ud;8.66;10.28;21;0;22;;P10-E7
+2000001048849;Garbanzos cocidos pack 3;Doña Pilar;Conservas;Conservas Cantábrico;ud;4.41;6.78;10;12;21;2028-07-15;P03-E3
+2000001049211;Menestra 300 g;Brisa;Congelados;Frío Pirineos;ud;8.94;11.01;10;7;9;2027-05-07;P07-E6
+2000001049587;Cerveza rubia pack 6;Sierra Azul;Bebidas;Distribuciones Ebro;ud;2.43;3.04;21;54;29;2028-06-25;P02-E5
+2000001049952;Jabón de manos pack 12;Doña Pilar;Higiene;Higiénicos Levante;ud;7.48;9.81;21;195;11;;P10-E4
+2000001050323;Merluza en filetes 450 g;El Molino;Congelados;Frío Pirineos;ud;8.75;10.32;10;92;21;2027-11-26;P07-E4
+2000001050699;Desodorante 750 ml;El Molino;Higiene;Higiénicos Levante;ud;8.59;13.77;21;12;24;;P10-E8
+2000001051061;Queso curado 1 L;Doña Pilar;Lácteos;Lácteos del Norte;ud;5.86;7.51;4;144;18;2027-01-19;P01-E8
+2000001051436;Limpiacristales pack 2;Sierra Azul;Limpieza;Higiénicos Levante;ud;3.96;5.85;21;161;6;;P09-E1
+2000001051801;Chuletas de cordero al corte;Sierra Azul;Carnes;Cárnicas Moncayo;kg;11.10;13.28;10;84;12;2027-01-09;P06-E8
+2000001052174;Bolsas de basura 750 ml;Campo Claro;Limpieza;Higiénicos Levante;ud;2.88;4.74;21;35;19;;P09-E6
+2000001052549;Refresco de limón 1,5 L;Doña Pilar;Bebidas;Distribuciones Ebro;ud;4.84;7.64;21;162;12;2027-07-01;P02-E5
+2000001052914;Lejía 500 ml;Brisa;Limpieza;Higiénicos Levante;ud;2.72;3.37;21;119;25;;P09-E1
+2000001053287;Garbanzos cocidos 80 g;Sierra Azul;Conservas;Conservas Cantábrico;ud;2.86;4.14;10;17;24;2029-08-19;P03-E2
+2000001053652;Lavavajillas 1 L;Brisa;Limpieza;Higiénicos Levante;ud;4.07;5.39;21;42;9;;P09-E1
+2000001054024;Galletas María 500 g;Doña Pilar;Despensa;Alimentación Ibérica;ud;5.73;6.79;10;72;21;2029-05-17;P08-E2
+2000001054390;Café molido 2 kg;Doña Pilar;Despensa;Alimentación Ibérica;ud;6.77;9.51;10;174;5;2028-09-28;P08-E1
+2000001054765;Lejía 750 ml;La Ribera;Limpieza;Higiénicos Levante;ud;1.15;1.54;21;141
+2000001055137;Limpiacristales 2 L;La Ribera;Limpieza;Higiénicos Levante;ud;6.50;10.84;21;59;17;;P09-E6
+2000001055502;Garbanzos cocidos 80 g;Valdeoro;Conservas;Conservas Cantábrico;ud;4.18;5.99;10;58;7;2028-11-25;P03-E8
+2000001055878;Patata extra;Brisa;Frutas y verduras;Huerta del Jalón;kg;4.03;6.26;4;40;18;2027-01-08;P05-E1
+2000001056240;Patata malla 2 kg;Mi Despensa;Frutas y verduras;Huerta del Jalón;kg;1.95;2.98;4;59;24;2027-01-05;P05-E4
+2000001056615;Lentejas 2 kg;Sierra Azul;Despensa;Alimentación Ibérica;ud;6.32;9.77;10;80;21;2027-09-03;P08-E1
+2000001056981;Croissants 450 g;Doña Pilar;Panadería;Panificadora Aragonesa;ud;1.17;1.86;10;6;9;2027-02-03;P04-E6
+2000001057353;Lomo de cerdo bandeja 500 g;Valdeoro;Carnes;Cárnicas Moncayo;kg;11.33;17.07;10;103;14;2027-01-18;P06-E6
+2000001057728;;Campo Claro;Frutas y verduras;Huerta del Jalón;kg;2.54;4.26;4;98;20;2027-01-19;P05-E5
+2000001058091;Pasta de dientes pack 12;Mi Despensa;Higiene;Higiénicos Levante;ud;7.46;9.20;21;165;29;;P10-E4
+2000001058466;Refresco de cola 50 cl;Brisa;Bebidas;Distribuciones Ebro;caja;4.34;5.45;21;174;25;2027-07-02;P02-E4
+2000001058831;Manzana bandeja 500 g;El Molino;Frutas y verduras;Huerta del Jalón;kg;4.32;6.29;4;24;11;2027-01-21;P05-E8
+2000001059203;Tostadas 250 g;Valdeoro;Panadería;Panificadora Aragonesa;ud;2.52;4.21;10;174;22;2027-01-17;P04-E8
+2000001059579;Refresco de limón pack 6;Brisa;Bebidas;Distribuciones Ebro;ud;0.62;0.83;21;90;6;2028-06-09;P02-E5
+2000001059944;Galletas María 250 g;Brisa;Despensa;Alimentación Ibérica;ud;1.24;12€;10;64;14;2028-04-10;P08-E2
+2000001060315;Nata para cocinar 1 L;Campo Claro;Lácteos;Lácteos del Norte;ud;2.14;3.38;4;0;12;2027-03-24;P01-E5
+2000001060681;Refresco de cola 33 cl;Mi Despensa;Bebidas;Distribuciones Ebro;ud;4.49;5.83;21;44;20;2028-08-06;P02-E5
+2000001061053;Refresco de cola 2 L;El Molino;Bebidas;Distribuciones Ebro;ud;4.44;7.02;21;22;21;2027-08-24;P02-E5
+2000001061428;Desodorante 750 ml;Doña Pilar;Higiene;Higiénicos Levante;ud;8.52;10.56;21;75;17;;P10-E3
+2000001061794;Refresco de limón 33 cl;Brisa;Bebidas;Distribuciones Ebro;ud;3.72;5.22;21;185;14;2027.05.10;P02-E6
+2000001062166;Cerveza tostada pack 6;Valdeoro;Bebidas;Distribuciones Ebro;ud;0.52;0.78;21;168;11;2027-12-08;P02-E8
+2000001062531;Nata para cocinar pack 4;El Molino;Lácteos;Lácteos del Norte;ud;5.11;6.64;4;23;30;2027-01-16;P01-E5
+2000001062906;Queso fresco 500 g;La Ribera;Lácteos;Lácteos del Norte;ud;0.79;1.06;4;116;28;2027-05-08;P01-E2
+2000001063279;Croissants 350 g;Sierra Azul;Panadería;Panificadora Aragonesa;ud;1.39;2.06;10;46;23;2027-01-29;P04-E2
+2000001063644;Bolsas de basura 750 ml;El Molino;Limpieza;Higiénicos Levante;ud;6.08;9.53;21;193;19;;P09-E6
+2000001064016;Garbanzos cocidos 800 g;Mi Despensa;Conservas;Conservas Cantábrico;ud;0.92;1.52;10;26;17;2029-09-06;P03-E7
+2000001064382;Magdalenas 350 g;Valdeoro;Panadería;Panificadora Aragonesa;ud;3.90;6.01;10;143;7;2027-02-04;P04-E6
+2000001064757;Naranja bandeja 500 g;Valdeoro;Frutas y verduras;Huerta del Jalón;kg;3.98;5.96;4;54;29;2027-01-20;P05-E5
+2000001065129;Refresco de limón 1,5 L;Brisa;Bebidas;Distribuciones Ebro;ud;0.43;0.52;21;158;18;2027-12-12;P02-E4
+2000001065495;Menestra pack 2;El Molino;Congelados;Frío Pirineos;ud;6.06;7.90;10;0;28;2027-07-29;P07-E1
+2000001065860;Chuletas de cordero al corte Chuletas de cordero al corte Chuletas de cordero al corte Chuletas de cordero al corte Chuletas de cordero al corte Chuletas de cordero al corte Chuletas de cordero al corte Chuletas de cordero al corte Chuletas de cordero al corte Chuletas de cordero al corte Chuletas de cordero al corte Chuletas de cordero al corte Chuletas de cordero al corte Chuletas de cordero al corte Chuletas de cordero al corte ;La Ribera;Carnes;Cárnicas Moncayo;kg;12.78;18.78;10;10;10;2027-01-07;P06-E2
+2000001066232;Merluza en filetes 1 kg;Sierra Azul;Congelados;Frío Pirineos;ud;2.04;2.82;10;12;19;2027-10-30;P07-E6
+2000001066607;Nata para cocinar pack 4;Doña Pilar;Lácteos;Lácteos del Norte;ud;0.61;0.99;4;193;18;2027-06-08;P01-E5
+2000001066973;Zanahoria ecológico;El Molino;Frutas y verduras;Huerta del Jalón;kg;1.50;2.19;4;25;18;2027-01-16;P05-E7
+2000001067345;Refresco de cola 1,5 L;Valdeoro;Bebidas;Distribuciones Ebro;ud;3.11;5.10;21;18;29;2027-09-13;P02-E7
+2000001067710;Cerveza rubia 2 L;Brisa;Bebidas;Distribuciones Ebro;ud;0.97;1.62;21;146;5;2028-04-09;P02-E2
+2000001068083;Sardinas en tomate pack 3;Campo Claro;Conservas;Conservas Cantábrico;ud;3.65;5.13;10;65;19;2030-09-13;P03-E2
+2000001068458;Pan de molde pack 6;Brisa;Panadería;Panificadora Aragonesa;ud;2.25;2.97;10;19;22;2027-02-25;P04-E6
+2000001068823;Pera malla 1 kg;La Ribera;Frutas y verduras;Huerta del Jalón;kg;4.87;7.66;4;121;8;2027-01-15;P05-E8
+2000001069196;Sardinas en tomate 200 g;Valdeoro;Conservas;Conservas Cantábrico;ud;6.35;9.69;10;46;27;2028-08-08;P03-E7
+2000001069561;Pechuga de pollo al corte;Brisa;Carnes;Cárnicas Moncayo;kg;3.77;5.31;10;174;27;2027-01-18;P06-E5
+2000001069936;Galletas María 250 g;Valdeoro;Despensa;Alimentación Ibérica;ud;5.38;7.80;10;50;5;2027-12-09;P08-E8
+2000001070307;Cerveza rubia 2 L;El Molino;Bebidas;Distribuciones Ebro;ud;4.27;5.04;21;59;6;2027-05-11;P02-E5
+2000001070673;Tónica 1,5 L;La Ribera;Bebidas;Distribuciones Ebro;ud;5.37;7.18;21;173;9;2028-06-14;P02-E3
+2000001071045;Chuletas de cordero pack familiar;Brisa;Carnes;Cárnicas Moncayo;kg;16.68;20.57;10;121;15;2027-01-07;P06-E7
+2000001071410;Naranja malla 2 kg;Doña Pilar;Frutas y verduras;Huerta del Jalón;kg;2.05;3.08;4;116;30;2027-01-06;P05-E2
+2000001071786;Papel higiénico 300 ml;Doña Pilar;Higiene;Higiénicos Levante;ud;8.20;11.63;21;28;13;;P10-E5
+2000001072158;Lomo de cerdo al corte;Campo Claro;Carnes;Cárnicas Moncayo;kg;15.86;25.22;10;120;26;2027-01-07;P06-E4
+2000001072523;Manzana granel;Brisa;Frutas y verduras;Huerta del Jalón;kg;1.49;1.94;4;72;24;2027-01-11;P05-E7
+2000001072899;Longaniza bandeja 300 g;Doña Pilar;Carnes;Cárnicas Moncayo;kg;3.59;4.89;10;23;10;2027-01-20;P06-E4
+2000001073261;Lavavajillas 2 L;El Molino;Limpieza;Higiénicos Levante;ud;2.53;3.18;21;93;23;;P09-E4
+2000001073636;Tomate bandeja 500 g;El Molino;Frutas y verduras;Huerta del Jalón;kg;4.50;7.65;4;101;22;2027-01-24;P05-E6
+2000001074008;Helado de vainilla 450 g;La Ribera;Congelados;Frío Pirineos;ud;4.14;6.41;10;186;14;2028-05-31;P07-E7
+2000001074379;Papel higiénico 300 ml;Sierra Azul;Higiene;Higiénicos Levante;ud;7.06;10.65;21;155;21;;P10-E1
+2000001074749;Longaniza pack familiar;Doña Pilar;Carnes;Cárnicas Moncayo;kg;8.08;11.30;10;73;18;2027-01-20;P06-E8
+2000001075111;Espárragos blancos pack 3;Campo Claro;Conservas;Conservas Cantábrico;ud;5.19;6.02;10;16;18;2026-01-18;P03-E1
+2000001075487;Lejía 1 L Lejía 1 L Lejía 1 L Lejía 1 L Lejía 1 L Lejía 1 L Lejía 1 L Lejía 1 L Lejía 1 L Lejía 1 L Lejía 1 L Lejía 1 L Lejía 1 L Lejía 1 L Lejía 1 L ;El Molino;Limpieza;Higiénicos Levante;ud;2.45;2.98;21;98;23;;P09-E3
+2000001075852;Croquetas 1 kg;Mi Despensa;Congelados;Frío Pirineos;ud;5.78;9.54;10;133;24;2028-02-19;P07-E3
+2000001076224;Lomo de cerdo al corte;La Ribera;Carnes;Cárnicas Moncayo;kg;10.54;16.39;10;176;11;2027-01-11;P06-E4
+2000001076590;Lentejas 2 kg;La Ribera;Despensa;Alimentación Ibérica;ud;1.15;1.34;10;189;7;2028-02-09;P08-E3
+2000001076965;Café molido pack 3;Valdeoro;Despensa;Alimentación Ibérica;ud;6.80;8.36;10;6;23;2027-07-13;P08-E3
+2000001077337;Arroz redondo 1 kg;Doña Pilar;Despensa;Alimentación Ibérica;ud;3.91;4.89;10;;9;2028-05-03;P08-E5
+2000001077702;Croquetas pack 2;Doña Pilar;Congelados;Frío Pirineos;ud;1.47;1.85;10;120;5;2027-12-21;P07-E5
+2000001078075;Cerveza tostada 33 cl;El Molino;Bebidas;Distribuciones Ebro;ud;3.97;5.18;21;195;25;2028-06-13;P02-E4
+2000001078440;Pan integral 350 g;Brisa;Panadería;Panificadora Aragonesa;ud;3.98;6.60;10;7;6;2027-02-20;P04-E2
+2000001078815;Espárragos blancos 80 g;Campo Claro;Conservas;Conservas Cantábrico;ud;1.69;2.59;10;64;18;2028-10-10;P03-E7
+2000001079188;Leche entera pack 6;Mi Despensa;Lácteos;Lácteos del Norte;ud;5.71;9.06;4;120;25;2027-02-05;P01-E3
+2000001079553;Arroz redondo pack 3;Sierra Azul;Despensa;Alimentación Ibérica;ud;0.80;1.36;10;55;5;2029-03-31;P08-E6
+2000001079928;Lejía pack 2;La Ribera;Limpieza;Higiénicos Levante;ud;9.75;14.63;21;146;5;;P09-E4
+2000001080290;Tomate triturado 800 g;Sierra Azul;Conservas;Conservas Cantábrico;ud;4.24;6.79;10;169;16;2028-03-24;P03-E6
+2000001080665;Lomo de cerdo bandeja 300 g;La Ribera;Carnes;Cárnicas Moncayo;kg;14.91;17.81;10;168;5;2027-01-10;P06-E1
+2000001081037;Maíz dulce 80 g;La Ribera;Conservas;Conservas Cantábrico;ud;6.70;11.23;10;31;29;2029-03-15;P03-E3
+2000001081402;Bizcocho 450 g;Brisa;Panadería;Panificadora Aragonesa;ud;3.02;4.66;10;112;11;2027-01-13;P04-E6
+2000001081778;Detergente líquido 1 L;El Molino;Limpieza;Higiénicos Levante;ud;9.91;12.57;21;176;10;;P09-E6
+2000001082140;Refresco de cola 1 L;Sierra Azul;Bebidas;Distribuciones Ebro;ud;4.06;5.04;21;79;23;2028-11-05;P02-E6
+2000001082515;Croissants 350 g;El Molino;Panadería;Panificadora Aragonesa;ud;1.75;2.44;10;71;26;2027-01-28;P04-E2
+2000001082881;Lavavajillas 2 L;Campo Claro;Limpieza;Higiénicos Levante;ud;4.96;5.75;21;51;16;;P09-E6
+2000001083253;Jabón de manos 75 ml;Doña Pilar;Higiene;Higiénicos Levante;ud;2.84;4.00;21;81;24;;P10-E7
+2000001083628;Pasta de dientes pack 12;La Ribera;Higiene;Higiénicos Levante;ud;6.18;7.70;21;176;29;;P10-E8
+2000001083994;Limpiacristales 750 ml;Valdeoro;Limpieza;Higiénicos Levante;ud;6.79;9.15;21;164;5;;P09-E8
+2000001084366;Magdalenas pack 6;El Molino;Panadería;Panificadora Aragonesa;ud;2.62;4.40;10;97;9;2027-01-30;P04-E6
+2000001084731;Zanahoria granel;Brisa;Frutas y verduras;Huerta del Jalón;kg;1.60;2.33;4;97;22;2027-01-21;P05-E6
+2000001085103;Refresco de cola pack 6;Mi Despensa;Bebidas;Distribuciones Ebro;ud;0.65;1.10;21;49;21;2028-02-10;P02-E5
+2000001085479;Harina de trigo 1 kg;Brisa;Despensa;Alimentación Ibérica;ud;4.58;5.92;10;38;15;2028-10-24;P08-E5
+2000001085844;Croquetas 1 kg;Brisa;Congelados;Frío Pirineos;ud;7.64;10.66;10;75;22;2027-06-19;P07-E5
+2000001086216;Jabón de manos 300 ml;Valdeoro;Higiene;Higiénicos Levante;ud;8.33;10.57;21;16;9;;P10-E5
+2000001086582;Queso curado pack 6;Campo Claro;Lácteos;Lácteos del Norte;ud;2.96;4.74;4;72;20;2027-06-28;P01-E6
+2000001086957;Gel de ducha 300 ml;La Ribera;Higiene;Higiénicos Levante;ud;8.72;12.35;21;63;6;;P10-E6
+2000001087329;Naranja bandeja 500 g;El Molino;Frutas y verduras;Huerta del Jalón;kg;1.40;1.97;4;146;30;2027-01-11;P05-E1
+2000001087695;Leche entera pack 4;Mi Despensa;Lácteos;Lácteos del Norte;ud;3.69;5.60;4;32;5;2027-05-15;P01-E6
+2000001088067;Helado de vainilla pack 2;La Ribera;Congelados;Frío Pirineos;ud;8.89;10.41;10;161;9;2027-10-01;P07-E1
+2000001088432;Tomate ecológico;Brisa;Frutas y verduras;Huerta del Jalón;kg;2.46;3.15;4;62;6;2027-01-10;P05-E4
+2000001088807;Zanahoria ecológico;Mi Despensa;Frutas y verduras;Huerta del Jalón;kg;2.73;4.37;4;122;19;2027-01-09;P05-E4
+;Bebida isotónica 1,5 L;Valdeoro;Bebidas;Distribuciones Ebro;ud;5.47;9.25;21;125;24;2028-05-06;P02-E5
+2000001089545;Magdalenas pack 6;Valdeoro;Panadería;Panificadora Aragonesa;ud;1.03;1.60;10;14;20;2027-02-14;P04-E8
+2000001089910;Jabón de manos 300 ml;Campo Claro;Higiene;Higiénicos Levante;ud;3.75;4.84;21;199;8;;P10-E8
+2000001090282;Patata extra;Valdeoro;Frutas y verduras;Huerta del Jalón;kg;3.72;4.99;4;140;20;2027-01-17;P05-E5
+2000001090657;Desodorante 300 ml;Mi Despensa;Higiene;Higiénicos Levante;ud;2.09;2.68;21;96;16;;P10-E7
+2000001091029;Merluza en filetes 600 g;Sierra Azul;Congelados;Frío Pirineos;ud;6.36;7.45;10;28;17;2027-12-18;P07-E8
+2000001091395;Pechuga de pollo bandeja 300 g;Mi Despensa;Carnes;Cárnicas Moncayo;kg;4.84;6.36;10;188;15;2027-01-14;P06-E7
+2000001091760;Bebida isotónica 1 L;El Molino;Bebidas;Distribuciones Ebro;ud;2.42;3.78;21;139;28;2028-07-01;P02-E5
+2000001092132;Patata extra;Mi Despensa;Frutas y verduras;Huerta del Jalón;kg;3.87;5.22;4;86;22;2027-01-05;P05-E7
+2000001092507;Menestra 600 g;Brisa;Congelados;Frío Pirineos;ud;7.78;10.72;10;109;19;2027-10-05;P07-E6
+2000001092873;Nata para cocinar 500 g;Doña Pilar;Lácteos;Lácteos del Norte;ud;3.82;5.83;4;69;13;2027-03-23;P01-E7
+2000001093245;Cerveza rubia 2 L;Valdeoro;Bebidas;Distribuciones Ebro;ud;2.63;3.44;21;133;22;2028-07-02;P02-E5
+2000001093610;Sardinas en tomate pack 3;Brisa;Conservas;Conservas Cantábrico;ud;3.52;5.08;10;diez;24;2028-09-09;P03-E5
+2000001093986;Cerveza tostada 33 cl;Valdeoro;Bebidas;Distribuciones Ebro;ud;5.13;6.78;21;65;26;2028-01-28;P02-E3
+2000001094358;Cebolla bandeja 500 g;Valdeoro;Frutas y verduras;Huerta del Jalón;kg;4.18;5.24;4;38;24;2027-01-06;P05-E4
+2000001094723;Croissants 450 g;La Ribera;Panadería;Panificadora Aragonesa;ud;1.81;2.75;25;179;22;2027-01-28;P04-E4
+2000001095096;Maíz dulce 400 g;Valdeoro;Conservas;Conservas Cantábrico;ud;2.16;3.54;10;51;10;2030-08-14;P03-E2
+2000001095461;Pan integral 450 g;Doña Pilar;Panadería;Panificadora Aragonesa;ud;1.56;2.63;10;188;14;2027-01-09;P04-E3
+2000001095836;Queso fresco 500 g;Mi Despensa;Lácteos;Lácteos del Norte;ud;0.55;0.90;4;191;8;2027-05-07;P01-E2
+2000001096208;Gel de ducha 300 ml;El Molino;Higiene;Higiénicos Levante;ud;6.14;9.92;21;16;7;;P10-E4
+2000001096574;Papel higiénico 75 ml;La Ribera;Higiene;Higiénicos Levante;ud;8.17;10.46;21;85;21;;P10-E7
+2000001096949;Cerveza tostada 1 L;La Ribera;Bebidas;Distribuciones Ebro;ud;3.28;5.06;21;114;25;2028-06-27;P02-E4
+2000001097311;Leche semidesnatada 200 g;La Ribera;Lácteos;Lácteos del Norte;ud;1.18;1.69;4;181;25;2027-02-12;P01-E8
+2000001097687;Champú pack 12;Campo Claro;Higiene;Higiénicos Levante;ud;6.46;9.47;21;75;23;;P10-E6
+2000001098059;Maíz dulce 800 g;Campo Claro;Conservas;Conservas Cantábrico;ud;5.45;8.91;10;75;11;2030-01-10;P03-E1
+2000001098424;Tomate triturado 200 g;Mi Despensa;Conservas;Conservas Cantábrico;ud;5.43;7.77;10;122;24;2030-01-30;P03-E5
+2000001098790;Lavavajillas 750 ml;Campo Claro;Limpieza;Higiénicos Levante;ud;5.64;8.63;21;2;22;;P09-E7
+2000001099162;Pechuga de pollo bandeja 1 kg;El Molino;Carnes;Cárnicas Moncayo;kg;10.25;16.66;10;169;8;2027-01-05;P06-E8
+2000001099537;Garbanzos cocidos 400 g;El Molino;Conservas;Conservas Cantábrico;ud;5.78;7.73;10;141;28;2030-09-12;P03-E6
+2000001099902;Maíz dulce 200 g;Campo Claro;Conservas;Conservas Cantábrico;ud;2.17;2.79;10;177;28;2028-07-30;P03-E6
+2000001100271;Lentejas 2 kg;El Molino;Despensa;Alimentación Ibérica;ud;4.83;5.96;10;63;12;2029-04-17;P08-E7
+2000001100646;Tomate malla 2 kg;Campo Claro;Frutas y verduras;Huerta del Jalón;kg;0.89;1.07;4;134;15;2027-01-25;P05-E3
+2000001101018;Manzana bandeja 500 g;Mi Despensa;Frutas y verduras;Huerta del Jalón;kg;3.44;4.13;4;16;17;2027-01-24;P05-E7
+2000001101384;Longaniza bandeja 500 g;Sierra Azul;Carnes;Cárnicas Moncayo;kg;13.99;22.68;10;59;28;2027-01-09;P06-E7
+2000001101759;Croissants 600 g;Mi Despensa;Panadería;Panificadora Aragonesa;ud;3.94;5.72;10;175;11;2027-01-16;P04-E1
+2000001102121;Leche semidesnatada pack 6;Sierra Azul;Varios;Lácteos del Norte;ud;2.52;3.20;4;16;19;2027-02-15;P01-E1
+2000001102497;Refresco de limón 2 L;Doña Pilar;Bebidas;Distribuciones Ebro;ud;1.75;2.67;21;58;17;2028-02-26;P02-E7
+2000001102862;Tostadas 450 g;Brisa;Panadería;Panificadora Aragonesa;ud;1.95;2.62;10;36;25;2027-01-27;P04-E4
+2000001103234;Queso curado 500 g;Campo Claro;Lácteos;Lácteos del Norte;ud;1.50;2.49;4;122;9;2027-04-01;P01-E3
+2000001103609;Pan integral 250 g;Brisa;Panadería;Panificadora Aragonesa;ud;0.72;1.12;10;131;23;2027-01-15;P04-E3
+2000001103975;Limpiacristales 750 ml;Mi Despensa;Limpieza;Higiénicos Levante;ud;4.90;6.06;21;189;11;;P09-E5
+2000001104347;Leche semidesnatada pack 4;Campo Claro;Lácteos;Lácteos del Norte;ud;1.79;2.76;4;57;28;2027-02-20;P01-E8
+2000001104712;Espaguetis 500 g;La Ribera;Despensa;Alimentación Ibérica;ud;1.97;3.16;10;9;7;2028-07-18;P08-E4
+2000001105085;Limpiacristales 750 ml;Doña Pilar;Limpieza;Higiénicos Levante;ud;1.59;2.32;21;114;19;;P09-E6
+2000001105450;Pera bandeja 500 g;Sierra Azul;Frutas y verduras;Huerta del Jalón;kg;2.48;3.01;4;131;22;2027-01-14;P05-E1
+2000001105825;Galletas María 1 kg;La Ribera;Despensa;Alimentación Ibérica;ud;4.89;7.57;10;124;18;2027-07-01;P08-E4
+2000001106198;Bolsas de basura 500 ml;Brisa;Limpieza;Higiénicos Levante;ud;10.50;16.13;21;160;28;;P09-E4
+20000AB106563;Tónica pack 6;La Ribera;Bebidas;Distribuciones Ebro;ud;4.63;6.57;21;142;10;2028-01-14;P02-E6
+2000001106938;Jabón de manos 300 ml;Sierra Azul;Higiene;Higiénicos Levante;ud;1.16;1.69;21;105;23;31/12/2027;P10-E7
+2000001107300;Espaguetis 1 kg;La Ribera;Despensa;Alimentación Ibérica;ud;0.81;0.96;10;67;20;2029-01-07;P08-E7
+2000001107676;Bizcocho 350 g;La Ribera;Panadería;Panificadora Aragonesa;ud;0.96;1.19;10;131;12;2027-02-08;P04-E3
+2000001108048;Papel higiénico 75 ml;El Molino;Higiene;Higiénicos Levante;ud;3.89;5.83;21;64;27;;P10-E1
+2000001108413;Tónica 1,5 L;Doña Pilar;Bebidas;Distribuciones Ebro;ud;0.38;0.46;21;43;21;2028-10-12;P02-E1
+2000001108789;Zanahoria extra;Doña Pilar;Frutas y verduras;;kg;2.02;3.17;4;157;10;2027-01-21;P05-E6
+2000001109151;Pan de molde 350 g;Campo Claro;Panadería;Panificadora Aragonesa;ud;0.87;1.31;10;135;16;2027-02-02;P04-E8
+2000001109526;Yogur natural 200 g;Mi Despensa;Lácteos;Lácteos del Norte;ud;3.98;6.36;4;109;19;2027-05-02;P01-E4
+2000001109892;Merluza en filetes 450 g;Mi Despensa;Congelados;Frío Pirineos;ud;2.08;2.66;10;196;17;2028-06-01;P07-E4
+2000001110263;Naranja malla 1 kg;Doña Pilar;Frutas y verduras;Huerta del Jalón;kg;1.00;1.64;4;49;19;2027-01-19;P05-E2
+2000001110638;Yogur natural pack 4;Valdeoro;Lácteos;Lácteos del Norte;ud;0.81;1.38;4;88;16;2027-06-15;P01-E4
+2000001111000;Nata para cocinar 1 L;Valdeoro;Lácteos;Lácteos del Norte;ud;5.51;8.04;4;106;18;2027-05-30;P01-E5
+2000001111376;Patata bandeja 500 g;Campo Claro;Frutas y verduras;Huerta del Jalón;kg;2.26;3.77;4;57;12;2027-01-07;P05-E7
+2000001111741;Harina de trigo 1 kg;Sierra Azul;Despensa;Alimentación Ibérica;ud;6.85;8.23;10;17;8;2029-05-03;P08-E8
+2000001112113;Papel higiénico 75 ml;Campo Claro;Higiene;Higiénicos Levante;ud;1.49;2.18;21;193;5;;P10-E8
+2000001112489;Macarrones 2 kg;Mi Despensa;Despensa;Alimentación Ibérica;ud;2.29;3.74;10;130;12;2027-11-24;P08-E7
+2000001112854;Espaguetis 250 g;El Molino;Despensa;Alimentación Ibérica;ud;3.98;abc;10;167;29;2027-11-21;P08-E1
+2000001113226;Menestra 450 g;Mi Despensa;Congelados;Frío Pirineos;ud;6.52;10.97;10;31;8;2027-06-19;P07-E5
+2000001113592;Carne picada mixta bandeja 500 g;La Ribera;Carnes;Cárnicas Moncayo;kg;13.42;17.04;10;121;30;2027-01-09;P06-E6
+2000001025536;Zanahoria malla 1 kg;Valdeoro;Frutas y verduras;Huerta del Jalón;kg;4.33;6.66;4;199;24;2027-01-06;P05-E7
+2000001114339;Pera ecológico;El Molino;Frutas y verduras;Huerta del Jalón;kg;1.10;1.73;4;6;23;2027-01-15;P05-E7
+2000001114704;Leche entera 200 g;Campo Claro;Lácteos;Lácteos del Norte;ud;2.74;4.11;4;34;6;2027-05-12;P01-E1
+2000001115077;Espárragos blancos 800 g;Campo Claro;Conservas;Conservas Cantábrico;ud;1.14;1.38;10;60;11;2028-05-21;P03-E3
+2000001115442;Espaguetis 500 g;Sierra Azul;Despensa;Alimentación Ibérica;ud;4.50;6.49;10;132;20;2027-10-19;P08-E3
+2000001115817;Pizza de jamón 300 g;Doña Pilar;Congelados;Frío Pirineos;ud;2.89;4.36;10;9;16;2027-11-10;P07-E5
+2000001116180;Harina de trigo 500 g;Sierra Azul;Despensa;Alimentación Ibérica;ud;4.73;5.90;10;111;14;2028-08-12;P08-E1
+2000001116555;Cerveza tostada pack 6;Sierra Azul;Bebidas;Distribuciones Ebro;ud;4.93;7.84;21;42;8;2027-07-31;P02-E1
+2000001116920;Helado de vainilla 450 g;Mi Despensa;Congelados;Frío Pirineos;ud;1.54;1.97;10;144;30;2027-08-30;P07-E6
+2000001117293;Pan integral pack 6;Doña Pilar;Panadería;Panificadora Aragonesa;ud;1.20;1.69;10;122;6;2027-03-01;P04-E8
+2000001117668;Tomate triturado 800 g;Valdeoro;Conservas;Conservas Cantábrico;ud;1.44;1.83;10;60;10;2030-09-10;P03-E2
+2000001118030;Queso curado 500 g;El Molino;Lácteos;Lácteos del Norte;ud;4.99;5.82;4;32;9;2026-12-17;P01-E3
+2000001118405;Cerveza rubia 1,5 L;Campo Claro;Bebidas;Distribuciones Ebro;ud;3.36;5.58;21;25;30;2028-01-17;P02-E7
+2000001118771;Tomate triturado pack 3;Mi Despensa;Conservas;Conservas Cantábrico;ud;4.75;6.14;10;18;15;2029-08-28;P03-E4
+2000001119143;Longaniza pack familiar;La Ribera;Carnes;Cárnicas Moncayo;kg;14.60;17.07;10;66;26;2027-01-05;P06-E4
+2000001119518;Refresco de cola 33 cl;Doña Pilar;Bebidas;Distribuciones Ebro;ud;0.69;0.95;21;9;23;2028-11-26;P02-E7
+2000001119884;Cebolla malla 1 kg;El Molino;Frutas y verduras;Huerta del Jalón;kg;2.83;3.59;4;52;23;2027-01-10;P05-E1
+2000001120255;Pera malla 1 kg;El Molino;Frutas y verduras;Huerta del Jalón;kg;1.78;2.30;4;134;27;2027-01-21;P05-E2
+2000001120620;Croissants 250 g;La Ribera;Panadería;Panificadora Aragonesa;ud;2.16;3.25;10;25;29;2027-02-18;P04-E2
+2000001120996;Pasta de dientes 75 ml;La Ribera;Higiene;Higiénicos Levante;ud;7.24;9.51;21;109;20;;P10-E1
+2000001121368;Merluza en filetes 300 g;La Ribera;Congelados;Frío Pirineos;ud;6.47;7.61;10;140;15;2028-03-16;P07-E6
+2000001121733;Zanahoria granel;El Molino;Frutas y verduras;Huerta del Jalón;kg;4.38;5.25;4;97;25;2027-01-05;P05-E4
+2000001122105;Lomo de cerdo al corte;Mi Despensa;Carnes;Cárnicas Moncayo;kg;10.51;14.23;10;186;13;2027-01-13;P06-E2
+2000001122471;Tónica pack 6;Valdeoro;Bebidas;Distribuciones Ebro;ud;1.12;1.53;21;116;24;2028-06-02;P02-E8
+2000001122846;Pechuga de pollo pack familiar;Campo Claro;Carnes;Cárnicas Moncayo;kg;4.02;5.00;10;78;11;2027-01-07;P06-E1
+2000001123218;Café molido 1 kg;Campo Claro;Despensa;Alimentación Ibérica;ud;5.83;9.18;10;140;9;2027-09-28;P08-E2
+2000001123584;Leche entera pack 6;Doña Pilar;Lácteos;Lácteos del Norte;ud;5.33;8.63;4;82;5;2027-03-05;P01-E2
+2000001123959;Helado de vainilla 300 g;Mi Despensa;Congelados;;ud;2.15;3.65;10;110;7;2027-07-17;P07-E1
+2000001124321;Atún en aceite de oliva 200 g;Mi Despensa;Conservas;Conservas Cantábrico;ud;1.00;1.44;10;111;7;2029-06-05;P03-E8
+2000001124697;Nata para cocinar 1 L;Sierra Azul;Lácteos;Lácteos del Norte;ud;0.80;1.20;4;58;24;2027-07-03;P01-E4
+2000001125069;Jabón de manos 300 ml;Doña Pilar;Higiene;Higiénicos Levante;ud;8.85;14.37;21;83;17;;P10-E3
+2000001125434;Magdalenas 450 g;Sierra Azul;Panadería;Panificadora Aragonesa;ud;0.87;1.39;10;10;22;2027-01-14;P04-E4
+2000001125809;Macarrones 250 g;Doña Pilar;Despensa;Alimentación Ibérica;ud;3.12;3.89;10;142;9;2026-12-27;P08-E5
+2000001126172;Tostadas 350 g;Sierra Azul;Panadería;Panificadora Aragonesa;ud;2.17;3.24;10;127;15;2027-01-05;P04-E3
+2000001126547;Papel higiénico pack 12;Valdeoro;Higiene;Higiénicos Levante;ud;2.35;3.48;21;41;25;;P10-E8
+2000001126912;Leche semidesnatada 200 g;Doña Pilar;Lácteos;Lácteos del Norte;ud;4.37;6.83;4;54;12;2027-03-17;P01-E5
+2000001127285;Magdalenas 450 g;El Molino;Panadería;Panificadora Aragonesa;ud;3.88;6.43;10;63;17;2027-01-13;P04-E4
+2000001127650;Suavizante 750 ml;Valdeoro;Limpieza;Higiénicos Levante;ud;4.11;5.68;21;168;29;;P09-E7
+;Filetes de ternera al corte;Valdeoro;Carnes;Cárnicas Moncayo;kg;12.77;19.90;10;200;9;2027-01-12;P06-E5
+2000001128398;Chuletas de cordero pack familiar;Mi Despensa;Carnes;Cárnicas Moncayo;kg;12.17;19.24;10;3;13;2027-01-04;P06-E4
+2000001128763;Naranja ecológico;La Ribera;Frutas y verduras;Huerta del Jalón;kg;3.94;5.00;4;190;18;2027-01-07;P05-E7
+2000001129135;Refresco de limón 1,5 L;Valdeoro;Bebidas;Distribuciones Ebro;ud;1.65;2.07;21;46;11;2027-08-07;P02-E4
+2000001129500;Harina de trigo 1 kg;Doña Pilar;Despensa;Alimentación Ibérica;ud;4.57;6.22;10;57;21;2028-11-02;P08-E7
+2000001129876;Bebida isotónica 1 L;Brisa;Bebidas;Distribuciones Ebro;ud;0.49;0.74;21;81;30;2027-11-03;P02-E3
+2000001130247;Naranja granel;Valdeoro;Frutas y verduras;Huerta del Jalón;kg;1.86;3.08;4;32;20;2027-01-20;P05-E4
+2000001130612;Bolsas de basura 2 L;Mi Despensa;Limpieza;Higiénicos Levante;ud;2.92;3.97;21;64;20;;P09-E8
+2000001130988;Tomate ecológico;La Ribera;Frutas y verduras;Huerta del Jalón;kg;1.21;1.62;4;33;30;2027-01-25;P05-E7
+2000001131350;Lavavajillas pack 2;El Molino;Limpieza;Higiénicos Levante;ud;2.04;3.34;21;64;15;;P09-E1
+2000001131725;Cerveza tostada pack 6;Campo Claro;Bebidas;Distribuciones Ebro;ud;5.21;8.05;21;140;29;2028-01-07;P02-E6
+2000001132098;Leche entera 1 L;Doña Pilar;Lácteos;Lácteos del Norte;ud;4.38;6.05;4;31;12;2027-07-02;P01-E2
+2000001132463;Bizcocho 450 g;Campo Claro;Panadería;Panificadora Aragonesa;ud;1.30;1.54;10;116;10;2027-02-07;P04-E3
+2000001132838;Harina de trigo 2 kg;Sierra Azul;Despensa;Alimentación Ibérica;ud;6.68;7.94;10;77;20;2028-02-03;P08-E7
+2000001133200;Bizcocho pack 6;El Molino;Panadería;Panificadora Aragonesa;ud;3.17;4.06;10;194;25;2027-01-20;P04-E1
+2000001133576;Espárragos blancos 80 g;La Ribera;Conservas;Conservas Cantábrico;ud;1.76;2.98;10;32;22;2030-10-08;P03-E4
+2000001133941;Macarrones 2 kg;Doña Pilar;Despensa;Alimentación Ibérica;ud;5.88;8.24;10;191;16;2028-03-14;P08-E8
+2000001134313;Leche semidesnatada pack 6;La Ribera;Lácteos;Lácteos del Norte;ud;1.92;2.52;4;162;7;2027-07-16;P01-E8
+2000001134689;Refresco de cola 1 L;Brisa;Bebidas;Distribuciones Ebro;ud;5.45;7.40;21;35;8;2028-03-04;P02-E8
+2000001135051;Queso curado 1 L;Campo Claro;Lácteos;Lácteos del Norte;ud;5.83;7.08;4;129;21;2027-05-31;P01-E5
+2000001135426;Maíz dulce 80 g;El Molino;Conservas;Conservas Cantábrico;ud;3.99;6.58;10;146;6;2029-03-14;P03-E7
+2000001135792;Detergente líquido 750 ml;Valdeoro;Limpieza;Higiénicos Levante;ud;9.18;14.52;21;170;11;;P09-E8
+2000001136164;Leche semidesnatada 1 L;Brisa;Lácteos;Lácteos del Norte;ud;3.68;6.00;4;190;14;2027-02-24;P01-E5
+2000001136539;Lentejas 250 g;Sierra Azul;Despensa;Alimentación Ibérica;ud;3.59;5.76;10;84;5;2027-12-04;P08-E1
+2000001136904;Pan de molde 600 g;Brisa;Panadería;Panificadora Aragonesa;ud;3.52;4.81;10;158;27;2027-02-05;P04-E3
+2000001137277;Refresco de limón 50 cl;Sierra Azul;Bebidas;Distribuciones Ebro;ud;5.46;7.35;21;22;8;2027-12-31;P02-E5
+2000001137642;Leche semidesnatada 500 g;Valdeoro;Lácteos;Lácteos del Norte;ud;4.90;2.94;4;26;9;2027-03-02;P01-E4
+2000001138014;Carne picada mixta bandeja 1 kg;Mi Despensa;Carnes;Cárnicas Moncayo;kg;12.39;15.32;10;172;26;2027-01-10;P06-E8
+2000001138380;Queso fresco pack 4;La Ribera;Lácteos;Lácteos del Norte;ud;3.65;5.01;4;130;13;2027-02-11;P01-E2
+2000001138755;Longaniza bandeja 500 g;La Ribera;Carnes;Cárnicas Moncayo;kg;9.89;15.41;10;16;23;2027-01-15;P06-E3
+2000001139127;Magdalenas 250 g;Brisa;Panadería;Panificadora Aragonesa;ud;1.52;1.84;10;193;7;2027-02-22;P04-E1
+2000001139493;Cerveza rubia 33 cl;La Ribera;Bebidas;Distribuciones Ebro;ud;1.60;2.26;21;90;25;2028-02-21;P02-E5
+2000001139868;Galletas María 500 g;El Molino;Despensa;Alimentación Ibérica;ud;3.91;6.08;10;37;27;2028-11-02;P08-E7
+2000001140239;Magdalenas pack 6;La Ribera;Panadería;Panificadora Aragonesa;ud;2.05;2.54;10;184;10;2027-02-19;P04-E1
+2000001140604;Tomate malla 2 kg;El Molino;Frutas y verduras;Huerta del Jalón;kg;2.53;3.83;4;183;23;2027-01-11;P05-E8
+2000001140970;Refresco de limón pack 6;Sierra Azul;Bebidas;Distribuciones Ebro;ud;0.97;1.18;21;55;11;2027-12-10;P02-E3
+2000001141342;Queso curado pack 6;Brisa;Lácteos;Lácteos del Norte;ud;3.43;4.71;4;193;11;2027-03-02;P01-E1
+2000001141717;Maíz dulce pack 3;Campo Claro;Conservas;Conservas Cantábrico;ud;3.06;3.94;10;31;21;2030-09-08;P03-E8
+2000001142080;Espárragos blancos 400 g;Campo Claro;Conservas;Conservas Cantábrico;ud;3.28;4.08;10;51;9;2029-01-12;P03-E2
+2000001142455;Leche semidesnatada 500 g Leche semidesnatada 500 g Leche semidesnatada 500 g Leche semidesnatada 500 g Leche semidesnatada 500 g Leche semidesnatada 500 g Leche semidesnatada 500 g Leche semidesnatada 500 g Leche semidesnatada 500 g Leche semidesnatada 500 g Leche semidesnatada 500 g Leche semidesnatada 500 g Leche semidesnatada 500 g Leche semidesnatada 500 g Leche semidesnatada 500 g ;Campo Claro;Lácteos;Lácteos del Norte;ud;3.11;4.54;4;75;18;2027-01-27;P01-E6
+2000001142820;Cerveza tostada 50 cl;Doña Pilar;Bebidas;Distribuciones Ebro;ud;5.33;6.15;21;143;26;2028-06-24;P02-E7
+2000001143193;Chuletas de cordero bandeja 300 g;Sierra Azul;Carnes;Cárnicas Moncayo;kg;5.88;7.07;10;97;7;2027-01-05;P06-E4
+2000001143568;Merluza en filetes pack 2;Sierra Azul;Congelados;Frío Pirineos;ud;-5.01;6.44;10;112;6;2027-07-05;P07-E8
+2000001143933;Cerveza tostada 50 cl;La Ribera;Bebidas;Distribuciones Ebro;ud;3.14;5.06;21;179;21;2028-03-31;P02-E8
+2000001144305;Tostadas 450 g;Doña Pilar;Panadería;Panificadora Aragonesa;ud;2.00;2.94;10;138;17;2027-01-08;P04-E8
+2000001144671;Tomate triturado 400 g;Doña Pilar;Conservas;Conservas Cantábrico;ud;5.05;7.60;10;45;20;2028-10-09;P03-E7
+2000001145043;Jabón de manos 750 ml;Mi Despensa;Higiene;Higiénicos Levante;ud;5.78;9.18;21;;10;;P10-E7
+2000001145418;Tomate malla 1 kg;Mi Despensa;Frutas y verduras;Huerta del Jalón;kg;3.33;4.07;4;177;6;2027-01-18;P05-E4
+2000001145784;Pera malla 1 kg;Mi Despensa;Frutas y verduras;Huerta del Jalón;kg;3.95;5.95;4;35;19;2027-01-24;P05-E3
+2000001146156;Pechuga de pollo bandeja 500 g;Mi Despensa;Carnes;Cárnicas Moncayo;kg;6.71;11.28;10;8;26;2027-01-20;P06-E6
+2000001146521;Yogur natural 200 g;El Molino;Lácteos;Lácteos del Norte;ud;4.46;6.11;4;114;13;2027-03-15;P01-E6
+2000001146897;Pizza de jamón 1 kg;El Molino;Congelados;Frío Pirineos;ud;6.01;8.37;10;182;18;2027-08-10;P07-E5
+2000001147269;Cerveza rubia 50 cl;Mi Despensa;Bebidas;Distribuciones Ebro;ud;4.81;6.76;21;127;21;2027-08-20;P02-E3
+20000011476;Longaniza bandeja 1 kg;Doña Pilar;Carnes;Cárnicas Moncayo;kg;13.12;16.50;10;34;22;2027-01-06;P06-E3
+2000001148006;Espaguetis pack 3;Sierra Azul;Despensa;Alimentación Ibérica;ud;7.43;8.75;10;31;28;2027-07-05;P08-E5
+2000001148372;Macarrones 1 kg;Mi Despensa;Despensa;Alimentación Ibérica;ud;1.15;1.42;10;65;22;2027-12-30;P08-E2
+2000001148747;Lentejas pack 3;El Molino;Despensa;Alimentación Ibérica;ud;3.55;4.13;10;125;24;2029-06-03;P08-E2
+2000001149119;Manzana granel;Sierra Azul;Frutas y verduras;Huerta del Jalón;kg;4.99;5.89;4;182;17;2027-01-19;P05-E8
+2000001149485;Garbanzos cocidos pack 3;Campo Claro;Conservas;Conservas Cantábrico;ud;4.60;6.65;10;15;25;2029-11-26;P03-E8
+2000001149850;Gel de ducha pack 4;La Ribera;Higiene;Higiénicos Levante;ud;6.36;9.48;21;7;17;;P10-E3
+2000001150221;Menestra 1 kg;Campo Claro;Congelados;Frío Pirineos;ud;2.92;4.82;10;2;30;2027-11-25;P07-E1
+2000001150597;Refresco de limón 33 cl;Campo Claro;Bebidas;Distribuciones Ebro;ud;1.64;1.90;21;49;15;2028-07-20;P02-E8
+2000001150962;Gel de ducha 75 ml;Brisa;Higiene;Higiénicos Levante;ud;7.47;10.23;21;103;27;;P10-E8
+;Pan integral 350 g;El Molino;Panadería;Panificadora Aragonesa;ud;3.06;4.18;10;168;16;2027-02-08;P04-E8
+2000001151709;Suavizante pack 2;Sierra Azul;Limpieza;Higiénicos Levante;ud;8.83;14.15;21;192;20;;P09-E4
+20000011;Limpiacristales 500 ml;Campo Claro;Limpieza;Higiénicos Levante;ud;5.57;8.75;21;31;21;;P09-E1
+2000001152447;Arroz redondo 2 kg;Sierra Azul;Despensa;Alimentación Ibérica;ud;1.98;2.47;10;11;20;2028-11-15;P08-E7
+2000001152812;Leche entera 200 g;Sierra Azul;Lácteos;Lácteos del Norte;ud;2.92;4.08;4;118;19;2027-05-12;P01-E6
+2000001153185;Magdalenas 600 g;Valdeoro;Panadería;Panificadora Aragonesa;ud;3.28;5.27;10;194;21;2027-01-26;P04-E3
+2000001153550;Bolsas de basura 500 ml;La Ribera;Limpieza;Higiénicos Levante;ud;5.91;8.43;21;162;14;;P09-E8
+2000001153925;Bizcocho pack 6;Doña Pilar;Panadería;Panificadora Aragonesa;ud;1.01;1.33;10;4;18;2027-01-21;P04-E3
+2000001154298;Merluza en filetes 600 g;Campo Claro;Congelados;Frío Pirineos;ud;8.22;13.65;10;99;25;2027-10-29;P07-E1
+2000001154663;Menestra 1 kg;Sierra Azul;Congelados;Frío Pirineos;ud;5.68;9.50;10;95;8;2028-06-14;P07-E3
+2000001155035;Tomate triturado 800 g;Mi Despensa;Conservas;Conservas Cantábrico;ud;2.98;1.79;10;145;18;2029-09-18;P03-E7
+2000001155400;Queso fresco 1 L;Campo Claro;Lácteos;Lácteos del Norte;ud;0.87;1.45;4;60;15;2027-02-04;P01-E4
+2000001155776;Magdalenas 450 g;Mi Despensa;Panadería;Panificadora Aragonesa;ud;2.98;4.42;10;63;29;2027-02-09;P04-E1
+2000001156148;Galletas María 250 g;Sierra Azul;Despensa;Alimentación Ibérica;ud;7.64;10.72;10;118;30;2028-10-02;P08-E2
+2000001156513;Leche entera 1 L;Valdeoro;Lácteos;Lácteos del Norte;ud;0.71;1.02;4;198
+2000001156889;Helado de vainilla 300 g;La Ribera;Congelados;Frío Pirineos;ud;8.46;13.52;10;59;15;2027-07-08;P07-E7
+2000001157251;Tomate triturado 400 g;Brisa;Conservas;Conservas Cantábrico;ud;2.48;3.66;10;105;26;2028-01-07;P03-E8
+2000001157626;Queso curado pack 4;Brisa;Lácteos;Lácteos del Norte;ud;0.70;1.12;4;164;14;2027-04-07;P01-E4
+2000001157992;Desodorante pack 4;El Molino;Higiene;Higiénicos Levante;ud;4.06;6.37;21;28;8;;P10-E3
+2000001158364;Carne picada mixta pack familiar;La Ribera;Carnes;Cárnicas Moncayo;kg;9.03;13.97;10;69;13;2027-01-11;P06-E2
+2000001158739;Croquetas 1 kg;Campo Claro;Congelados;Frío Pirineos;ud;7.14;8.43;10;110;13;2028-05-15;P07-E4
+2000001159101;Café molido 250 g;Sierra Azul;Despensa;Alimentación Ibérica;ud;3.56;4.15;10;80;19;2029-02-04;P08-E8
+2000001159477;Lomo de cerdo bandeja 500 g;Mi Despensa;Carnes;Cárnicas Moncayo;kg;6.95;8.56;10;106;26;2027-01-21;P06-E5
+2000001159842;Lavavajillas 750 ml;Sierra Azul;Limpieza;Higiénicos Levante;ud;1.40;1.80;21;36;30;;P09-E6
+2000001160213;Bizcocho 350 g;Campo Claro;Panadería;Panificadora Aragonesa;ud;2.96;3.70;10;61;30;2027-01-18;P04-E8
+2000001160589;Suavizante 1 L;Mi Despensa;Limpieza;Higiénicos Levante;ud;10.91;13.74;21;33;8;;P09-E8
+2000001160954;Limpiacristales 500 ml;Doña Pilar;Limpieza;Higiénicos Levante;ud;7.23;8.54;21;85;28;;P09-E4
+2000001161326;Chuletas de cordero bandeja 500 g;Valdeoro;Carnes;Cárnicas Moncayo;kg;10.70;17.44;10;190;14;2027-01-12;P06-E8
+2000001161692;Atún en aceite de oliva pack 3;La Ribera;Conservas;Conservas Cantábrico;ud;2.49;1,2,5;10;196;27;2028-12-14;P03-E2
+2000001162064;Espaguetis pack 3;Brisa;Despensa;Alimentación Ibérica;ud;4.61;7.45;10;112;27;2028-04-07;P08-E3
+2000001162439;Desodorante pack 4;Campo Claro;Higiene;Higiénicos Levante;ud;5.18;8.39;21;126;28;;P10-E2
+2000001162804;Cerveza rubia 1,5 L;La Ribera;Bebidas;Distribuciones Ebro;ud;0.99;1.46;21;-20;16;2028-01-16;P02-E4
+2000001163177;Carne picada mixta bandeja 500 g;Campo Claro;Carnes;Cárnicas Moncayo;kg;7.46;10.61;10;30;5;2027-01-13;P06-E6
+2000001163542;Lejía 750 ml;Mi Despensa;Limpieza;;ud;2.97;4.87;21;193;8;;P09-E2
+2000001163917;Tostadas 350 g;Campo Claro;Panadería;Panificadora Aragonesa;ud;1.73;2.86;10;28;25;2027-01-19;P04-E7
+2000001164280;Tónica 2 L;Brisa;Bebidas;Distribuciones Ebro;ud;2.42;4.08;21;15;7;2027-10-12;P02-E6
+2000001164655;Lejía 750 ml;Valdeoro;Limpieza;Higiénicos Levante;ud;3.25;4.59;21;194;25;;P09-E8
+2000001165027;Champú pack 12;La Ribera;Higiene;Higiénicos Levante;ud;8.05;11.79;21;134;15;;P10-E6
+2000001165393;Cebolla malla 1 kg;Brisa;Frutas y verduras;Huerta del Jalón;kg;1.50;2.25;4;74;12;2027-01-14;P05-E2
+2000001165768;Lentejas 250 g;Campo Claro;Despensa;Alimentación Ibérica;ud;1.92;2.78;10;121;19;2028-02-20;P08-E1
+2000001166130;Espárragos blancos 800 g;Valdeoro;Conservas;Conservas Cantábrico;ud;1.95;2.51;10;155;10;2030-07-01;P03-E8
+2000001166505;Queso curado 200 g;Valdeoro;Lácteos;Lácteos del Norte;ud;5.64;9.29;4;46;24;2027-06-12;P01-E2
+2000001166871;Lejía 1 L;Campo Claro;Limpieza;Higiénicos Levante;ud;1.78;2.74;21;9;25;;P09-E3
+2000001167243;Queso fresco 1 L;Doña Pilar;Lácteos;Lácteos del Norte;ud;4.35;6.50;4;122;14;2027-02-20;P01-E7
+2000001167618;Lomo de cerdo pack familiar;Brisa;Carnes;Cárnicas Moncayo;kg;6.01;10.04;10;166;24;2027-01-11;P06-E1
+2000001167984;Espárragos blancos 400 g;Doña Pilar;Conservas;Conservas Cantábrico;ud;1.42;1.74;10;43;12;2029-12-04;P03-E2
+2000001168356;Carne picada mixta bandeja 300 g;Doña Pilar;Carnes;Cárnicas Moncayo;kg;16.18;19.94;10;107;11;2027-01-17;P06-E3
+2000001168721;Suavizante 750 ml;Mi Despensa;Limpieza;Higiénicos Levante;ud;2.25;3.12;21;70;26;;P09-E2
+2000001169094;Champú pack 4;La Ribera;Higiene;Higiénicos Levante;ud;4.50;5.99;21;127;17;;P10-E5
+2000001169469;Cebolla malla 1 kg;Sierra Azul;Frutas y verduras;Huerta del Jalón;kg;3.01;3.65;4;44;14;2027-01-22;P05-E2
+2000001169834;Naranja malla 2 kg;Brisa;Frutas y verduras;Huerta del Jalón;kg;3.96;4.75;4;144;27;2027-01-22;P05-E8
+2000001170205;Guisantes 300 g;El Molino;Congelados;Frío Pirineos;ud;8.48;10.86;10;146;21;2028-06-17;P07-E8
+2000001170571;Queso fresco pack 4;Doña Pilar;Lácteos;Lácteos del Norte;ud;4.58;5.71;4;23;9;2027-01-25;P01-E7
+2000001170946;Chuletas de cordero bandeja 300 g;La Ribera;Carnes;Cárnicas Moncayo;kg;15.27;N/D;10;141;19;2027-01-14;P06-E3
+2000001171318;Champú pack 4;Valdeoro;Higiene;Higiénicos Levante;ud;8.52;12.10;21;152;9;;P10-E5
+2000001171684;Cerveza tostada 1,5 L;Sierra Azul;Bebidas;Distribuciones Ebro;ud;4.78;6.52;21;73;11;2027-08-30;P02-E1
+2000001172056;Bizcocho 600 g;Valdeoro;Panadería;Panificadora Aragonesa;ud;3.50;4.14;10;98;27;2027-01-28;P04-E5
+2000001172421;Filetes de ternera pack familiar;El Molino;Carnes;Cárnicas Moncayo;kg;14.72;20.49;10;117;25;2027-01-10;P06-E4
+2000001172797;Pera granel;Brisa;Frutas y verduras;Huerta del Jalón;kg;3.52;5.03;4;137;16;2027-01-07;P05-E4
+2000001173169;Magdalenas 250 g;Sierra Azul;Panadería;Panificadora Aragonesa;ud;2.67;3.90;10;140;12;2027-01-27;P04-E3
+2000001173534;Tónica pack 6;Mi Despensa;Bebidas;Distribuciones Ebro;ud;2.60;4.15;21;98;7;2028-07-21;P02-E5
+2000001173909;Tostadas 350 g;Doña Pilar;Panadería;Panificadora Aragonesa;ud;2.12;3.10;10;199;20;2027-02-05;P04-E6
+2000001174272;Pizza de jamón pack 2;Doña Pilar;Congelados;Frío Pirineos;ud;3.73;5.41;10;3;5;2028-05-13;P07-E4
+2000001174647;Harina de trigo 250 g;Brisa;Lacteoss;Alimentación Ibérica;ud;7.34;8.98;10;190;6;2028-04-22;P08-E3
+2000001175019;Lentejas 250 g;Brisa;Despensa;Alimentación Ibérica;ud;5.42;8.93;10;151;21;2028-06-15;P08-E5
+2000001175385;Garbanzos cocidos 400 g;Doña Pilar;Conservas;Conservas Cantábrico;ud;4.29;5.53;10;37;17;2029-11-05;P03-E1
+2000001175750;Tomate malla 2 kg;Doña Pilar;Frutas y verduras;Huerta del Jalón;kg;3.71;5.55;4;172;25;2027-01-25;P05-E5
+2000001176122;Detergente líquido 1 L;Sierra Azul;Limpieza;Higiénicos Levante;ud;9.78;12.43;21;98;13;;P09-E8
+2000001176498;Pasta de dientes 75 ml;Valdeoro;Higiene;Higiénicos Levante;ud;3.15;3.98;21;21;5;;P10-E6
+2000001176863;Jabón de manos 300 ml;Brisa;Higiene;Higiénicos Levante;ud;3.01;3.69;21;112;23;;P10-E1
+2000001177235;Limpiacristales 1 L;La Ribera;Limpieza;Higiénicos Levante;ud;10.51;12.82;21;49;5;;P09-E7
+2000001177600;Gel de ducha 75 ml;Mi Despensa;Higiene;Higiénicos Levante;ud;2.58;3.88;21;85;15;;P10-E4
+2000001177976;Suavizante 1 L;Campo Claro;Limpieza;Higiénicos Levante;ud;8.13;13.15;21;173;11;;P09-E8
+2000001178348;Merluza en filetes 1 kg;Brisa;Congelados;Frío Pirineos;ud;7.66;10.14;10;84;17;2027-06-28;P07-E3
+2000001178713;Croissants 250 g;Campo Claro;Panadería;Panificadora Aragonesa;ud;1.94;2.58;10;155;14;2027-01-21;P04-E4
+2000001179086;Queso curado 1 L;Valdeoro;Lácteos;Lácteos del Norte;ud;1.63;2.42;4;65;29;2027-06-09;P01-E7
+2000001179451;Champú pack 4;Mi Despensa;Higiene;Higiénicos Levante;ud;1.44;2.28;21;62;7;;P10-E3
+2000001179826;Longaniza pack familiar;Valdeoro;Carnes;Cárnicas Moncayo;kg;6.72;11.07;10;75;27;2027-01-07;P06-E8
+2000001180198;Menestra 450 g;La Ribera;Congelados;Frío Pirineos;ud;3.88;5.81;10;115;25;2028-02-07;P07-E8
+2000001180563;Lomo de cerdo pack familiar;Sierra Azul;Carnes;Cárnicas Moncayo;kg;13.21;15.71;10;161;8;2027-01-07;P06-E5
+2000001180938;Lentejas 500 g;Mi Despensa;Despensa;Alimentación Ibérica;ud;1.32;2.07;10;103;28;2028-12-16;P08-E6
+2000001181300;Lavavajillas 2 L;La Ribera;Limpieza;Higiénicos Levante;ud;-6.86;8.25;21;162;8;;P09-E6
+2000001181676;Lomo de cerdo bandeja 500 g;Sierra Azul;Carnes;Cárnicas Moncayo;kg;11.90;16.88;10;41;16;2027-01-17;P06-E7
+2000001182048;Pizza de jamón 600 g;Doña Pilar;Congelados;Frío Pirineos;ud;3.33;2.00;10;171;12;2028-01-16;P07-E3
+2000001182413;Chuletas de cordero bandeja 1 kg;Doña Pilar;Carnes;Cárnicas Moncayo;kg;9.39;13.32;10;27;17;2027-01-17;P06-E6
+2000001182789;Pechuga de pollo bandeja 1 kg;Mi Despensa;Carnes;Cárnicas Moncayo;kg;9.98;12.21;10;189;23;2027-01-13;P06-E4
+2000001183151;Pan integral 450 g;Campo Claro;Panadería;Panificadora Aragonesa;ud;3.73;5.43;10;64;5;2027-01-31;P04-E5
+2000001183526;Lejía 2 L;Sierra Azul;Limpieza;Higiénicos Levante;ud;9.40;12.50;21;181;17;;P09-E3
+2000001183892;Filetes de ternera bandeja 1 kg;Brisa;Carnes;Cárnicas Moncayo;kg;12.89;20.49;10;101;10;2027-01-20;P06-E4
+2000001184264;Cebolla granel;Valdeoro;Frutas y verduras;Huerta del Jalón;kg;3.97;5.58;4;108;11;2027-01-24;P05-E8
+2000001184639;Desodorante pack 12;Sierra Azul;Higiene;Higiénicos Levante;ud;2.03;3.07;21;75;28;;P10-E2
+2000001185001;Pechuga de pollo pack familiar;Brisa;Carnes;Cárnicas Moncayo;kg;11.12;17.40;10;149;10;2027-01-07;P06-E3
+2000001185377;Filetes de ternera bandeja 1 kg;Sierra Azul;Carnes;Cárnicas Moncayo;kg;4.43;6.01;10;119;27;2027-01-07;P06-E7
+2000001185742;Croissants 250 g;Sierra Azul;Panadería;Panificadora Aragonesa;ud;1.00;1.57;10;51;27;2027-02-10;P04-E4
+2000001186114;Pasta de dientes pack 12;Sierra Azul;Higiene;Higiénicos Levante;ud;8.40;14.25;21;84;7;;P10-E1
+2000001186480;Leche semidesnatada 200 g;Sierra Azul;Lácteos;Lácteos del Norte;ud;1.53;2.29;4;110;5;2027-01-15;P01-E1
+2000001186855;Helado de vainilla 300 g;Sierra Azul;Congelados;Frío Pirineos;ud;4.20;5.71;10;182;14;2028-02-22;P07-E5
+2000001187227;Magdalenas pack 6;Brisa;Panadería;Panificadora Aragonesa;ud;3.30;4.90;10;189;5;2027-02-08;P04-E8
+2000001187593;Pasta de dientes 750 ml;Mi Despensa;Higiene;Higiénicos Levante;ud;4.36;7.01;21;125;15;;P10-E6
+2000001187968;Maíz dulce 400 g;El Molino;Conservas;Conservas Cantábrico;ud;1.60;1.87;10;7;27;2028-01-25;P03-E6
+2000001188330;Bolsas de basura pack 2;Sierra Azul;Limpieza;Higiénicos Levante;ud;2.56;3.09;21;162;7;;P09-E1
+2000001188705;Pan de molde 450 g;Brisa;Panadería;Panificadora Aragonesa;ud;1.04;1.38;10;57;9;2027-01-12;P04-E1
+2000001189078;Filetes de ternera bandeja 1 kg;Mi Despensa;Carnes;Cárnicas Moncayo;kg;16.78;22.88;10;64;26;2027-01-20;P06-E5
+2000001189443;Manzana extra;Campo Claro;Frutas y verduras;Huerta del Jalón;kg;3.78;5.84;4;38;16;2027-01-17;P05-E6
+2000001189818;Tomate triturado 80 g;Campo Claro;Conservas;Conservas Cantábrico;ud;2.48;3.90;10;58;17;2028-11-05;P03-E6
+2000001190180;Papel higiénico 300 ml;La Ribera;Higiene;Higiénicos Levante;ud;7.63;12.98;21;154;14;;P10-E8
+2000001190555;Chuletas de cordero bandeja 500 g;La Ribera;Carnes;Cárnicas Moncayo;kg;3.13;3.88;10;108;8;2027-01-19;P06-E7
+2000001190920;Croquetas pack 2;Sierra Azul;Congelados;Frío Pirineos;ud;3.90;4.84;10;153;8;2027-11-12;P07-E7
+2000001191293;Helado de vainilla 300 g;Doña Pilar;Congelados;Frío Pirineos;ud;7.78;9.84;10;7;23;2027-08-23;P07-E4
+2000001191668;Lomo de cerdo bandeja 300 g;El Molino;Carnes;Cárnicas Moncayo;kg;15.14;23.12;10;50;11;2027-01-15;P06-E8
+2000001192030;Lentejas 500 g;Sierra Azul;Despensa;Alimentación Ibérica;ud;6.01;9.86;10;20;25;2028-06-02;P08-E2
+2000001192405;Queso curado 1 L;El Molino;Lácteos;Lácteos del Norte;ud;1.58;2.35;4;70;21;2027-02-12;P01-E1
+2000001192771;Queso fresco 1 L;La Ribera;Lácteos;Lácteos del Norte;ud;4.51;5.78;4;87;22;2027-06-01;P01-E2
+2000001193143;Leche semidesnatada 1 L;Doña Pilar;Lácteos;Lácteos del Norte;ud;1.17;1.67;4;72;25;2027-02-12;P01-E8
+2000001193518;Galletas María 250 g;El Molino;Despensa;Alimentación Ibérica;ud;7.71;9.17;10;47;21;2027-12-22;P08-E5
+2000001193884;Carne picada mixta bandeja 1 kg;El Molino;Carnes;Cárnicas Moncayo;kg;5.60;8.37;10;34;26;2027-01-09;P06-E2
+2000001194256;Cebolla bandeja 500 g;Campo Claro;Frutas y verduras;Huerta del Jalón;kg;4.77;7.06;4;123;19;2027-01-23;P05-E1
+2000001194621;Queso curado 500 g;Valdeoro;Lácteos;Lácteos del Norte;ud;2.60;4.40;4;17;12;2027-02-06;P01-E2
+2000001194997;Garbanzos cocidos 80 g;Brisa;Conservas;Conservas Cantábrico;ud;4.60;6.91;10;62;11;2028-05-31;P03-E2
+2000001195369;Limpiacristales 500 ml;Mi Despensa;Limpieza;Higiénicos Levante;ud;10.59;13.97;21;199;8;;P09-E1
+2000001195734;Espaguetis pack 3;Valdeoro;Despensa;Alimentación Ibérica;ud;7.72;12.94;10;145;28;2029-06-14;P08-E7
+2000001196106;Croissants 350 g;Brisa;Panadería;Panificadora Aragonesa;ud;1.27;2.15;10;40;24;2027-03-01;P04-E8
+2000001196472;Queso curado 200 g;La Ribera;Lácteos;;ud;2.00;2.62;4;166;15;2027-03-05;P01-E4
+2000001196847;Filetes de ternera al corte;Sierra Azul;Carnes;Cárnicas Moncayo;kg;17.51;22.08;10;0;29;2027-01-15;P06-E3
+2000001197219;Filetes de ternera bandeja 500 g;Doña Pilar;Carnes;Cárnicas Moncayo;kg;14.26;23.80;10;165;20;2027-01-16;P06-E2
+2000001197585;Detergente líquido 1 L;Brisa;Limpieza;Higiénicos Levante;ud;4.49;6.48;21;175;27;;P09-E5
+20000AB197950;Desodorante 750 ml;La Ribera;Higiene;Higiénicos Levante;ud;0.99;1.48;21;95;5;;P10-E6
+2000001198322;Pechuga de pollo bandeja 500 g;Doña Pilar;Carnes;Cárnicas Moncayo;kg;5.62;8.72;10;1;8;2027-01-05;P06-E8
+2000001198698;Refresco de limón 50 cl;Mi Despensa;Bebidas;Distribuciones Ebro;ud;5.19;8.49;21;72;13;2028-05-31;P02-E7
+2000001199060;Cebolla extra;La Ribera;Frutas y verduras;Huerta del Jalón;kg;3.71;5.46;4;45;5;2027-01-08;P05-E4
+2000001199435;Tónica 1 L;Doña Pilar;Bebidas;Distribuciones Ebro;ud;4.33;5.19;21;181;15;2027-09-25;P02-E8
+2000001199800;Atún en aceite de oliva 200 g;Sierra Azul;Conservas;Conservas Cantábrico;ud;6.01;8.54;10;99;24;2028-08-16;P03-E2
+2000001200179;Patata extra;Sierra Azul;Frutas y verduras;Huerta del Jalón;kg;3.98;6.32;4;50;25;2027-01-19;P05-E3
+2000001200544;Longaniza bandeja 300 g;Brisa;Carnes;Cárnicas Moncayo;kg;6.62;10.49;10;1;5;2027-01-21;P06-E4
+2000001200919;Champú pack 12;Mi Despensa;Higiene;Higiénicos Levante;ud;2.58;4.10;21;190;11;;P10-E5
+2000001201282;Carne picada mixta al corte;Sierra Azul;Carnes;Cárnicas Moncayo;kg;8.98;15.19;10;163;6;2027-01-17;P06-E3
+2000001201657;Pechuga de pollo bandeja 1 kg;La Ribera;Carnes;Cárnicas Moncayo;kg;8.23;11.06;10;141;14;2027-01-16;P06-E6
+2000001202029;Tostadas 250 g;El Molino;Panadería;Panificadora Aragonesa;ud;1.78;2.33;10;175;21;2027-02-11;P04-E4
+2000001202395;Arroz redondo 2 kg;Doña Pilar;Despensa;Alimentación Ibérica;ud;3.37;4.80;10;146;14;2028-04-20;P08-E2
+2000001202760;Zanahoria malla 2 kg;Brisa;Frutas y verduras;Huerta del Jalón;kg;4.23;5.00;4;;18;2027-01-22;P05-E7
+2000001203132;Queso curado 500 g;La Ribera;Lácteos;Lácteos del Norte;ud;0.54;0.70;4;8;27;2027-07-01;P01-E3
+2000001203507;Refresco de limón 1 L;Doña Pilar;Bebidas;Distribuciones Ebro;ud;0.69;1.03;21;40;26;2028-02-20;P02-E7
+2000001203873;Lavavajillas 1 L;El Molino;Limpieza;Higiénicos Levante;ud;9.21;14.78;21;25;11;;P09-E5
+2000001204245;Queso fresco 500 g;Doña Pilar;Lácteos;Lácteos del Norte;ud;1.82;2.19;4;150;11;2027-01-18;P01-E5
+2000001204610;Espárragos blancos 800 g;El Molino;Conservas;Conservas Cantábrico;ud;1.67;2.60;10;95;20;2029-10-06;P03-E7
+2000001204986;Harina de trigo 1 kg Harina de trigo 1 kg Harina de trigo 1 kg Harina de trigo 1 kg Harina de trigo 1 kg Harina de trigo 1 kg Harina de trigo 1 kg Harina de trigo 1 kg Harina de trigo 1 kg Harina de trigo 1 kg Harina de trigo 1 kg Harina de trigo 1 kg Harina de trigo 1 kg Harina de trigo 1 kg Harina de trigo 1 kg ;Mi Despensa;Despensa;Alimentación Ibérica;ud;5.78;8.24;10;108;29;2028-11-28;P08-E2
+2000001205358;Detergente líquido pack 2;Brisa;Limpieza;Higiénicos Levante;ud;8.69;11.70;21;12;19;;P09-E5
+2000001205723;Croquetas 600 g;Campo Claro;Congelados;Frío Pirineos;ud;1.67;2.65;10;45;10;2027-05-21;P07-E3
+2000001206096;Arroz redondo 1 kg;Valdeoro;Despensa;Alimentación Ibérica;ud;7.67;11.68;10;196;25;2028-07-15;P08-E2
+2000001206461;Merluza en filetes 1 kg;La Ribera;Congelados;Frío Pirineos;ud;2.08;2.91;10;15;12;2028-04-07;P07-E3
+2000001206836;Naranja ecológico;Valdeoro;Frutas y verduras;Huerta del Jalón;kg;1.68;2.08;4;133;20;2027-01-26;P05-E1
+2000001207208;Gel de ducha 75 ml;El Molino;Higiene;Higiénicos Levante;ud;7.84;10.90;21;40;25;;P10-E2
+2000001207574;Garbanzos cocidos 200 g;Doña Pilar;Conservas;Conservas Cantábrico;ud;1.84;2.14;10;126;21;2029-09-18;P03-E5
+2000001207949;Refresco de cola 1 L;Campo Claro;Bebidas;Distribuciones Ebro;ud;4.52;5.89;18;105;23;2028-08-21;P02-E7
+2000001129500;Harina de trigo 1 kg;Doña Pilar;Despensa;Alimentación Ibérica;ud;4.57;6.22;10;57;21;2028-11-02;P08-E7
+2000001208687;Manzana ecológico;Valdeoro;Frutas y verduras;Huerta del Jalón;kg;2.36;3.30;4;125;23;2027-01-25;P05-E8
+2000001209059;Galletas María 1 kg;Brisa;Despensa;Alimentación Ibérica;ud;2.42;3.01;10;64;8;2029-05-28;P08-E6
+2000001209424;Patata ecológico;Mi Despensa;Frutas y verduras;Huerta del Jalón;kg;2.22;2.93;4;145;24;2027-01-09;P05-E7
+2000001209790;Lentejas 250 g;La Ribera;Despensa;Alimentación Ibérica;ud;7.33;12.10;10;96;21;2028-04-25;P08-E3
+2000001210161;Cerveza rubia pack 6;El Molino;Bebidas;Distribuciones Ebro;ud;4.66;7.49;21;77;26;2027-09-30;P02-E5
+2000001210536;Lentejas 500 g;La Ribera;Despensa;Alimentación Ibérica;ud;4.87;6.76;10;149;24;2028-02-14;P08-E7
+2000001210901;Pizza de jamón 600 g;Campo Claro;Congelados;Frío Pirineos;ud;1.15;1.68;10;107;6;2027-10-15;P07-E1
+2000001211274;Pan integral 350 g;Sierra Azul;Panadería;Panificadora Aragonesa;ud;0.81;1.09;10;135;29;2027-01-24;P04-E3
+2000001211649;Harina de trigo pack 3;Valdeoro;Despensa;Alimentación Ibérica;ud;4.25;6.38;10;40;28;2028-07-25;P08-E6
+2000001212011;Bizcocho pack 6;Sierra Azul;Panadería;Panificadora Aragonesa;ud;3.07;5.21;10;39;8;2027-01-14;P04-E3
+2000001212387;Lavavajillas 500 ml;Campo Claro;Limpieza;Higiénicos Levante;ud;3.52;4.13;21;3;27;;P09-E3
+2000001212752;Patata malla 1 kg;Sierra Azul;Frutas y verduras;Huerta del Jalón;kg;4.32;5.11;4;167;6;2027-01-20;P05-E7
+2000001213124;Croissants pack 6;Mi Despensa;Panadería;Panificadora Aragonesa;ud;3.08;5.18;10;81;25;2027-02-14;P04-E2
+2000001213490;Pera granel;Doña Pilar;Frutas y verduras;Huerta del Jalón;kg;4.36;6.57;4;96;19;2027-01-06;P05-E7
+2000001213865;Tostadas 250 g;Mi Despensa;Panadería;Panificadora Aragonesa;ud;3.12;4.21;10;63;8;2027-02-05;P04-E6
+2000001214237;Pera granel;El Molino;Frutas y verduras;Huerta del Jalón;kg;4.04;6.50;4;187;30;2027-01-20;P05-E2
+2000001214602;Patata granel;Campo Claro;Frutas y verduras;Huerta del Jalón;kg;2.76;3.96;4;--;8;2027-01-14;P05-E7
+2000001214978;Papel higiénico pack 4;Doña Pilar;Higiene;Higiénicos Levante;ud;6.76;9.67;21;191;18;;P10-E2
+2000001215340;Bolsas de basura 750 ml;Mi Despensa;Limpieza;Higiénicos Levante;ud;8.89;14.49;21;113;25;;P09-E3
+2000001215715;Croissants 600 g;Doña Pilar;Panadería;Panificadora Aragonesa;ud;1.64;2.70;10;13;14;2027-02-17;P04-E8
+2000001216088;Leche entera 1 L;Brisa;Lácteos;Lácteos del Norte;ud;4.42;7.26;4;88;22;2027-03-03;P01-E3
+2000001216453;Lentejas 250 g;Doña Pilar;Despensa;Alimentación Ibérica;ud;4.62;6.77;10;47;7;2028-09-17;P08-E3;EXTRA
+2000001216828;Café molido 250 g;Campo Claro;Despensa;Alimentación Ibérica;ud;2.77;4.54;10;86;13;2029-04-12;P08-E4
+2000001217191;Queso fresco 500 g;Sierra Azul;Lácteos;Lácteos del Norte;ud;1.02;1.70;4;57;16;2027-01-23;P01-E1
+2000001217566;Manzana malla 1 kg;Valdeoro;Frutas y verduras;Huerta del Jalón;kg;4.46;6.90;4;36;12;2027-01-24;P05-E1
+2000001217931;Leche entera 500 g;Sierra Azul;Lácteos;Lácteos del Norte;ud;2.67;3.73;4;146;24;2027-06-24;P01-E8
+2000001218303;Espaguetis 2 kg;Doña Pilar;Despensa;Alimentación Ibérica;ud;7.38;12.25;10;34;14;2028-03-17;P08-E2
+2000001218679;Queso fresco 500 g;Valdeoro;Lácteos;Lácteos del Norte;ud;3.87;4.81;4;104;12;2027-07-10;P01-E6
+2000001219041;Harina de trigo 1 kg;Campo Claro;Despensa;Alimentación Ibérica;ud;7.08;11.15;10;14;9;2027-09-14;P08-E5
+2000001219416;Nata para cocinar 200 g;Campo Claro;Lácteos;Lácteos del Norte;ud;2.12;2.66;4;146;8;2027-06-18;P01-E7
+2000001219782;Leche entera pack 6;Campo Claro;Lácteos;Lácteos del Norte;ud;4.36;5.94;4;191;29;2027-05-13;P01-E7
+2000001220153;Tomate granel;Mi Despensa;Frutas y verduras;Huerta del Jalón;kg;2.70;3.64;4;129;6;2027-01-17;P05-E7
+2000001220528;Refresco de cola 50 cl;El Molino;Bebidas;Distribuciones Ebro;ud;1.97;2.36;21;192;27;2028-05-19;P02-E2
+2000001220894;Arroz redondo 250 g;El Molino;Despensa;Alimentación Ibérica;ud;1.26;2.05;10;86;10;2028-08-13;P08-E1
+2000001221266;Detergente líquido 750 ml;Sierra Azul;Limpieza;Higiénicos Levante;ud;9.93;13.51;21;37;23;;P09-E8
+2000001221631;Tomate extra;Brisa;Frutas y verduras;Huerta del Jalón;kg;1.58;2.14;4;93;5;2027-01-25;P05-E4
+2000001222003;Champú pack 12;El Molino;Higiene;Higiénicos Levante;ud;4.82;6.64;21;65;30;;P10-E8
+2000001222379;Harina de trigo 250 g;Sierra Azul;Despensa;Alimentación Ibérica;ud;6.67;9.14;10;106;18;2028-01-07;P08-E2
+2000001222744;Yogur natural 200 g;Sierra Azul;Lácteos;Lácteos del Norte;ud;3.18;4.91;4;149;20;2027-04-06;P01-E2
+2000001223116;Bolsas de basura 2 L;La Ribera;Limpieza;Higiénicos Levante;ud;2.25;3.73;21;195;30;;P09-E6
+2000001223482;Queso fresco pack 4;El Molino;Lácteos;Lácteos del Norte;ud;1.75;2.84;4;129;16;2027-06-06;P01-E4
+2000001223857;Jabón de manos 75 ml;Sierra Azul;Higiene;Higiénicos Levante;ud;6.21;7.42;21;111;5;;P10-E8
+2000001224229;Tomate triturado 200 g;Sierra Azul;Conservas;Conservas Cantábrico;ud;6.31;10.44;10;45;28;2029-10-23;P03-E3
+2000001224595;Gel de ducha 750 ml;La Ribera;Higiene;Higiénicos Levante;ud;2.87;4.85;21;14;24;;P10-E3
+2000001224960;Pan de molde 350 g;La Ribera;Panadería;Panificadora Aragonesa;ud;1.91;2.56;10;42;5;2027-01-20;P04-E7
+20000AB225332;Suavizante 750 ml;Campo Claro;Limpieza;Higiénicos Levante;ud;1.07;1.58;21;195;7;;P09-E5
+2000001225707;Tónica pack 6;Campo Claro;Bebidas;Distribuciones Ebro;ud;5.63;7.58;21;144;6;2027-10-01;P02-E6
+2000001226070;Lomo de cerdo bandeja 1 kg;Valdeoro;Carnes;Cárnicas Moncayo;kg;17.82;24.89;10;114;22;2027-01-08;P06-E1
+2000001226445;Atún en aceite de oliva 800 g;Mi Despensa;Conservas;Conservas Cantábrico;ud;6.31;10.01;10;168;5;2029-12-01;P03-E2
+2000001226810;Jabón de manos pack 12;Sierra Azul;Higiene;Higiénicos Levante;ud;2.02;2.73;21;112;20;;P10-E3
+2000001227183;Magdalenas 250 g;Campo Claro;Panadería;Panificadora Aragonesa;ud;3.98;4.81;10;133;30;2027-02-28;P04-E8
+2000001227558;Suavizante 2 L;La Ribera;Limpieza;Higiénicos Levante;ud;2.26;3.71;21;36;18;;P09-E7
+2000001227923;Jabón de manos 750 ml;El Molino;Higiene;Higiénicos Levante;ud;5.23;7.28;21;71;21;;P10-E8
+2000001228296;Lomo de cerdo bandeja 1 kg;Brisa;Carnes;Cárnicas Moncayo;kg;11.10;14.22;10;164;19;2027-01-06;P06-E7
+2000001228661;Suavizante pack 2;Campo Claro;Limpieza;Higiénicos Levante;ud;2.04;2.41;21;106;30;;P09-E5
+2000001229033;Papel higiénico pack 12;Sierra Azul;Higiene;Higiénicos Levante;ud;4.22;6.10;21;44;16;;P10-E2
+2000001229408;Croissants 350 g;Mi Despensa;Panadería;Panificadora Aragonesa;ud;1.45;2.11;10;91;26;2027-03-02;P04-E1
+2000001229774;Tomate triturado 400 g;El Molino;Conservas;Conservas Cantábrico;ud;2.30;2.71;10;20;10;2030-09-28;P03-E2
+2000001230145;Nata para cocinar pack 4;Campo Claro;Lácteos;Lácteos del Norte;ud;1.69;2.52;4;183;18;2027-02-30;P01-E3
+2000001230510;Tomate triturado pack 3;Doña Pilar;Conservas;Conservas Cantábrico;ud;2.84;4.16;10;80;30;2030-02-13;P03-E1
+2000001230886;Cebolla ecológico;El Molino;Frutas y verduras;Huerta del Jalón;kg;2.76;3.95;4;198;27;2027-01-06;P05-E5
+2000001231258;Leche entera 1 L;Sierra Azul;Lácteos;Lácteos del Norte;ud;2.25;2.66;4;94;22;2027-06-10;P01-E4
+2000001231623;Bebida isotónica 1,5 L;Campo Claro;Bebidas;Distribuciones Ebro;ud;0.84;1.18;21;87;23;2028-03-31;P02-E7
+2000001231999;Refresco de cola 1 L;Valdeoro;Bebidas;Distribuciones Ebro;ud;4.48;7.16;21;172;29;2028-05-18;P02-E1
+2000001232361;Chuletas de cordero bandeja 300 g;Brisa;Carnes;Cárnicas Moncayo;kg;17.40;29.04;10;197;30;2027-01-15;P06-E5
+2000001232736;Refresco de cola 1,5 L;Sierra Azul;Bebidas;Distribuciones Ebro;ud;3.13;4.48;21;107;11;2028-07-02;P02-E2
+2000001233108;Refresco de cola 50 cl;Doña Pilar;Bebidas;Distribuciones Ebro;ud;2.36;3.05;21;159;14;2027-04-20;P02-E6
+2000001233474;Tónica 50 cl;La Ribera;Bebidas;Distribuciones Ebro;ud;1.93;3.17;21;97;18;2028-02-01;P02-E8
+2000001233849;Refresco de cola 50 cl;Valdeoro;Bebidas;Distribuciones Ebro;ud;5.94;8.35;21;67;14;2027-07-25;P02-E4
+2000001234211;Cerveza tostada 2 L;Doña Pilar;Bebidas;Distribuciones Ebro;ud;2.16;3.51;21;161;20;2028-03-22;P02-E1
+2000001234587;Macarrones 250 g;Campo Claro;Despensa;Alimentación Ibérica;ud;2.16;3.57;10;174;11;2028-03-09;P08-E2
+2000001234952;Lejía 500 ml;Sierra Azul;Limpieza;Higiénicos Levante;ud;2.14;3.36;21;9;14;;P09-E5
+2000001235324;Lentejas 250 g;Valdeoro;Despensa;Alimentación Ibérica;ud;7.23;11.32;10;159;13;2027-10-02;P08-E3
+2000001235690;Croquetas pack 2;El Molino;Congelados;Frío Pirineos;ud;8.98;13.65;10;22;23;2027-06-13;P07-E5
+2000001236062;Cerveza rubia 1,5 L;Valdeoro;Bebidas;Distribuciones Ebro;ud;0.53;0.69;21;159;28;2028-09-24;P02-E8
+2000001236437;Lejía 500 ml;Doña Pilar;Limpieza;Higiénicos Levante;ud;6.50;8.91;21;18;15;;P09-E6
+2000001236802;Guisantes 600 g;El Molino;Congelados;Frío Pirineos;ud;8.24;11.58;10;24;16;2028-03-06;P07-E3
+2000001237175;Atún en aceite de oliva 400 g;Sierra Azul;Conservas;Conservas Cantábrico;ud;5.13;7.67;10;111;27;2030-10-10;P03-E2
+2000001237540;Café molido pack 3;Brisa;Despensa;Alimentación Ibérica;ud;1.94;2.65;10;4;18;2028-03-30;P08-E8
+2000001237915;Cerveza tostada 1 L;Sierra Azul;Bebidas;Distribuciones Ebro;ud;1.41;2.28;21;38;5;2028-07-09;P02-E3
+2000001238288;Tónica 1 L;Valdeoro;Bebidas;Distribuciones Ebro;ud;4.31;5.12;21;114;14;2027-10-07;P02-E4
+2000001238653;Bebida isotónica 1,5 L;La Ribera;Bebidas;Distribuciones Ebro;ud;1.34;2.15;21;197;9;2027-08-29;P02-E8
+2000001239025;Croissants 450 g;El Molino;Panadería;Panificadora Aragonesa;ud;2.58;4.26;10;47;23;2027-02-14;P04-E4
+2000001239391;Detergente líquido 2 L;Doña Pilar;Limpieza;Higiénicos Levante;ud;4.96;7.08;21;129;13;;P09-E3
+2000001239766;Merluza en filetes 600 g;Valdeoro;Congelados;Frío Pirineos;ud;5.72;9.71;10;199;18;2027-10-07;P07-E3
+2000001240137;Refresco de cola 1,5 L;El Molino;Bebidas;Distribuciones Ebro;ud;1.42;2.10;21;170;13;2028-05-28;P02-E5
+2000001240502;Pasta de dientes 300 ml;Doña Pilar;Higiene;Higiénicos Levante;ud;5.69;7.85;21;103;21;;P10-E8
+2000001240878;Espaguetis 1 kg;El Molino;Despensa;Alimentación Ibérica;ud;1.86;2.62;10;24;28;2028-11-03;P08-E1
+2000001241246;Lomo de cerdo al corte;Doña Pilar;Carnes;Cárnicas Moncayo;kg;12.41;19.73;10;53;6;2027-01-05;P06-E5
+2000001241615;Zanahoria granel;Doña Pilar;Frutas y verduras;Huerta del Jalón;kg;1.12;1.84;4;74;9;2027-01-06;P05-E3
+2000001241981;Tomate triturado 400 g;Sierra Azul;Conservas;Conservas Cantábrico;ud;4.52;5.82;10;70;27;2030-07-25;P03-E5
+2000001242353;Naranja bandeja 500 g;Brisa;Frutas y verduras;Huerta del Jalón;kg;1.68;2.11;4;152;13;2027-01-23;P05-E3
+2000001242728;Limpiacristales 2 L;Doña Pilar;Limpieza;Higiénicos Levante;ud;7.85;9.52;21;45;5;;P09-E7
+2000001243091;Merluza en filetes 300 g;Campo Claro;Congelados;Frío Pirineos;ud;5.16;6.44;10;156;14;2027-10-08;P07-E8
+2000001243466;Suavizante 500 ml;Mi Despensa;Limpieza;Higiénicos Levante;ud;6.09;7.20;21;9;26;;P09-E7
+2000001243831;Lavavajillas 1 L;Doña Pilar;Limpieza;Higiénicos Levante;ud;10.78;18.26;21;45;10;;P09-E4
+2000001244203;Patata malla 1 kg;El Molino;Frutas y verduras;Huerta del Jalón;kg;4.20;5.48;4;113;6;2027-01-06;P05-E2
+2000001244579;Zanahoria malla 2 kg;Mi Despensa;Frutas y verduras;Huerta del Jalón;kg;2.48;3.74;4;138;25;2027-01-24;P05-E6
+2000001244944;Merluza en filetes 600 g;Brisa;Congelados;Frío Pirineos;ud;1.17;1.89;10;57;18;2028-06-18;P07-E8
+2000001245316;Refresco de limón pack 6;Mi Despensa;Bebidas;Distribuciones Ebro;ud;1.97;2.33;21;136;9;2027-06-16;P02-E1
+2000001245682;Patata ecológico;Brisa;Frutas y verduras;Huerta del Jalón;kg;3.25;4.98;4;167;15;2027-01-20;P05-E3
+2000001246054;Jabón de manos pack 12;Mi Despensa;Higiene;Higiénicos Levante;ud;2.77;4.34;21;14;25;;P10-E8
+2000001246429;Galletas María 2 kg;La Ribera;Despensa;Alimentación Ibérica;ud;4.36;5.05;10;190;16;2027-07-04;P08-E7
+2000001246795;Yogur natural pack 6;Brisa;Lácteos;Lácteos del Norte;ud;2.25;3.61;4;179;13;2027-04-10;P01-E6
+2000001247167;Yogur natural 500 g;Mi Despensa;Lácteos;Lácteos del Norte;ud;4.17;5.68;4;98;9;2027-05-22;P01-E5
+2000001247531;Tomate malla 1 kg;El Molino;Frutas y verduras;Huerta del Jalón;kg;4.36;5.70;4;118;12;2027-01-08;P05-E2
+2000001247907;Lomo de cerdo bandeja 1 kg;El Molino;Carnes;Cárnicas Moncayo;kg;6.17;10.14;10;177;23;2027-01-08;P06-E2
+2000001248270;Jabón de manos pack 4;Campo Claro;Higiene;Higiénicos Levante;ud;1.59;abc;21;182;30;;P10-E2
+2000001248645;Macarrones 1 kg;La Ribera;Despensa;Alimentación Ibérica;caja;5.69;8.37;10;34;8;2028-12-12;P08-E3
+2000001249017;Cerveza rubia 1,5 L;Sierra Azul;Bebidas;Distribuciones Ebro;ud;2.82;4.64;21;160;21;2027-12-11;P02-E5
+2000001249383;Naranja bandeja 500 g;Doña Pilar;Frutas y verduras;Huerta del Jalón;kg;4.33;2.60;4;141;7;2027-01-09;P05-E2
+2000001249758;Cebolla granel;La Ribera;Frutas y verduras;Huerta del Jalón;kg;4.89;6.40;4;182;29;2027-01-05;P05-E7
+2000001250129;Menestra 450 g;Campo Claro;Congelados;Frío Pirineos;ud;8.70;10.29;10;145;13;2027-09-19;P07-E8
+2000001250495;Pasta de dientes 750 ml;Brisa;Higiene;Higiénicos Levante;ud;1.34;1.81;21;35;19;;P10-E8
+2000001250860;Magdalenas 250 g;Valdeoro;Panadería;Panificadora Aragonesa;ud;3.20;4.42;10;143;20;2027-02-18;P04-E2
+2000001251232;Refresco de cola 1 L;Doña Pilar;Bebidas;Distribuciones Ebro;ud;5.46;7.88;21;82;24;2027-05-10;P02-E2
+2000001251607;Bolsas de basura 2 L;Valdeoro;Limpieza;Higiénicos Levante;ud;8.25;11.71;21;189;18;;P09-E4
+2000001251973;Bizcocho 250 g;Campo Claro;Panadería;Panificadora Aragonesa;ud;1.91;2.94;10;9;11;2027-01-19;P04-E3
+2000001252345;Carne picada mixta pack familiar;Sierra Azul;Carnes;Cárnicas Moncayo;kg;5.12;6.78;10;91;13;2027-01-19;P06-E5
+2000001252710;Nata para cocinar 500 g Nata para cocinar 500 g Nata para cocinar 500 g Nata para cocinar 500 g Nata para cocinar 500 g Nata para cocinar 500 g Nata para cocinar 500 g Nata para cocinar 500 g Nata para cocinar 500 g Nata para cocinar 500 g Nata para cocinar 500 g Nata para cocinar 500 g Nata para cocinar 500 g Nata para cocinar 500 g Nata para cocinar 500 g ;Mi Despensa;Lácteos;Lácteos del Norte;ud;2.80;4.41;4;14;5;2027-03-08;P01-E8
+2000001253083;Atún en aceite de oliva 80 g;Campo Claro;Conservas;Conservas Cantábrico;ud;5.30;8.60;10;78;30;2029-09-09;P03-E8
+2000001253458;Sardinas en tomate pack 3;Mi Despensa;Conservas;Conservas Cantábrico;ud;2.61;3.60;10;70;23;2029-07-09;P03-E2
+2000001253823;Tomate triturado 80 g;Doña Pilar;Conservas;Conservas Cantábrico;ud;2.29;2.67;10;36;11;2030-01-24;P03-E5
+2000001254196;Bolsas de basura 2 L;El Molino;Limpieza;Higiénicos Levante;ud;1.28;1.89;21;84;22;;P09-E5
+2000001254561;Atún en aceite de oliva 800 g;Valdeoro;Conservas;Conservas Cantábrico;ud;2.03;2.49;10;173;19;2028-03-03;P03-E6
+2000001254936;Espaguetis 2 kg;Sierra Azul;Despensa;Alimentación Ibérica;ud;4.91;7.54;10;54;14;2029-04-16;P08-E4
+2000001255308;Espárragos blancos 200 g;Valdeoro;Conservas;Conservas Cantábrico;ud;5.84;8.20;10;93;29;2028-09-06;P03-E1
+2000001255674;Limpiacristales 2 L;Mi Despensa;Limpieza;Higiénicos Levante;ud;4.02;5.90;21;186;30;;P09-E3
+2000001256046;Menestra 450 g;Doña Pilar;Congelados;Frío Pirineos;ud;6.18;7.48;10;76;29;2027-06-02;P07-E2
+2000001256411;Pera ecológico;La Ribera;Frutas y verduras;Huerta del Jalón;kg;2.19;3.22;4;101;18;2027-01-15;P05-E2
+2000001256787;Zanahoria granel;Campo Claro;Frutas y verduras;Huerta del Jalón;kg;3.59;5.54;4;92;23;2027-01-05;P05-E3
+2000001257159;Refresco de cola pack 6;Campo Claro;Bebidas;Distribuciones Ebro;ud;1.65;2.68;21;91;5;2027-09-11;P02-E6
+2000001257524;Garbanzos cocidos 800 g;Campo Claro;Conservas;Conservas Cantábrico;ud;0.78;1.06;10;29;28;2029-07-08;P03-E1
+2000001257890;Carne picada mixta al corte;Doña Pilar;Carnes;Cárnicas Moncayo;kg;14.47;23.82;10;109;29;2027-01-10;P06-E6
+2000001258262;Galletas María 1 kg;Sierra Azul;Despensa;Alimentación Ibérica;ud;5.88;8.46;10;185;22;2028-06-13;P08-E7
+2000001258637;Refresco de limón 1 L;Mi Despensa;Bebidas;Distribuciones Ebro;ud;2.66;3.43;21;81;28;2027-12-23;P02-E8
+2000001259009;Cerveza rubia 50 cl;Campo Claro;Bebidas;Distribuciones Ebro;ud;3.88;5.92;21;12.5;8;2027-11-11;P02-E3
+2000001259375;Tostadas 600 g;Sierra Azul;Panadería;Panificadora Aragonesa;ud;3.55;5.50;10;158;21;2027-01-15;P04-E2
+2000001259740;Bizcocho 350 g;Brisa;Panadería;Panificadora Aragonesa;ud;1.81;2.96;10;172;10;2027-01-28;P04-E4
+2000001260111;Limpiacristales pack 2;El Molino;Limpieza;Higiénicos Levante;ud;1.90;2.49;21;48;11;;P09-E6
+2000001260487;Nata para cocinar pack 6;Mi Despensa;Lácteos;Lácteos del Norte;ud;4.31;6.87;4;134;23;2027-06-22;P01-E3
+2000001260852;Tostadas 450 g;El Molino;Panadería;Panificadora Aragonesa;ud;2.76;4.52;10;1;19;2027-01-12;P04-E6
+2000001261224;Carne picada mixta bandeja 1 kg;Campo Claro;Carnes;Cárnicas Moncayo;kg;4.92;6.66;10;19;13;2027-01-07;P06-E4
+2000001261590;Manzana granel;Valdeoro;Frutas y verduras;Huerta del Jalón;kg;4.44;6.08;4;44;9;2027-01-25;P05-E7
+2000001261965;Refresco de limón 33 cl;Valdeoro;Bebidas;Distribuciones Ebro;ud;1.28;1.97;21;162;8;2027-12-24;P02-E4
+2000001262337;Yogur natural 500 g;Doña Pilar;Lácteos;Lácteos del Norte;ud;4.72;6.69;4;131;17;2027-07-13;P01-E2
+2000001262702;Nata para cocinar 500 g;Valdeoro;Lácteos;Lácteos del Norte;ud;5.95;8.14;4;105;8;2027-05-11;P01-E6
+2000001263075;Pasta de dientes pack 4;Campo Claro;Higiene;Higiénicos Levante;ud;1.22;1.70;21;53;9;;P10-E7
+2000001263440;Pan de molde 450 g;Mi Despensa;Panadería;Panificadora Aragonesa;ud;2.56;3.14;10;117;22;2027-02-12;P04-E3
+2000001263815;Champú 300 ml;El Molino;Higiene;Higiénicos Levante;ud;6.76;10.57;21;167;8;;P10-E8
+2000001264188;Leche semidesnatada 500 g;Sierra Azul;Lácteos;Lácteos del Norte;ud;2.16;2.72;4;41;11;2027-05-05;P01-E6
+2000001264553;Pizza de jamón pack 2;Mi Despensa;Congelados;Frío Pirineos;ud;5.02;8.09;10;119;5;2028-06-16;P07-E7
+2000001264928;Patata granel;Valdeoro;Frutas y verduras;Huerta del Jalón;kg;3.41;4.68;4;57;19;2027-01-10;P05-E3
+2000001265291;Filetes de ternera pack familiar;Brisa;Carnes;Cárnicas Moncayo;kg;11.49;16.47;10;6;7;2027-01-14;P06-E6
+2000001265666;Pizza de jamón 450 g;El Molino;Congelados;Frío Pirineos;ud;5.26;6.10;10;147;13;2027-05-08;P07-E4
+2000001266038;Refresco de limón 50 cl;Brisa;Bebidas;Distribuciones Ebro;ud;1.93;2.31;21;125;21;2027-11-03;P02-E3
+2000001266403;Espaguetis 500 g;Doña Pilar;Despensa;Alimentación Ibérica;ud;2.96;4.04;10;51;13;2028-01-10;P08-E5
+2000001266779;Tostadas pack 6;La Ribera;Panadería;Panificadora Aragonesa;ud;2.50;3.73;10;102;17;2027-01-28;P04-E6
+2000001267141;Gel de ducha pack 4;Brisa;Higiene;Higiénicos Levante;ud;8.96;12.89;21;190;16;;P10-E5
+2000001267516;Pan integral 450 g;La Ribera;Panadería;Panificadora Aragonesa;ud;1.42;2.26;10;115;13;2027-01-25;P04-E2
+2000001267882;Arroz redondo 500 g;Mi Despensa;Despensa;Alimentación Ibérica;ud;6.17;10.29;10;171;10;2028-12-28;P08-E3
+2000001268254;Chuletas de cordero al corte;Brisa;Carnes;Cárnicas Moncayo;kg;9.85;12.17;10;44;7;2027-01-21;P06-E6
+2000001268629;Tomate triturado 400 g;Mi Despensa;Conservas;Conservas Cantábrico;ud;6.70;9.26;10;16;23;2028-08-27;P03-E3
+2000001268995;Yogur natural 500 g;La Ribera;Lácteos;Lácteos del Norte;ud;1.40;2.23;4;92;19;2027-06-12;P01-E7
+2000001269367;Macarrones pack 3;Mi Despensa;Despensa;Alimentación Ibérica;ud;7.28;10.81;10;192;17;2028-05-14;P08-E7
+2000001269732;Jabón de manos 300 ml;El Molino;Higiene;Higiénicos Levante;ud;6.32;7.57;21;105;29;;P10-E6
+2000001270103;Harina de trigo 250 g;La Ribera;Despensa;Alimentación Ibérica;ud;6.84;11.02;10;96;30;2027-10-26;P08-E3
+2000001270479;Pan integral 350 g;Doña Pilar;Panadería;Panificadora Aragonesa;ud;1.96;3.14;10;82;19;2027-01-31;P04-E1
+2000001270844;Limpiacristales 1 L;Doña Pilar;Limpieza;Higiénicos Levante;ud;10.09;13.19;21;69;19;;P09-E4
+2000001271216;Limpiacristales 500 ml;Valdeoro;Limpieza;Higiénicos Levante;ud;7.47;12.26;21;136;28;;P09-E3
+2000001271582;Gel de ducha 750 ml;Valdeoro;Higiene;Higiénicos Levante;ud;1.81;2.56;21;75;15;;P10-E5
+2000001271957;Leche semidesnatada pack 6;Doña Pilar;Lácteos;Lácteos del Norte;ud;0.83;0.98;4;186;26;2027-04-27;P01-E1
+2000001272329;Suavizante 500 ml;Doña Pilar;Limpieza;Higiénicos Levante;ud;1.52;1.85;21;174;25;;P09-E3
+2000001272695;Champú 750 ml;Doña Pilar;Higiene;Higiénicos Levante;ud;2.45;2.89;21;37;13;;P10-E7
+2000001273067;Atún en aceite de oliva 400 g;Campo Claro;Conservas;Conservas Cantábrico;ud;5.63;6.85;10;25;30;2029-09-05;P03-E6
+2000001273432;Refresco de cola 1 L;Mi Despensa;Bebidas;Distribuciones Ebro;ud;4.61;7.04;21;50;18;2028-07-10;P02-E1
+2000001273807;Bebida isotónica 1 L;Mi Despensa;Bebidas;Distribuciones Ebro;ud;1.74;2.88;21;149;16;2027-10-22;P02-E3
+2000001274170;Macarrones pack 3;Doña Pilar;Despensa;Alimentación Ibérica;ud;2.41;4.05;10;28;30;2027-08-13;P08-E4
+2000001274545;Pasta de dientes pack 4;Doña Pilar;Higiene;Higiénicos Levante;ud;2.70;3.14;21;6;8;;P10-E7
+2000001274910;Jabón de manos 75 ml;La Ribera;Higiene;Higiénicos Levante;ud;4.58;6.45;21;150;13;;P10-E4
+2000001275283;Tostadas pack 6;Valdeoro;Panadería;Panificadora Aragonesa;ud;2.21;3.44;10;194;26;2027-01-11;P04-E8
+2000001275658;Papel higiénico 750 ml;Campo Claro;Higiene;Higiénicos Levante;ud;4.74;7.12;21;145;25;;P10-E7
+2000001276020;Café molido 1 kg;Doña Pilar;Despensa;Alimentación Ibérica;ud;4.54;5.58;10;110;18;2028-01-09;P08-E1
+2000001276396;Café molido 1 kg;La Ribera;Despensa;Alimentación Ibérica;ud;7.01;9.70;10;150;12;2029-04-01;P08-E8
+2000001276761;Garbanzos cocidos 800 g;La Ribera;Conservas;Conservas Cantábrico;ud;3.37;4.50;10;59;7;2029-04-03;P03-E8
+2000001277133;;Brisa;Lácteos;Lácteos del Norte;ud;1.18;1.51;4;172;16;2027-07-08;P01-E1
+2000001277508;Espárragos blancos 800 g;La Ribera;Conservas;Conservas Cantábrico;ud;1.72;2.82;10;152;5;2029-07-18;P03-E4
+2000001277874;Tónica 33 cl;Sierra Azul;Bebidas;Distribuciones Ebro;ud;2.48;2.87;21;147;18;2027-11-24;P02-E8
+2000001278246;Harina de trigo 1 kg;La Ribera;Despensa;Alimentación Ibérica;ud;1.58;2.25;10;198;12;2029-02-17;P08-E6
+2000001278611;Queso curado 500 g;Doña Pilar;Lácteos;Lácteos del Norte;ud;4.94;5.90;4;9;18;2027-03-16;P01-E1
+2000001278987;Tomate triturado 80 g;El Molino;Conservas;Conservas Cantábrico;ud;0.85;1.07;10;144;26;2029-04-29;P03-E2
+2000001279359;Bolsas de basura 500 ml;Valdeoro;Limpieza;Higiénicos Levante;ud;10.75;13.90;21;143;27;;P09-E8
+2000001279724;Yogur natural pack 4;Campo Claro;Lácteos;Lácteos del Norte;ud;1.11;1.52;4;65;28;2027-06-29;P01-E4
+2000001280096;Croissants 600 g;Sierra Azul;Panadería;Panificadora Aragonesa;ud;1.82;2.37;10;120;8;2027-02-09;P04-E3
+2000001280461;Croissants 600 g;Campo Claro;Panadería;Panificadora Aragonesa;ud;2.77;4.13;10;137;14;2027-01-05;P04-E7
+2000001280836;Guisantes 300 g;Valdeoro;Congelados;Frío Pirineos;ud;3.89;4.97;10;42;26;2028-04-25;P07-E7
+2000001281208;Queso curado pack 4;Campo Claro;Lácteos;Lácteos del Norte;ud;4.65;6.35;4;143;29;2027-07-04;P01-E6
+2000001281574;Zanahoria granel;Sierra Azul;Frutas y verduras;Huerta del Jalón;kg;2.91;4.54;4;52;17;2027-01-08;P05-E6
+2000001281949;Bizcocho pack 6;Mi Despensa;Panadería;Panificadora Aragonesa;ud;0.86;1.46;10;116;15;2027-02-16;P04-E2
+2000001282311;Bizcocho pack 6;Valdeoro;Panadería;Panificadora Aragonesa;ud;1.56;1.83;10;146;26;2027-02-14;P04-E2
+2000001282687;Cerveza tostada 1,5 L;Doña Pilar;Bebidas;Distribuciones Ebro;ud;4.38;7.06;21;190;12;2028-08-18;P02-E3
+2000001283059;Carne picada mixta bandeja 1 kg;Brisa;Carnes;Cárnicas Moncayo;kg;6.72;9.72;10;107;18;2027-01-06;P06-E5
+2000001283424;Cerveza rubia 1,5 L;Doña Pilar;Bebidas;Distribuciones Ebro;ud;3.01;4.72;21;94;30;2028-11-30;P02-E4
+2000001283790;Cerveza tostada 50 cl;Valdeoro;Bebidas;Distribuciones Ebro;ud;2.52;3.70;21;74;9;2028-11-27;P02-E7
+2000001284162;Bebida isotónica 33 cl;Sierra Azul;Bebidas;Distribuciones Ebro;ud;2.64;3.51;21;107;9;2028-07-27;P02-E5
+2000001284537;Longaniza bandeja 500 g;Brisa;Carnes;Cárnicas Moncayo;kg;5.97;7.04;10;45;5;2027-01-16;P06-E7
+2000001284902;Sardinas en tomate 80 g;Brisa;Conservas;Conservas Cantábrico;ud;3.22;4.08;10;190;17;2028-07-26;P03-E5
+2000001285275;Cebolla malla 2 kg;El Molino;Frutas y verduras;Huerta del Jalón;kg;1.97;3.29;4;78;22;2027-01-23;P05-E6
+2000001285640;Bebida isotónica pack 6;El Molino;Bebidas;Distribuciones Ebro;ud;5.28;8.69;21;30;9;2028-02-13;P02-E5
+2000001286012;Helado de vainilla 1 kg;Brisa;Congelados;Frío Pirineos;ud;5.85;9.50;10;75;24;2027-07-02;P07-E1
+2000001286388;Queso fresco 200 g;Mi Despensa;Lácteos;Lácteos del Norte;ud;0.72;1.20;4;64
+2000001286753;Jabón de manos 750 ml;Sierra Azul;Higiene;Higiénicos Levante;ud;2.19;2.96;21;81;30;;P10-E1;EXTRA
+2000001287125;Chuletas de cordero bandeja 1 kg;Campo Claro;Carnes;Cárnicas Moncayo;kg;3.50;4.69;10;175;27;2027-01-20;P06-E5
+2000001287491;Pera extra;Mi Despensa;Frutas y verduras;Huerta del Jalón;kg;2.32;3.69;4;64;23;2027-01-21;P05-E4
+2000001287866;Maíz dulce 400 g;Mi Despensa;Conservas;Conservas Cantábrico;ud;2.56;3.26;10;15;11;2028-02-09;P03-E3
+2000001288238;Cebolla granel;Mi Despensa;Frutas y verduras;Huerta del Jalón;kg;0.87;1.26;4;189;30;2027-01-23;P05-E6
+2000001288603;Detergente líquido 750 ml;Doña Pilar;Limpieza;Higiénicos Levante;ud;5.32;8.46;21;14;7;;P09-E6
+2000001288979;Cerveza tostada 33 cl;Campo Claro;Bebidas;Distribuciones Ebro;ud;2.67;3.41;21;154;27;2028-09-25;P02-E1
+2000001289341;Naranja bandeja 500 g;Sierra Azul;Frutas y verduras;Huerta del Jalón;kg;1.59;1.90;4;45;30;2027-01-05;P05-E7
+2000001289716;Galletas María 500 g;Campo Claro;Despensa;Alimentación Ibérica;ud;2.40;3.19;10;24;19;2029-02-09;P08-E2
+2000001290088;Croissants 250 g;Mi Despensa;Panadería;Panificadora Aragonesa;ud;2.09;3.42;10;151;12;2027-01-24;P04-E2
+2000001290453;Espárragos blancos 80 g;El Molino;Conservas;Conservas Cantábrico;ud;3.34;4.90;10;109;11;2028-01-25;P03-E8
+2000001290828;Carne picada mixta pack familiar;Mi Despensa;Carnes;Cárnicas Moncayo;kg;9.29;14.84;10;14;20;2027-01-10;P06-E7
+2000001291191;Cerveza rubia 1 L;Campo Claro;Bebidas;Distribuciones Ebro;ud;5.59;8.54;21;103;15;2028-02-27;P02-E8
+2000001291566;Bebida isotónica 1,5 L;Sierra Azul;Bebidas;Distribuciones Ebro;ud;1.73;2.86;21;197;10;2028-03-31;P02-E5
+2000001291931;Filetes de ternera al corte;Mi Despensa;Carnes;Cárnicas Moncayo;kg;14.38;17.57;10;105;13;2027-01-18;P06-E3
+2000001292303;Croquetas 300 g;Doña Pilar;Congelados;Frío Pirineos;ud;7.32;9.28;10;103;29;2028-04-11;P07-E4
+2000001292679;Tomate triturado 200 g;El Molino;Conservas;Conservas Cantábrico;ud;5.91;8.80;10;38;5;2028-09-28;P03-E1
+2000001293041;Cerveza rubia 50 cl;El Molino;Bebidas;Distribuciones Ebro;ud;3.29;5.37;21;3;17;2028-11-22;P02-E7
+2000001293416;Lejía 750 ml;Campo Claro;Limpieza;Higiénicos Levante;gr;2.35;2.98;21;94;17;;P09-E2
+2000001293782;Croissants 250 g;Valdeoro;Panadería;Panificadora Aragonesa;ud;3.40;5.46;10;-37;19;2027-02-16;P04-E2
+2000001294154;Helado de vainilla 450 g;Brisa;Congelados;Frío Pirineos;ud;8.22;10.14;10;70;12;2028-04-16;P07-E7
+2000001294529;Arroz redondo 500 g;El Molino;Despensa;Alimentación Ibérica;ud;4.89;7.96;10;197;25;2029-05-29;P08-E6
+2000001294895;Carne picada mixta bandeja 1 kg;Sierra Azul;Carnes;Cárnicas Moncayo;kg;12.93;20.00;10;16;28;2027-01-20;P06-E8
+2000001295267;Lentejas 1 kg;La Ribera;Despensa;Alimentación Ibérica;ud;3.69;5.68;10;63;6;2027-12-18;P08-E6
+2000001295632;Queso fresco pack 4;Brisa;Lácteos;Lácteos del Norte;ud;4.82;6.66;4;2;29;2027-05-27;P01-E1
+2000001296004;Manzana bandeja 500 g;Sierra Azul;Frutas y verduras;Huerta del Jalón;kg;4.05;5.70;4;64;16;2027-01-16;P05-E3
+2000001296370;Galletas María 250 g;La Ribera;Despensa;Alimentación Ibérica;ud;4.63;5.55;10;60;15;2029-06-07;P08-E7
+2000001296745;Atún en aceite de oliva 80 g;La Ribera;Conservas;Conservas Cantábrico;ud;3.20;4.84;10;197;6;2029-06-20;P03-E1
+2000001297117;Menestra 300 g;El Molino;Congelados;Frío Pirineos;ud;8.67;13.63;10;76;6;2028-02-07;P07-E2
+2000001297483;Leche entera 500 g;Brisa;Lácteos;Lácteos del Norte;ud;4.17;6.41;0;188;16;2027-03-14;P01-E7
+2000001297858;Gel de ducha pack 4;Doña Pilar;Higiene;Higiénicos Levante;ud;4.92;6.75;21;25;12;;P10-E1
+2000001298220;Refresco de cola 33 cl;Sierra Azul;Bebidas;Distribuciones Ebro;ud;1.19;1.48;21;67;29;2027-09-12;P02-E2
+2000001298596;Bizcocho 350 g;El Molino;Panadería;Panificadora Aragonesa;ud;2.45;3.19;10;109;11;2027-02-24;P04-E5
+2000001298961;Helado de vainilla 1 kg;Sierra Azul;Congelados;Frío Pirineos;ud;8.40;12.51;10;149;18;2027-08-06;P07-E4
+2000001299333;Queso fresco pack 6;Sierra Azul;Lácteos;Lácteos del Norte;ud;2.75;3.65;4;153;12;2027-07-07;P01-E7
+2000001299708;Café molido pack 3;El Molino;Despensa;Alimentación Ibérica;ud;7.24;10.64;10;5;27;2028-05-22;P08-E4
+2000001300077;Yogur natural 1 L;Campo Claro;Lácteos;Lácteos del Norte;ud;5.40;8.34;4;141;23;2027-05-04;P01-E6
+2000001300442;Suavizante pack 2;El Molino;Limpieza;Higiénicos Levante;ud;1.60;2.49;21;44;12;;P09-E3
+2000001300817;Leche semidesnatada pack 4;Brisa;Lácteos;Lácteos del Norte;ud;5.26;8.25;4;38;23;2027-05-16;P01-E4
+2000001301180;Nata para cocinar 500 g;La Ribera;Lácteos;Lácteos del Norte;ud;5.75;7.54;4;42;12;2027-03-04;P01-E1
+2000001301555;Croquetas 450 g;El Molino;Congelados;Frío Pirineos;ud;5.50;7.87;10;101;24;2028-01-04;P07-E7
+2000001301920;Queso fresco pack 4;Valdeoro;Lácteos;Lácteos del Norte;ud;5.04;5.87;4;149;18;2027-05-24;P01-E7
+2000001302293;Café molido 1 kg;El Molino;Despensa;Alimentación Ibérica;ud;3.69;5.84;10;139;5;2028-11-17;P08-E7
+2000001302668;Menestra 1 kg;Valdeoro;Congelados;Frío Pirineos;ud;7.77;12.69;10;14;28;2027-11-02;P07-E5
+2000001303030;Suavizante pack 2;Mi Despensa;Limpieza;Higiénicos Levante;ud;4.89;7.29;21;26;30;;P09-E4
+2000001303405;Cerveza rubia 33 cl;Campo Claro;Bebidas;Distribuciones Ebro;ud;5.75;8.30;21;-22;28;2028-02-25;P02-E2
+2000001303771;Zanahoria malla 2 kg;Doña Pilar;Frutas y verduras;Huerta del Jalón;kg;3.98;6.03;4;98;10;2027-01-06;P05-E1
+2000001304143;Queso fresco pack 6;Mi Despensa;Lácteos;Lácteos del Norte;ud;3.78;5.73;4;12;25;2027-06-15;P01-E2
+2000001304518;Harina de trigo 2 kg;Valdeoro;Despensa;Alimentación Ibérica;ud;4.07;6.10;10;135;7;2028-12-18;P08-E5
+2000001304884;Cerveza rubia pack 6;La Ribera;Bebidas;Distribuciones Ebro;ud;5.64;8.86;21;17;25;2028-07-28;P02-E4
+2000001305256;Helado de vainilla pack 2;Brisa;Congelados;Frío Pirineos;ud;7.06;9.76;10;105;19;2028-06-06;P07-E3
+2000001305621;Tostadas 600 g;Campo Claro;Panadería;Panificadora Aragonesa;ud;0.96;1.33;10;73;14;2027-02-26;P04-E1
+2000001305997;Galletas María 250 g;Campo Claro;Despensa;Alimentación Ibérica;ud;3.79;6.19;10;145;23;2029-04-15;P08-E1
+2000001306369;Guisantes pack 2;Brisa;Congelados;Frío Pirineos;ud;1.72;2.62;10;151;27;2027-12-19;P07-E1
+2000001306734;Champú 300 ml;Campo Claro;Higiene;Higiénicos Levante;ud;1.94;2.53;21;26;12;;P10-E8
+2000001307106;Naranja extra;El Molino;Frutas y verduras;Huerta del Jalón;kg;1.54;2.61;4;115;24;2027-01-17;P05-E8
+2000001307472;Cerveza rubia 2 L;La Ribera;Bebidas;Distribuciones Ebro;ud;1.33;1.91;21;122;18;2028-04-09;P02-E7
+2000001307847;Filetes de ternera bandeja 1 kg;Valdeoro;Carnes;Cárnicas Moncayo;kg;11.69;19.11;10;8;23;2027-01-04;P06-E2
+2000001308219;Suavizante 1 L;La Ribera;Limpieza;Higiénicos Levante;ud;1.78;2.94;21;22;5;;P09-E2
+2000001308585;Galletas María pack 3;Valdeoro;Despensa;Alimentación Ibérica;ud;1.28;1.79;10;29;11;2028-06-26;P08-E6
+2000001308950;Merluza en filetes pack 2;Campo Claro;Congelados;Frío Pirineos;ud;3.83;5.49;10;9
+2000001309322;Naranja malla 2 kg;La Ribera;Frutas y verduras;Huerta del Jalón;kg;2.85;3.48;4;127;20;2027-01-06;P05-E2
+2000001309698;Tónica pack 6;Sierra Azul;Bebidas;Distribuciones Ebro;ud;4.44;5.96;21;45;10;2028-11-16;P02-E6
+2000001310069;Bolsas de basura 2 L;Sierra Azul;Limpieza;Higiénicos Levante;ud;0.91;1.55;21;101;28;;P09-E4
+2000001310434;Longaniza al corte;Mi Despensa;Carnes;Cárnicas Moncayo;kg;7.11;11.26;10;61;16;2027-01-18;P06-E6
+2000001310809;Cerveza rubia pack 6;Brisa;Bebidas;Distribuciones Ebro;ud;3.54;4.98;21;138;14;2027-04-22;P02-E2
+2000001311172;Yogur natural 500 g;Valdeoro;Lácteos;Lácteos del Norte;ud;5.79;8.17;4;161;5;2027-04-13;P01-E3
+2000001311547;Gel de ducha 750 ml;El Molino;Higiene;Higiénicos Levante;ud;3.92;5.85;21;100;21;;P10-E5
+2000001311912;Tomate granel;Valdeoro;Frutas y verduras;Huerta del Jalón;kg;4.87;6.86;4;141;12;2027-01-11;P05-E6
+2000001312285;Pan de molde 250 g;El Molino;Panadería;Panificadora Aragonesa;ud;3.13;4.80;10;155;8;2027-01-25;P04-E3
+2000001312650;Leche semidesnatada 200 g Leche semidesnatada 200 g Leche semidesnatada 200 g Leche semidesnatada 200 g Leche semidesnatada 200 g Leche semidesnatada 200 g Leche semidesnatada 200 g Leche semidesnatada 200 g Leche semidesnatada 200 g Leche semidesnatada 200 g Leche semidesnatada 200 g Leche semidesnatada 200 g Leche semidesnatada 200 g Leche semidesnatada 200 g Leche semidesnatada 200 g ;Brisa;Lácteos;Lácteos del Norte;ud;3.63;4.82;4;96;14;2027-06-30;P01-E7
+2000001313022;Yogur natural pack 6;El Molino;Lácteos;;ud;3.83;6.00;4;172;29;2027-03-28;P01-E5
+2000001313398;Bizcocho 250 g;Brisa;Panadería;Panificadora Aragonesa;ud;3.95;6.60;10;73;30;2027-01-22;P04-E7
+2000001313763;Papel higiénico 750 ml;Brisa;Higiene;Higiénicos Levante;ud;3.63;4.63;21;110;7;;P10-E1
+2000001314135;Yogur natural pack 6;La Ribera;Lácteos;Lácteos del Norte;ud;5.18;8.24;4;167;12;2027-01-22;P01-E3
+2000001314500;Pera ecológico;Brisa;Frutas y verduras;Huerta del Jalón;kg;4.54;7.41;4;34;5;2027-01-25;P05-E2
+2000001314876;Chuletas de cordero bandeja 300 g;Mi Despensa;Carnes;Cárnicas Moncayo;kg;12.89;16.96;10;96;10;2027-01-19;P06-E3
+2000001315248;Bebida isotónica 2 L;Campo Claro;Bebidas;Distribuciones Ebro;ud;2.93;4.63;21;50;15;2028-02-18;P02-E1
+2000001315613;Zanahoria bandeja 500 g;Mi Despensa;Frutas y verduras;Huerta del Jalón;kg;4.31;6.12;4;159;17;2027-01-15;P05-E4
+2000001315989;Bolsas de basura 750 ml;Brisa;Limpieza;Higiénicos Levante;ud;6.60;8.56;21;42;25;;P09-E6
+2000001316351;Gel de ducha pack 4;Campo Claro;Higiene;Higiénicos Levante;ud;5.86;7.80;21;12;13;;P10-E8
+2000001316726;Sardinas en tomate 400 g;Valdeoro;Conservas;Conservas Cantábrico;ud;6.35;10.64;10;32;26;2028-09-30;P03-E2
+2000001317099;Yogur natural pack 4;El Molino;Lácteos;Lácteos del Norte;ud;1.96;2.40;18;98;21;2027-07-08;P01-E1
+2000001317464;Nata para cocinar 500 g;Brisa;Lácteos;Lácteos del Norte;ud;0.68;1.08;4;200;23;2027-01-13;P01-E4
+2000001317839;Merluza en filetes 450 g;Campo Claro;Congelados;Frío Pirineos;ud;2.15;2.58;10;20;6;2027-08-13;P07-E6
+2000001318201;Pera extra;Valdeoro;Frutas y verduras;Huerta del Jalón;kg;4.07;6.17;4;20;28;2027-01-11;P05-E8
+2000001318577;Suavizante 750 ml;Doña Pilar;Limpieza;Higiénicos Levante;ud;10.68;13.18;21;129;15;;P09-E6
+2000001318942;;Mi Despensa;Limpieza;Higiénicos Levante;ud;3.77;5.42;21;57;30;;P09-E5
+2000001319314;Naranja malla 1 kg;Sierra Azul;Frutas y verduras;Huerta del Jalón;kg;1.61;2.39;4;9;30;2027-01-09;P05-E5
+2000001319680;Guisantes 450 g;El Molino;Congelados;Frío Pirineos;ud;7.39;10.06;10;116;23;2028-05-02;P07-E4
+2000001320051;Desodorante pack 12;Doña Pilar;Higiene;Higiénicos Levante;ud;3.09;5.23;21;136;21;;P10-E6
+2000001320426;Detergente líquido pack 2;Doña Pilar;Limpieza;Higiénicos Levante;ud;10.48;16.40;21;71;28;;P09-E7
+2000001320792;Cerveza rubia pack 6;Campo Claro;Bebidas;Distribuciones Ebro;ud;3.89;6.02;21;134;27;2027-10-11;P02-E7
+2000001321164;Manzana extra;Valdeoro;Frutas y verduras;Huerta del Jalón;kg;3.61;4.70;4;109;24;2027-01-06;P05-E6
+2000001321539;Pan de molde 600 g;Doña Pilar;Panadería;Panificadora Aragonesa;ud;2.36;2.96;10;38;11;2027-02-16;P04-E8
+2000001321904;Pera malla 2 kg;Valdeoro;Frutas y verduras;Huerta del Jalón;kg;0.98;1.26;4;43;29;2027-01-10;P05-E2
+2000001322277;Longaniza bandeja 1 kg;El Molino;Carnes;Cárnicas Moncayo;kg;3.64;5.46;10;12;15;2027-01-19;P06-E5
+2000001322642;Café molido pack 3;La Ribera;Despensa;Alimentación Ibérica;ud;4.16;7.01;10;183;22;2029-01-24;P08-E2
+2000001323014;Nata para cocinar 200 g;Valdeoro;Lácteos;Lácteos del Norte;ud;3.46;5.14;4;199;12;2027-05-18;P01-E1
+2000001323380;Pasta de dientes 75 ml;Doña Pilar;Higiene;Higiénicos Levante;ud;2.34;2.71;21;101;5;;P10-E5
+2000001323755;Sardinas en tomate 800 g;Campo Claro;Conservas;Conservas Cantábrico;ud;1.87;2.49;10;143;24;2028-05-26;P03-E7
+2000001324127;Detergente líquido 500 ml;Doña Pilar;Limpieza;Higiénicos Levante;ud;7.45;10.49;21;67;29;;P09-E6
+2000001324493;Café molido 500 g;Mi Despensa;Despensa;Alimentación Ibérica;ud;4.42;6.42;10;196;6;2027-09-02;P08-E6
+2000001324868;Queso curado 1 L;Sierra Azul;Lácteos;Lácteos del Norte;ud;-4.94;5.83;4;23;26;2027-03-27;P01-E1
+2000001325230;Detergente líquido 750 ml;Brisa;Limpieza;Higiénicos Levante;ud;3.17;4.39;21;149;22;;P09-E1
+2000001325605;Café molido 2 kg;Campo Claro;Despensa;Alimentación Ibérica;ud;6.25;8.00;10;190;10;2028-03-27;P08-E4
+2000001325971;Gel de ducha 750 ml;Sierra Azul;Higiene;Higiénicos Levante;ud;4.28;2.57;21;147;9;;P10-E5
+2000001326343;Champú 750 ml;Valdeoro;Higiene;Higiénicos Levante;ud;5.76;6.82;21;122;18;2027-02-30;P10-E4
+2000001326718;Maíz dulce pack 3;La Ribera;Conservas;Conservas Cantábrico;ud;5.54;7.36;10;149;13;2028-08-20;P03-E6
+2000001327081;Pasta de dientes pack 12;Doña Pilar;Higiene;Higiénicos Levante;ud;6.97;9.07;21;57;5;;P10-E3
+2000001327456;Lavavajillas pack 2;Doña Pilar;Limpieza;Higiénicos Levante;ud;1.48;2.11;21;119;21;;P09-E6
+2000001327821;Longaniza bandeja 500 g;Valdeoro;Carnes;Cárnicas Moncayo;kg;6.52;10.00;10;107;13;2027-01-15;P06-E6
+20000AB328194;Desodorante 750 ml;Valdeoro;Higiene;Higiénicos Levante;ud;5.10;7.19;21;64;17;;P10-E4
+2000001328569;Espaguetis 250 g;Valdeoro;Despensa;Alimentación Ibérica;ud;0.79;1.19;10;18;28;2028-03-25;P08-E6
+2000001328934;Tostadas pack 6;Campo Claro;Panadería;Panificadora Aragonesa;ud;3.15;4.08;10;161;14;2027-02-11;P04-E7
+2000001329306;Merluza en filetes pack 2;Brisa;Congelados;Frío Pirineos;ud;7.14;9.62;10;7;22;2028-04-05;P07-E8
+2000001329672;Lejía 750 ml;Doña Pilar;Limpieza;Higiénicos Levante;ud;9.31;12.70;21;159;20;;P09-E6
+2000001330043;Naranja ecológico;Sierra Azul;Frutas y verduras;Huerta del Jalón;kg;1.71;2.70;4;61;27;2027-01-09;P05-E4;EXTRA
+2000001330418;Gel de ducha 300 ml;Brisa;Higiene;Higiénicos Levante;ud;7.55;10.17;21;182;6;;P10-E4
+2000001330784;Espárragos blancos 80 g;Brisa;Conservas;Conservas Cantábrico;ud;6.88;11.40;10;115;6;2028-04-21;P03-E8
+2000001331156;Tomate ecológico;Sierra Azul;Frutas y verduras;Huerta del Jalón;kg;1.49;2.13;4;128;23;2027-01-22;P05-E4
+2000001331521;Espárragos blancos 200 g;Sierra Azul;Conservas;Conservas Cantábrico;ud;3.05;4.41;10;174;12;2030-05-08;P03-E2
+2000001331897;Patata malla 1 kg;Mi Despensa;Frutas y verduras;Huerta del Jalón;kg;2.40;3.48;4;-31;29;2027-01-17;P05-E7
+2000001332269;Pizza de jamón 600 g;El Molino;Congelados;Frío Pirineos;ud;2.04;2.74;10;168;11;2027-08-17;P07-E4
+2000001332634;Croissants 350 g;La Ribera;Panadería;Panificadora Aragonesa;ud;1.31;1.97;10;62;12;2027-02-19;P04-E8
+2000001333006;Sardinas en tomate pack 3;La Ribera;Conservas;Conservas Cantábrico;ud;3.85;5.99;10;180;20;2030-07-17;P03-E7
+2000001333372;Magdalenas 350 g;El Molino;Panadería;Panificadora Aragonesa;ud;2.67;3.71;10;18;23;2027-02-10;P04-E6
+2000001333747;Refresco de limón 2 L;Valdeoro;Bebidas;Distribuciones Ebro;ud;0.42;0.53;21;133;17;2028-09-06;P02-E2
+2000001334119;Café molido 1 kg;Brisa;Despensa;Alimentación Ibérica;ud;7.95;10.74;10;185;15;2027-07-07;P08-E1
+2000001334485;Atún en aceite de oliva pack 3;Sierra Azul;Conservas;Conservas Cantábrico;ud;6.03;8.10;10;100;18;2028-07-18;P03-E3
+2000001334850;Yogur natural 500 g;Sierra Azul;Lácteos;Lácteos del Norte;ud;0.61;0.97;4;110;18;2027-07-12;P01-E3
+2000001335222;Pizza de jamón 1 kg;Brisa;Congelados;Frío Pirineos;ud;8.83;11.48;10;122;7;2027-11-17;P07-E8
+2000001335598;Pechuga de pollo pack familiar;Mi Despensa;Carnes;Cárnicas Moncayo;kg;9.96;14.29;10;133;21;2027-01-07;P06-E5
+2000001335963;Tomate granel;Sierra Azul;Frutas y verduras;Huerta del Jalón;kg;4.85;7.94;4;101;16;2027-01-22;P05-E6
+2000001336335;Café molido 250 g;Brisa;Despensa;Alimentación Ibérica;ud;0.80;1.07;10;110;13;2027-11-19;P08-E2
+2000001336700;Cerveza rubia 2 L;Mi Despensa;Bebidas;Distribuciones Ebro;ud;2.80;3.77;21;200;22;2027-05-06;P02-E7
+2000001337073;Café molido 2 kg;Valdeoro;Despensa;Alimentación Ibérica;ud;2.01;3.05;10;157;15;2027-10-04;P08-E7
+2000001337448;Suavizante pack 2;La Ribera;Limpieza;Higiénicos Levante;ud;6.69;9.26;21;188;19;;P09-E5
+2000001337813;Leche entera 200 g;Valdeoro;Lácteos;Lácteos del Norte;ud;4.54;7.28;4;28;5;2027-04-22;P01-E4
+2000001338186;Bizcocho 250 g;Mi Despensa;Panadería;Panificadora Aragonesa;ud;2.27;3.62;10;110;5;2027-01-05;P04-E4
+2000001338551;Sardinas en tomate 400 g;Campo Claro;Conservas;Conservas Cantábrico;ud;3.72;4.41;10;195;6;2029-12-24;P03-E3
+2000001338926;Cerveza rubia 33 cl;Brisa;Bebidas;Distribuciones Ebro;ud;2.25;2.97;21;94;27;2027-11-14;P02-E1
+2000001339299;Café molido 2 kg;La Ribera;Despensa;Alimentación Ibérica;ud;2.31;3.37;10;-21;15;2029-03-09;P08-E8
+2000001339664;Menestra pack 2;La Ribera;Congelados;Frío Pirineos;ud;7.85;11.95;10;136;7;2028-05-16;P07-E7
+2000001340035;Suavizante pack 2;Brisa;Limpieza;Higiénicos Levante;ud;9.79;11.78;21;200;17;;P09-E3
+2000001340400;Macarrones 500 g;El Molino;Despensa;Alimentación Ibérica;ud;1.66;2.11;10;33;5;2029-01-03;P08-E5
+2000001340776;Atún en aceite de oliva 80 g;Mi Despensa;Conservas;Conservas Cantábrico;ud;4.45;6.22;10;54;15;2030-05-06;P03-E8
+2000001341148;Sardinas en tomate 80 g;Mi Despensa;Conservas;Conservas Cantábrico;ud;4.82;7.84;10;169;10;2029-10-14;P03-E6
+2000001341513;Leche entera pack 4;Sierra Azul;Lácteos;Lácteos del Norte;ud;5.96;8.10;4;12.5;25;2027-06-03;P01-E1
+2000001341889;Merluza en filetes 600 g;El Molino;Congelados;Frío Pirineos;ud;4.58;7.75;10;33;7;2027-05-30;P07-E6
+2000001342251;Leche semidesnatada 500 g;El Molino;Lácteos;Lácteos del Norte;ud;2.61;4.14;4;105;26;2027-02-09;P01-E6
+2000001342626;Atún en aceite de oliva pack 3;Doña Pilar;Conservas;Conservas Cantábrico;ud;5.75;8.08;10;176;23;2029-05-12;P03-E6
+2000001342992;Patata malla 2 kg;Brisa;Frutas y verduras;Huerta del Jalón;kg;2.03;3.00;4;126;20;2027-01-06;P05-E2
+2000001343364;Champú 300 ml;Valdeoro;Higiene;Higiénicos Levante;ud;7.60;10.00;21;187;30;;P10-E6
+2000001343739;Manzana malla 2 kg;Sierra Azul;Frutas y verduras;Huerta del Jalón;kg;3.66;5.99;4;123;26;2027-01-12;P05-E4
+2000001344101;Sardinas en tomate 800 g;Valdeoro;Conservas;Conservas Cantábrico;ud;3.46;5.09;10;162;9;2030-06-08;P03-E2
+2000001344477;Croquetas 300 g;Sierra Azul;Congelados;Frío Pirineos;ud;4.56;5.96;10;30;18;2027-11-03;P07-E1
+;;;;;;;;;;;;
+2000001345214;Menestra 1 kg;Brisa;Congelados;Frío Pirineos;ud;1.82;3.06;10;53;26;2027-12-11;P07-E4
+2000001345580;Refresco de cola 2 L;Campo Claro;Bebidas;Distribuciones Ebro;ud;3.06;4.03;21;81;24;2027-10-24;P02-E1
+2000001345955;Maíz dulce pack 3;Sierra Azul;Conservas;Conservas Cantábrico;ud;2.17;2.89;10;44;9;2029-12-07;P03-E2
+2000001346327;Tomate granel;El Molino;Frutas y verduras;Huerta del Jalón;kg;4.91;7.66;4;14;8;2027-01-20;P05-E2
+2000001346693;Harina de trigo 1 kg;El Molino;Despensa;Alimentación Ibérica;ud;7.93;11.60;10;36;9;2029-04-01;P08-E2
+2000001347065;Guisantes 450 g;Doña Pilar;Congelados;Frío Pirineos;ud;4.97;7.67;10;diez;14;2027-12-22;P07-E3
+;;;;;;;;;;;;
+2000001347805;Gel de ducha pack 12;La Ribera;Higiene;Higiénicos Levante;ud;5.40;8.19;21;53;20;;P10-E7
+2000001348178;Menestra 1 kg;Doña Pilar;Congelados;Frío Pirineos;ud;1.74;2.23;10;64;28;2028-03-20;P07-E6
+2000001348543;Tomate bandeja 500 g;Sierra Azul;Frutas y verduras;Huerta del Jalón;kg;4.83;6.94;4;25;29;2027-01-18;P05-E7
+2000001348918;Carne picada mixta bandeja 300 g;La Ribera;Carnes;Cárnicas Moncayo;kg;7.48;9.32;10;175;20;2027-01-09;P06-E3
+2000001349281;Guisantes pack 2;Valdeoro;Congelados;Frío Pirineos;ud;5.51;9.30;10;18;24;2028-01-02;P07-E8
+2000001349656;Desodorante 750 ml;Campo Claro;Higiene;Higiénicos Levante;ud;1.52;2.19;21;79;9;;P10-E6
+2000001350027;Yogur natural 1 L;Mi Despensa;Lácteos;Lácteos del Norte;ud;0.57;0.67;4;43;25;2027-06-25;P01-E3
+2000001350393;Zanahoria ecológico;Campo Claro;Frutas y verduras;Huerta del Jalón;kg;4.50;5.87;4;71;8;2027-01-07;P05-E4
+2000001350768;Tónica 33 cl;La Ribera;Bebidas;Distribuciones Ebro;ud;1.19;1.57;21;38;8;2028-02-04;P02-E8
+2000001351130;Naranja malla 1 kg;Brisa;Frutas y verduras;Huerta del Jalón;kg;1.48;1.76;4;195;5;2027-01-13;P05-E8
+2000001351505;Carne picada mixta pack familiar;El Molino;Carnes;Cárnicas Moncayo;kg;5.88;7.63;10;1;14;2027-01-12;P06-E2
+2000001351871;Tomate triturado 80 g;Valdeoro;Conservas;Conservas Cantábrico;ud;2.39;3.99;10;94;13;2028-03-15;P03-E4
+2000001352243;Menestra 600 g;Valdeoro;Congelados;Frío Pirineos;ud;3.40;5.54;10;168;14;2028-06-21;P07-E3
+2000001352618;Bebida isotónica 2 L;Mi Despensa;Bebidas;Distribuciones Ebro;ud;3.67;5.48;21;7;29;2028-08-14;P02-E7
+2000001352984;Refresco de limón pack 6;Valdeoro;Bebidas;Distribuciones Ebro;ud;3.29;4.02;21;24;13;2028-09-03;P02-E3
+2000001353356;Zanahoria malla 1 kg;Brisa;Frutas y verduras;Huerta del Jalón;kg;4.21;4.88;4;25;22;2027-01-12;P05-E4
+20000AB353721;Zanahoria bandeja 500 g;Sierra Azul;Frutas y verduras;Huerta del Jalón;kg;1.21;1.93;4;60;5;2027-01-05;P05-E8
+2000001354094;Macarrones pack 3;Valdeoro;Despensa;Alimentación Ibérica;ud;5.57;6.65;10;64;8;2028-03-24;P08-E8
+2000001354469;Sardinas en tomate 800 g;El Molino;Conservas;Conservas Cantábrico;ud;0.93;1.36;10;172;18;2029-12-29;P03-E2
+2000001354834;Tomate malla 1 kg;Sierra Azul;Frutas y verduras;Huerta del Jalón;kg;1.41;1.72;4;173;12;2027-01-15;P05-E2
+2000001355206;Macarrones 250 g;Brisa;Despensa;Alimentación Ibérica;ud;5.36;8.32;10;47;22;2028-06-21;P08-E6
+2000001355572;Chuletas de cordero al corte;Doña Pilar;Carnes;Cárnicas Moncayo;kg;13.83;21.77;10;109;21;2027-01-17;P06-E2
+2000001355947;Manzana malla 1 kg;Brisa;Frutas y verduras;Huerta del Jalón;kg;1.21;1.62;4;172;11;2027-01-08;P05-E3
+2000001356319;Champú 75 ml;La Ribera;Higiene;Higiénicos Levante;ud;3.47;4.46;21;97;16;;P10-E1
+2000001356685;Bolsas de basura pack 2;Doña Pilar;Limpieza;Higiénicos Levante;gr;4.62;6.03;21;189;17;;P09-E6
+2000001357057;Refresco de limón pack 6;El Molino;Bebidas;Distribuciones Ebro;ud;5.55;7.66;21;183;21;2028-09-17;P02-E2
+2000001357422;Naranja granel;El Molino;Frutas y verduras;Huerta del Jalón;kg;4.07;5.82;4;9;20;2027-01-05;P05-E7
+2000001357798;Detergente líquido pack 2;Mi Despensa;Limpieza;Higiénicos Levante;ud;3.94;5.11;21;183;21;;P09-E3
+2000001358160;Queso fresco 500 g;Campo Claro;Lácteos;Lácteos del Norte;ud;3.07;4.74;4;119;21;2027-05-28;P01-E2
+2000001358535;Garbanzos cocidos pack 3;Sierra Azul;Conservas;Conservas Cantábrico;ud;2.01;2.89;10;189;23;2028-06-29;P03-E7
+2000001358900;Pasta de dientes 300 ml;Mi Despensa;Higiene;Higiénicos Levante;ud;3.19;3.84;21;153;20;;P10-E8
+2000001359273;Bizcocho pack 6;La Ribera;Panadería;Panificadora Aragonesa;ud;3.27;4.15;10;113;17;2027-01-16;P04-E5
+2000001359648;Detergente líquido 750 ml;Campo Claro;Limpieza;Higiénicos Levante;ud;8.61;13.34;21;25;27;;P09-E5
+2000001360019;Menestra 300 g;La Ribera;Congelados;Frío Pirineos;ud;8.87;12.54;10;19;14;2028-06-10;P07-E3
+2000001360385;Lavavajillas 500 ml;La Ribera;Limpieza;Higiénicos Levante;ud;3.46;5.16;21;149;12;;P09-E1
+2000001360750;Leche entera pack 6;El Molino;Lácteos;Lácteos del Norte;ud;4.68;6.09;4;10;15;2027-05-09;P01-E5
+2000001361122;Magdalenas 350 g;Mi Despensa;Panadería;Panificadora Aragonesa;ud;1.33;2.16;10;140;24;2027-02-24;P04-E3
+2000001361498;Champú 750 ml;Sierra Azul;Higiene;Higiénicos Levante;ud;1.21;1.83;21;35;20;;P10-E4
+2000001361863;Tomate bandeja 500 g;Mi Despensa;Frutas y verduras;Huerta del Jalón;kg;1.98;2.51;4;164;14;2027-01-08;P05-E3
+2000001362235;Cerveza tostada pack 6;Doña Pilar;Bebidas;Distribuciones Ebro;ud;5.68;7.23;21;50;23;2028-07-23;P02-E8
+2000001362600;Atún en aceite de oliva pack 3;El Molino;Conservas;Conservas Cantábrico;ud;3.43;4.57;10;27;15;2028-02-10;P03-E5
+2000001362976;Helado de vainilla pack 2;Sierra Azul;Congelados;Frío Pirineos;ud;8.49;10.76;10;161;18;2027-11-22;P07-E3
+2000001363348;Macarrones 2 kg;Brisa;Despensa;Alimentación Ibérica;ud;6.83;8.44;10;165;24;2028-09-25;P08-E8
+2000001363713;Pechuga de pollo bandeja 300 g;Valdeoro;Carnes;Cárnicas Moncayo;kg;5.77;8.97;10;8;7;2027-01-20;P06-E5
+2000001364086;Espárragos blancos 80 g;Doña Pilar;Conservas;Conservas Cantábrico;ud;3.47;5.42;10;57;10;2029-12-10;P03-E8
+2000001364451;Bizcocho 600 g;Campo Claro;Panadería;Panificadora Aragonesa;ud;2.14;3.40;10;54;23;2027-02-26;P04-E7
+2000001364826;Croquetas 300 g;La Ribera;Congelados;Frío Pirineos;ud;2.50;3.31;10;47;18;2028-03-05;P07-E6
+2000001365199;;Brisa;Higiene;Higiénicos Levante;ud;4.94;6.00;21;72;21;;P10-E7
+2000001365564;Cerveza tostada 50 cl;Campo Claro;Bebidas;Distribuciones Ebro;ud;2.55;3.14;21;193;23;2028-04-03;P02-E1
+2000001365939;Tostadas 350 g;Valdeoro;Panadería;Panificadora Aragonesa;ud;2.79;4.47;10;186;15;2027-01-25;P04-E3
+2000001366301;Bebida isotónica 33 cl;La Ribera;Bebidas;Distribuciones Ebro;ud;5.72;8.41;21;176;15;2027-07-11;P02-E3
+2000001366677;Merluza en filetes 450 g;La Ribera;Congelados;Frío Pirineos;ud;1.47;2.10;10;187;23;2027-11-15;P07-E4
+2000001367049;Manzana malla 1 kg;Doña Pilar;Frutas y verduras;Huerta del Jalón;kg;4.26;5.56;4;175;13;2027-01-22;P05-E2
+2000001367414;Harina de trigo pack 3;Brisa;Despensa;Alimentación Ibérica;ud;7.30;9.23;10;77;24;2028-02-16;P08-E1
+2000001367780;Gel de ducha 75 ml;Campo Claro;Higiene;Higiénicos Levante;ud;6.74;9.73;21;96;11;;P10-E5
+2000001368152;Detergente líquido pack 2;El Molino;Limpieza;Higiénicos Levante;ud;10.69;16.07;21;63;24;;P09-E5
+2000001368527;Maíz dulce pack 3;Doña Pilar;Conservas;Conservas Cantábrico;ud;1.79;2.76;10;182;7;2029-08-03;P03-E8
+2000001368893;Champú 75 ml;Campo Claro;Higiene;Higiénicos Levante;ud;6.74;10.98;21;74;13;;P10-E4
+2000001369265;Queso curado 200 g;El Molino;Lácteos;Lácteos del Norte;ud;1.91;2.25;4;183;16;2027-01-24;P01-E1
+2000001369630;Refresco de cola pack 6;Brisa;Bebidas;Distribuciones Ebro;ud;3.91;5.17;21;88;9;2027-05-21;P02-E7
+2000001370001;Croissants pack 6;Sierra Azul;Panadería;Panificadora Aragonesa;ud;2.87;3.74;10;93;28;2027-02-28;P04-E8
+2000001370377;Carne picada mixta al corte;La Ribera;Carnes;Cárnicas Moncayo;kg;15.19;21.17;10;133;11;2027-01-19;P06-E1
+2000001370742;Helado de vainilla 600 g;Sierra Azul;Congelados;Frío Pirineos;ud;2.12;3.30;10;28;20;2027-08-04;P07-E3
+2000001371114;Pan de molde pack 6;Doña Pilar;Panadería;Panificadora Aragonesa;ud;3.24;4.07;10;71;20;2027-01-20;P04-E2
+2000001371480;Sardinas en tomate 200 g;Brisa;Conservas;Conservas Cantábrico;ud;3.39;3.97;10;50;13;2029-07-01;P03-E5
+2000001371855;Cebolla ecológico;Brisa;Frutas y verduras;Huerta del Jalón;kg;3.66;4.26;4;39;13;2027-01-25;P05-E3
+2000001372227;Refresco de cola 1,5 L;Campo Claro;Bebidas;Distribuciones Ebro;ud;0.80;1.31;21;168;7;2027-08-26;P02-E3
+2000001372593;Pechuga de pollo bandeja 1 kg;Brisa;Carnes;Cárnicas Moncayo;kg;5.61;9.30;10;131;8;2027-01-06;P06-E3
+2000001372968;Macarrones 1 kg;Brisa;Despensa;Alimentación Ibérica;ud;6.63;9.17;10;25;9;2028-12-05;P08-E3
+2000001373330;Tostadas 350 g;Brisa;Panadería;Panificadora Aragonesa;ud;1.85;2.17;10;23;13;2027-01-09;P04-E1
+2000001373705;Espaguetis 2 kg;Brisa;Despensa;Alimentación Ibérica;ud;5.32;6.33;10;57;18;2027-09-16;P08-E2
+2000001374078;Pizza de jamón 300 g;Valdeoro;Congelados;Frío Pirineos;ud;5.56;7.91;10;129;17;2027-09-10;P07-E4
+2000001374443;Naranja malla 1 kg;La Ribera;Frutas y verduras;Huerta del Jalón;kg;1.64;2.03;4;107;19;2027-01-14;P05-E5
+20000013748;Queso fresco 1 L;Sierra Azul;Lácteos;Lácteos del Norte;ud;0.86;1.31;4;83;27;2027-03-31;P01-E2
+2000001375181;Cerveza rubia 33 cl;Doña Pilar;Bebidas;Distribuciones Ebro;ud;4.82;7.52;21;195;11;2028-08-07;P02-E8
+2000001375556;Manzana malla 2 kg;La Ribera;Frutas y verduras;Huerta del Jalón;kg;1.35;1.83;4;149;18;2027-01-18;P05-E7
+2000001375921;Bizcocho 600 g;El Molino;Panadería;Panificadora Aragonesa;ud;2.91;3.52;10;119;27;2027-01-17;P04-E5
+2000001376294;Champú 750 ml;Campo Claro;Higiene;Higiénicos Levante;ud;5.23;6.40;21;4;23;;P10-E5
+2000001376669;Atún en aceite de oliva 200 g;Campo Claro;Conservas;Conservas Cantábrico;ud;6.67;9.31;10;71;23;2029-10-22;P03-E4
+2000001377031;Desodorante 75 ml;Valdeoro;Higiene;Higiénicos Levante;ud;3.92;6.11;21;198;29;;P10-E1
+2000001377406;Yogur natural 200 g;Doña Pilar;Lácteos;Lácteos del Norte;ud;0.71;0.88;4;195;10;2027-02-11;P01-E6
+2000001377772;Pan de molde pack 6;La Ribera;Panadería;Panificadora Aragonesa;ud;3.16;4.75;10;61;19;2027-01-20;P04-E4
+2000001378144;Filetes de ternera pack familiar;Sierra Azul;Carnes;Cárnicas Moncayo;kg;4.14;6.69;10;167;10;2027-01-04;P06-E5
+2000001378519;Lentejas 500 g;Doña Pilar;Despensa;Alimentación Ibérica;ud;7.94;11.78;10;110;15;2027-08-08;P08-E6
+2000001378885;Carne picada mixta bandeja 1 kg;Valdeoro;Carnes;Cárnicas Moncayo;kg;-13.95;21.60;10;141;12;2027-01-18;P06-E8
+2000001379257;Sardinas en tomate 400 g;La Ribera;Conservas;Conservas Cantábrico;ud;4.59;7.55;10;1;7;2029-09-26;P03-E1
+2000001379622;Detergente líquido 500 ml;El Molino;Limpieza;Higiénicos Levante;ud;5.89;8.55;21;176;23;;P09-E3
+2000001379998;Suavizante 2 L;Valdeoro;Limpieza;Higiénicos Levante;ud;9.57;15.40;21;104;7;;P09-E1
+2000001380369;Garbanzos cocidos 400 g;Mi Despensa;Conservas;Conservas Cantábrico;ud;6.03;7.10;10;16;19;2028-07-13;P03-E6
+2000001380734;Papel higiénico pack 4;Mi Despensa;Higiene;Higiénicos Levante;ud;2.10;2.98;21;93;13;;P10-E5
+2000001381106;Limpiacristales 2 L;El Molino;Limpieza;Higiénicos Levante;ud;6.21;8.62;21;195;6;;P09-E4
+2000001381472;Cebolla malla 1 kg;Doña Pilar;Frutas y verduras;Huerta del Jalón;kg;2.23;3.33;4;14;26;2027-01-20;P05-E1
+2000001381847;Queso fresco pack 6;Campo Claro;Lácteos;Lácteos del Norte;ud;2.81;4.55;4;172;15;2027-05-10;P01-E5
+2000001382219;Menestra 1 kg;La Ribera;Congelados;Frío Pirineos;ud;8.33;13.67;10;179;16;2027-11-27;P07-E4
+2000001382585;Espaguetis 1 kg;Brisa;Despensa;Alimentación Ibérica;ud;1.82;2.79;10;143;13;2028-09-24;P08-E5
+2000001382950;Pizza de jamón pack 2;Valdeoro;Congelados;Frío Pirineos;ud;5.60;3.36;10;46;12;2027-12-09;P07-E5
+2000001383322;Nata para cocinar pack 6;Valdeoro;Lácteos;Lácteos del Norte;ud;3.27;4.95;4;18;29;2027-06-23;P01-E2
+2000001383698;Papel higiénico pack 4;Valdeoro;Higiene;Higiénicos Levante;ud;4.63;7.44;21;65;29;;P10-E8
+2000001384060;Croissants 450 g;Brisa;Panadería;Panificadora Aragonesa;ud;1.82;2.54;10;22;25;2027-02-02;P04-E6
+2000001384435;Tostadas pack 6;Doña Pilar;Panadería;Panificadora Aragonesa;ud;-2.36;3.89;10;146;19;2027-02-28;P04-E5
+2000001384800;Espárragos blancos 800 g;Brisa;Conservas;Conservas Cantábrico;ud;5.32;6.95;10;91;11;2029-12-01;P03-E2
+2000001385173;Tónica 1,5 L;Mi Despensa;Bebidas;Distribuciones Ebro;ud;1.11;1.39;21;165;22;2027-11-07;P02-E8
+2000001385548;Gel de ducha pack 12;Campo Claro;Higiene;Higiénicos Levante;ud;8.93;10.47;21;82;11;;P10-E4
+2000001385913;Cebolla malla 1 kg;Mi Despensa;Frutas y verduras;Huerta del Jalón;caja;2.97;4.82;4;7;22;2027-01-09;P05-E7
+2000001386286;Lavavajillas 2 L;Brisa;Limpieza;Higiénicos Levante;ud;3.26;4.83;21;45;5;;P09-E3
+2000001386651;Tomate malla 2 kg;Mi Despensa;Frutas y verduras;Huerta del Jalón;kg;1.41;2.12;4;103;7;2027-01-06;P05-E3
+2000001387023;Café molido 500 g;La Ribera;Despensa;Alimentación Ibérica;ud;1.64;2.02;10;57;8;2028-04-07;P08-E2
+2000001387399;Pan de molde pack 6;Campo Claro;Panadería;Panificadora Aragonesa;ud;3.46;5.19;10;98;22;2027-02-25;P04-E2
+2000001387764;Atún en aceite de oliva 200 g;Brisa;Conservas;Conservas Cantábrico;ud;4.58;5.83;10;7;14;2030-08-16;P03-E6
+2000001388136;Queso fresco 1 L;Brisa;Lácteos;Lácteos del Norte;ud;1.55;2.22;4;89;28;2027-03-17;P01-E4
+2000001388501;Bebida isotónica 50 cl;Campo Claro;Bebidas;Distribuciones Ebro;ud;2.54;3.63;21;82;6;2028-10-06;P02-E3
+2000001388877;Guisantes 450 g;La Ribera;Congelados;Frío Pirineos;ud;8.05;11.14;10;78;17;2027-12-26;P07-E7
+2000001389249;Pasta de dientes 750 ml;Campo Claro;Higiene;Higiénicos Levante;ud;2.67;3.50;21;92;7;;P10-E7
+2000001389614;Sardinas en tomate 800 g;Brisa;Conservas;Conservas Cantábrico;ud;2.37;3.54;10;95;28;2030-04-22;P03-E8
+2000001389980;Patata ecológico;El Molino;Frutas y verduras;Huerta del Jalón;kg;4.90;7.62;4;38;18;2027-01-23;P05-E2
+2000001390351;Yogur natural 200 g;La Ribera;Lácteos;Lácteos del Norte;ud;5.18;8.66;4;7;12;2027-02-18;P01-E1
+2000001390726;Longaniza bandeja 1 kg;La Ribera;Carnes;Cárnicas Moncayo;kg;15.24;25.68;10;175;25;2027-01-08;P06-E2
+2000001391099;Desodorante pack 12;La Ribera;Higiene;Higiénicos Levante;ud;4.60;7.78;21;29;8;;P10-E7
+2000001391464;Atún en aceite de oliva 400 g;Doña Pilar;Conservas;Conservas Cantábrico;ud;6.07;10.21;10;39;23;2028-11-11;P03-E8
+2000001391839;Croquetas 450 g;Sierra Azul;Congelados;Frío Pirineos;ud;2.57;3.25;10;114;7;2028-01-10;P07-E4
+2000001392201;Guisantes 300 g;La Ribera;Congelados;Frío Pirineos;ud;3.04;4.63;10;69;23;2027-07-03;P07-E5
+2000001392577;Espaguetis 250 g;Brisa;Despensa;Alimentación Ibérica;ud;4.32;6.13;10;119;24;2027-08-17;P08-E4
+2000001392942;Arroz redondo 250 g;Campo Claro;Despensa;Alimentación Ibérica;ud;7.09;8.48;10;14;13;2027-11-28;P08-E8
+2000001393314;Refresco de limón 1 L;Campo Claro;Bebidas;Distribuciones Ebro;ud;3.59;4.36;21;86;28;2028-04-06;P02-E5
+2000001393680;Galletas María pack 3;Sierra Azul;Despensa;Alimentación Ibérica;ud;3.67;6.01;10;0;25;2027-08-07;P08-E5
+2000001394052;Naranja extra;Sierra Azul;Frutas y verduras;Huerta del Jalón;kg;1.01;1.70;4;146;5;2027-01-15;P05-E5
+2000001394427;Pechuga de pollo pack familiar;Valdeoro;Carnes;Cárnicas Moncayo;kg;8.17;12.29;10;197;12;2027-01-08;P06-E5
+2000001394793;Filetes de ternera bandeja 500 g;La Ribera;Carnes;Cárnicas Moncayo;kg;9.42;11.92;10;164;24;2027-01-20;P06-E5
+2000001395165;Croissants 450 g;Campo Claro;Panadería;Panificadora Aragonesa;ud;1.82;2.18;10;30;11;2027-01-21;P04-E5
+2000001395530;Helado de vainilla 600 g;Valdeoro;Congelados;Frío Pirineos;ud;8.26;12.91;10;113;20;2027-11-04;P07-E3
+2000001395905;Papel higiénico 75 ml;Valdeoro;Higiene;Higiénicos Levante;ud;1.81;2.77;21;117;21;;P10-E8
+2000001396278;Arroz redondo 250 g;Doña Pilar;Despensa;Alimentación Ibérica;ud;3.60;4.41;10;78;19;2028-10-23;P08-E1
+2000001396643;Harina de trigo 500 g;El Molino;Despensa;Alimentación Ibérica;ud;0.96;1.30;10;89;28;2028-08-28;P08-E3
+2000001397015;Arroz redondo 2 kg;Mi Despensa;Despensa;Alimentación Ibérica;ud;4.01;4.83;10;87;22;2029-04-10;P08-E4
+2000001397381;Croquetas 300 g;Valdeoro;Congelados;Frío Pirineos;ud;3.98;5.75;10;154;28;2027-12-25;P07-E2
+2000001397756;Arroz redondo 1 kg;La Ribera;Despensa;Alimentación Ibérica;ud;1.22;1.57;10;127;9;2027-08-30;P08-E7
+2000001398128;Cebolla malla 1 kg;Valdeoro;Frutas y verduras;Huerta del Jalón;kg;1.10;1.83;4;155;15;2027-01-19;P05-E3
+2000001398494;Refresco de cola 33 cl;El Molino;Bebidas;Distribuciones Ebro;ud;1.52;2.04;21;137;16;2028-05-12;P02-E5
+2000001398869;Gel de ducha pack 4;El Molino;Higiene;Higiénicos Levante;ud;7.92;13.37;21;177;10;;P10-E1
+2000001399231;Jabón de manos pack 4;Valdeoro;Higiene;Higiénicos Levante;ud;7.21;9.34;21;120;7;;P10-E3
+2000001399606;Guisantes 1 kg;Doña Pilar;Congelados;Frío Pirineos;ud;3.75;5.75;10;26
+2000001399972;Papel higiénico 750 ml;Doña Pilar;Higiene;Higiénicos Levante;ud;7.65;11.50;21;17;21;;P10-E4
+2000001400340;Zanahoria bandeja 500 g;La Ribera;Frutas y verduras;Huerta del Jalón;kg;4.07;5.19;4;44;15;2027-01-07;P05-E4
+2000001400715;Refresco de limón 1 L;La Ribera;Bebidas;Distribuciones Ebro;ud;2.66;3.70;21;56;10;2028-04-21;P02-E8
+2000001401088;Lomo de cerdo bandeja 500 g;El Molino;Carnes;Cárnicas Moncayo;kg;11.98;13.94;10;113;30;2027-01-06;P06-E1
+2000001401453;Pasta de dientes pack 4;Sierra Azul;Higiene;Higiénicos Levante;ud;2.83;3.28;21;129;10;;P10-E6
+2000001401828;Queso fresco 200 g;El Molino;Lácteos;Lácteos del Norte;ud;5.24;8.41;4;155;13;2027.05.10;P01-E8
+2000001402191;Queso curado pack 6;La Ribera;Lácteos;Lácteos del Norte;ud;1.13;1.64;4;80;23;2027-02-11;P01-E5
+2000001402566;Cerveza tostada 2 L;Brisa;Bebidas;Distribuciones Ebro;ud;3.99;5.56;21;31;11;2027-05-21;P02-E3
+2000001402931;Tomate triturado 800 g;La Ribera;Conservas;Conservas Cantábrico;ud;1.48;2.35;10;60;16;2028-03-04;P03-E5
+2000001403303;Queso curado 200 g;Sierra Azul;Lácteos;Lácteos del Norte;ud;2.40;3.12;4;28;19;2027-05-05;P01-E7
+;;;;;;;;;;;;
+2000001404041;Chuletas de cordero pack familiar;Valdeoro;Carnes;Cárnicas Moncayo;kg;11.79;14.92;10;59;21;2027-01-18;P06-E4
+2000001404416;Detergente líquido 500 ml;Brisa;Limpieza;Higiénicos Levante;ud;0.88;1.36;21;14;24;;P09-E3
+2000001404782;Menestra 450 g;El Molino;Congelados;Frío Pirineos;ud;8.34;11.75;10;144;22;2027-11-17;P07-E8
+2000001405154;Nata para cocinar pack 4;Sierra Azul;Lácteos;Lácteos del Norte;ud;4.58;5.79;4;32;7;2027-03-27;P01-E6
+2000001405529;Leche semidesnatada 1 L;La Ribera;Lácteos;Lácteos del Norte;ud;0.52;0.63;4;56;30;2027-06-09;P01-E1
+2000001405895;Queso curado 1 L;La Ribera;Lácteos;Lácteos del Norte;ud;2.15;3.54;4;75;30;2027-03-02;P01-E2
+2000001406267;Champú pack 12;Valdeoro;Higiene;Higiénicos Levante;ud;6.47;8.74;21;74;24;;P10-E8
+2000001406632;Manzana malla 1 kg;El Molino;Frutas y verduras;Huerta del Jalón;kg;4.63;6.15;4;71;18;2027-01-10;P05-E8
+2000001407004;Manzana granel;Mi Despensa;Frutas y verduras;Huerta del Jalón;kg;3.19;4.62;4;186;15;2027-01-10;P05-E6
+2000001407370;Cerveza rubia 50 cl;Brisa;Bebidas;Distribuciones Ebro;ud;2.12;2.66;21;31;30;2027-04-27;P02-E7
+2000001407745;Tomate granel;Campo Claro;Frutas y verduras;Huerta del Jalón;kg;2.51;3.49;7;194;13;2027-01-09;P05-E7
+2000001408117;Queso curado 200 g;Doña Pilar;Lácteos;Lácteos del Norte;ud;2.89;4.67;4;69;24;2027-06-17;P01-E2
+2000001408483;Detergente líquido 2 L;Valdeoro;Limpieza;Higiénicos Levante;ud;6.16;8.76;21;102;19;;P09-E2
+2000001408858;Champú pack 4;El Molino;Higiene;Higiénicos Levante;ud;8.61;12.38;21;62;15;;P10-E7
+2000001409220;Bolsas de basura 500 ml;Sierra Azul;Limpieza;Higiénicos Levante;ud;7.69;10.42;21;119;5;;P09-E6
+2000001409596;Jabón de manos 75 ml;El Molino;Higiene;Higiénicos Levante;ud;3.01;4.04;21;40;15;;P10-E7
+2000001409961;Filetes de ternera pack familiar;Campo Claro;Carnes;Cárnicas Moncayo;kg;3.52;5.07;10;59;23;2027-01-13;P06-E3
+2000001017395;Cebolla granel;Brisa;Frutas y verduras;Huerta del Jalón;kg;1.02;1.72;4;98;20;2027-01-18;P05-E8
+2000001410707;Nata para cocinar pack 4;Mi Despensa;Lácteos;Lácteos del Norte;ud;0.77;1.30;4;180;10;2027-04-21;P01-E8
+2000001411070;Pan integral 250 g;Mi Despensa;Panadería;Panificadora Aragonesa;ud;1.06;1.45;10;83;26;2027-02-28;P04-E8
+2000001411445;Jabón de manos 300 ml;La Ribera;Higiene;Higiénicos Levante;ud;5.11;7.02;21;159;13;;P10-E4
+;Lejía 2 L;Mi Despensa;Limpieza;Higiénicos Levante;ud;3.01;4.96;21;2;26;;P09-E4
+2000001412183;Bolsas de basura 2 L;Brisa;Limpieza;Higiénicos Levante;ud;9.51;11.64;21;93;16;;P09-E4
+2000001412558;Cerveza tostada 2 L;La Ribera;Bebidas;Distribuciones Ebro;ud;0.85;0.99;21;117;25;2028-05-14;P02-E3
+2000001412923;Zanahoria extra;Mi Despensa;Frutas y verduras;Huerta del Jalón;kg;4.60;5.76;4;114;13;2027-01-09;P05-E4
+2000001413296;Bizcocho 450 g;Mi Despensa;Panadería;Panificadora Aragonesa;ud;3.99;5.17;10;188;5;2027-03-01;P04-E1
+2000001413661;Atún en aceite de oliva pack 3;Brisa;Conservas;Conservas Cantábrico;ud;2.66;3.98;10;89;19;2028-07-03;P03-E8
+2000001414033;Pasta de dientes pack 4;Mi Despensa;Higiene;Higiénicos Levante;ud;5.06;5.98;21;101;27;;P10-E1
+2000001414408;Limpiacristales 1 L;Mi Despensa;Limpieza;Higiénicos Levante;ud;3.73;6.27;21;53;10;;P09-E1
+2000001414774;Carne picada mixta bandeja 500 g;Brisa;Carnes;Cárnicas Moncayo;kg;17.50;28.70;10;58;14;2027-01-11;P06-E5
+2000001415146;Tónica 33 cl;Mi Despensa;Bebidas;Distribuciones Ebro;ud;2.66;4.42;21;24;11;2028-07-11;P02-E6
+2000001415511;Menestra pack 2;Valdeoro;Congelados;Frío Pirineos;ud;4.33;6.46;10;24;17;2027-06-30;P07-E8
+2000001415887;Leche entera 200 g;Brisa;Lácteos;Lácteos del Norte;ud;4.34;7.01;4;170;9;2027-06-24;P01-E1
+2000001416259;Café molido 250 g;Mi Despensa;Despensa;Alimentación Ibérica;ud;6.70;8.59;10;114;20;2027-09-10;P08-E4
+2000001416624;Pasta de dientes 75 ml;El Molino;Higiene;Higiénicos Levante;ud;6.73;8.92;21;167;17;;P10-E1
+2000001416990;Patata malla 2 kg;Sierra Azul;Frutas y verduras;Huerta del Jalón;kg;3.62;5.05;4;191;6;2027-01-16;P05-E8
+2000001417362;Guisantes 450 g;Mi Despensa;Congelados;Frío Pirineos;ud;1.05;1.39;10;152;5;2027-11-10;P07-E8
+2000001417737;Leche entera 500 g;Mi Despensa;Lácteos;Lácteos del Norte;ud;5.81;7.62;4;156;20;2027-03-11;P01-E8
+2000001418109;Refresco de cola 1,5 L;Mi Despensa;Bebidas;Distribuciones Ebro;ud;5.57;8.64;21;128;30;2027-07-15;P02-E4
+2000001418475;Longaniza bandeja 1 kg;Valdeoro;Carnes;Cárnicas Moncayo;kg;12.17;19.04;10;163;26;2027-01-21;P06-E5
+2000001418840;Zanahoria malla 1 kg;La Ribera;Frutas y verduras;Huerta del Jalón;kg;4.84;8.23;4;188;22;2027-01-15;P05-E1
+2000001419212;Naranja malla 2 kg;Sierra Azul;Frutas y verduras;Huerta del Jalón;kg;4.58;7.68;4;95;10;2027-01-23;P05-E5
+2000001419588;Cerveza tostada 1 L;Doña Pilar;Bebidas;Distribuciones Ebro;ud;3.39;4.47;21;108;30;2028-02-05;P02-E6
+2000001419953;Galletas María 2 kg;Doña Pilar;Despensa;Alimentación Ibérica;ud;0.95;1.12;10;121;14;2029-02-26;P08-E4
+2000001420324;Lavavajillas 500 ml;Doña Pilar;Limpieza;Higiénicos Levante;ud;8.51;12.80;21;84;22;;P09-E2
+2000001420690;Nata para cocinar 500 g;Sierra Azul;Lácteos;Lácteos del Norte;ud;3.06;4.73;4;2;10;2027-05-13;P01-E3
+2000001421062;Nata para cocinar 200 g;Mi Despensa;Lácteos;Lácteos del Norte;ud;4.75;6.75;4;154;7;2027-06-26;P01-E3
+2000001421437;Manzana ecológico;Mi Despensa;Frutas y verduras;Huerta del Jalón;kg;1.65;2.58;4;21;22;2027-01-25;P05-E4
+2000001421802;Sardinas en tomate 80 g;La Ribera;Conservas;;ud;6.72;8.73;10;181;17;2028-12-15;P03-E5
+2000001422175;Lejía pack 2;Doña Pilar;Limpieza;Higiénicos Levante;ud;5.41;6.58;21;173;29;;P09-E5
+2000001422540;Papel higiénico 300 ml;Brisa;Higiene;Higiénicos Levante;ud;2.10;2.87;21;159;12;;P10-E3
+2000001422915;Jabón de manos pack 4;Sierra Azul;Higiene;Higiénicos Levante;ud;1.00;1.49;21;172;28;;P10-E6
+2000001423288;Lejía 500 ml;La Ribera;Limpieza;Higiénicos Levante;ud;9.35;13.79;21;74;29;;P09-E3
+2000001423653;Lomo de cerdo bandeja 300 g;Mi Despensa;Carnes;Cárnicas Moncayo;kg;16.34;20.54;10;169;25;2027-01-15;P06-E2
+2000001424025;Patata malla 1 kg;Doña Pilar;Frutas y verduras;Huerta del Jalón;kg;2.75;3.64;4;60;21;2027-01-17;P05-E5
+2000001424391;Cerveza rubia pack 6;Mi Despensa;Bebidas;Distribuciones Ebro;ud;3.89;4.53;21;157;21;2027-07-13;P02-E2
+2000001424766;Pasta de dientes 300 ml;La Ribera;Higiene;Higiénicos Levante;ud;3.57;4.15;21;110;29;;P10-E2
+2000001425138;Cerveza tostada 1 L;Valdeoro;Bebidas;Distribuciones Ebro;ud;2.59;4.31;21;47;26;2028-10-20;P02-E6
+2000001425503;Detergente líquido 1 L;Mi Despensa;Limpieza;Higiénicos Levante;ud;8.17;12.17;21;52;16;;P09-E7
+2000001425879;Yogur natural 200 g;Valdeoro;Lácteos;Lácteos del Norte;ud;1.33;1.72;4;40;10;2027-06-25;P01-E8
+2000001426241;Naranja ecológico;El Molino;Frutas y verduras;Huerta del Jalón;kg;4.44;5.72;4;103;14;2027-01-26;P05-E4
+2000001426616;Filetes de ternera bandeja 500 g;Sierra Azul;Carnes;Cárnicas Moncayo;kg;7.57;12.40;10;199;18;2027-01-15;P06-E1
+2000001426982;Tomate extra;Mi Despensa;Frutas y verduras;Huerta del Jalón;kg;4.47;5.89;4;127;6;2027-01-14;P05-E8
+2000001427354;Garbanzos cocidos 400 g;La Ribera;Conservas;Conservas Cantábrico;ud;1.89;2.74;10;128;23;2028-08-30;P03-E8
+2000001427729;Patata granel;El Molino;Frutas y verduras;Huerta del Jalón;kg;2.73;3.43;4;20;12;2027-01-21;P05-E4
+2000001428092;Chuletas de cordero pack familiar;Sierra Azul;Carnes;Cárnicas Moncayo;kg;6.61;9.30;10;158;19;2027-01-17;P06-E3
+2000001428467;Queso curado pack 6;Mi Despensa;Lácteos;Lácteos del Norte;ud;3.90;5.76;4;8;16;2027-01-29;P01-E3
+2000001428832;Chuletas de cordero bandeja 500 g;Campo Claro;Carnes;Cárnicas Moncayo;kg;13.33;20.89;10;130;11;2027-01-08;P06-E6
+2000001429204;Lentejas 2 kg;Mi Despensa;Despensa;Alimentación Ibérica;ud;6.01;8.40;10;92;30;2028-10-26;P08-E7
+2000001429570;Magdalenas 350 g;Doña Pilar;Panadería;Panificadora Aragonesa;ud;0.96;1.29;10;168;16;2027-02-11;P04-E3;EXTRA
+2000001429945;Cerveza rubia pack 6;Valdeoro;Bebidas;Distribuciones Ebro;ud;5.84;9.29;21;149;8;2027-05-16;P02-E2
+2000001430316;Cebolla bandeja 500 g;Brisa;Frutas y verduras;Huerta del Jalón;kg;1.22;1.91;4;153;5;2027-01-12;P05-E4
+2000001430682;Magdalenas 250 g;Mi Despensa;Panadería;Panificadora Aragonesa;ud;3.82;5.64;10;180;21;2027-02-16;P04-E4
+2000001431054;Cebolla malla 2 kg;Doña Pilar;Frutas y verduras;Huerta del Jalón;kg;3.37;5.04;4;126;19;2027-01-17;P05-E1
+2000001431429;Magdalenas 600 g;Mi Despensa;Panadería;Panificadora Aragonesa;ud;3.85;4.91;10;200;5;2027-02-07;P04-E1
+2000001431795;Lavavajillas 1 L;Valdeoro;Limpieza;Higiénicos Levante;ud;5.21;6.45;21;142;19;;P09-E5
+2000001432167;Guisantes 300 g;Doña Pilar;Congelados;Frío Pirineos;ud;4.27;5.92;10;179;26;2028-05-01;P07-E2
+2000001432532;Helado de vainilla 450 g;Valdeoro;Congelados;Frío Pirineos;ud;8.48;10.75;10;50;16;2027-07-17;P07-E4
+2000001432907;Guisantes pack 2;Campo Claro;Congelados;Frío Pirineos;ud;1.86;2.67;10;78;6;2027-12-04;P07-E8
+2000001433270;Espaguetis 1 kg;Sierra Azul;Despensa;Alimentación Ibérica;ud;1.32;2.24;10;174;23;2028-04-17;P08-E2
+2000001433645;Espaguetis pack 3;Mi Despensa;Despensa;Alimentación Ibérica;ud;1.99;2.41;10;105;13;2028-01-22;P08-E1
+2000001434017;Queso fresco pack 6;La Ribera;Lácteos;Lácteos del Norte;ud;4.23;5.83;4;135;22;2027-07-16;P01-E5
+2000001434383;Queso curado pack 4;La Ribera;Lácteos;Lácteos del Norte;ud;5.16;7.23;4;30;17;2027-03-22;P01-E8
+;;;;;;;;;;;;
+2000001435120;Longaniza bandeja 300 g;El Molino;Carnes;Cárnicas Moncayo;kg;15.61;24.24;10;154;24;2027-01-10;P06-E4
+2000001435496;Suavizante 2 L;Sierra Azul;Limpieza;Higiénicos Levante;ud;8.75;11.45;21;108;5;;P09-E2
+2000001435863;Magdalenas 250 g;La Ribera;Panadería;Panificadora Aragonesa;ud;1.41;2.04;10;149;19;2027-02-14;P04-E7
+2000001436233;Croquetas pack 2;Mi Despensa;Congelados;Frío Pirineos;ud;2.10;3.20;10;31;10;2027-12-08;P07-E5
+2000001436608;Pan integral 600 g;El Molino;Panadería;Panificadora Aragonesa;ud;1.02;1.51;10;86;17;2027-01-17;P04-E8
+2000001436974;Menestra pack 2;Sierra Azul;Congelados;Frío Pirineos;ud;5.57;9.47;10;159;29;2027-10-24;P07-E4
+2000001437346;Sardinas en tomate 800 g;Doña Pilar;Conservas;Conservas Cantábrico;ud;1.42;1.85;10;76;7;2030-08-25;P03-E1
+2000001437711;Bolsas de basura 2 L;Doña Pilar;Limpieza;Higiénicos Levante;ud;7.91;11.37;21;200;29;;P09-E2
+2000001438084;Leche semidesnatada pack 6;Campo Claro;Lácteos;Lácteos del Norte;ud;0.97;1.47;4;119;17;2027-03-11;P01-E1
+2000001438459;Gel de ducha pack 12;Valdeoro;Higiene;Higiénicos Levante;ud;4.41;7.09;21;182;27;;P10-E7
+2000001438824;Longaniza bandeja 300 g;Mi Despensa;Carnes;Cárnicas Moncayo;kg;12.89;20.91;10;99;26;2027-04-31;P06-E4
+2000001439197;Tomate extra;La Ribera;Frutas y verduras;Huerta del Jalón;kg;4.43;5.12;4;102;14;2027-01-07;P05-E2
+2000001439562;Pan de molde 600 g;El Molino;Panadería;Panificadora Aragonesa;ud;3.34;5.47;10;82;14;2027-02-03;P04-E4
+2000001439937;Refresco de cola 1,5 L;La Ribera;Bebidas;Distribuciones Ebro;ud;3.30;5.16;21;148;6;2028-03-05;P02-E3
+2000001440308;Harina de trigo 250 g;El Molino;Despensa;Alimentación Ibérica;ud;0.63;0.93;10;87;5;2028-02-02;P08-E6
+2000001440674;Jabón de manos pack 4;Brisa;Higiene;Higiénicos Levante;ud;5.35;8.55;21;54;8;;P10-E8
+2000001441046;Maíz dulce 400 g;La Ribera;Conservas;Conservas Cantábrico;ud;1.55;1.90;10;97;23;2028-04-08;P03-E4
+2000001441411;Macarrones 500 g;Campo Claro;Despensa;Alimentación Ibérica;ud;6.87;8.56;10;72;12;2027-08-13;P08-E8
+2000001441787;Tostadas 250 g;Doña Pilar;Panadería;Panificadora Aragonesa;ud;2.72;3.89;10;77;13;2027-02-06;P04-E1
+2000001442159;Bebida isotónica pack 6;Brisa;Bebidas;Distribuciones Ebro;ud;4.17;6.67;21;130;17;2027-10-13;P02-E4
+2000001442524;Croquetas pack 2;Brisa;Congelados;Frío Pirineos;ud;3.06;3.66;10;128;15;2027-05-27;P07-E2
+2000001442890;Tostadas 600 g;El Molino;Panadería;Panificadora Aragonesa;ud;2.11;3.31;10;70;19;2027-01-26;P04-E4
+2000001443262;Leche semidesnatada 200 g;Campo Claro;Lácteos;Lácteos del Norte;ud;4.60;6.04;4;149;27;2027-02-15;P01-E6;EXTRA
+2000001443637;Carne picada mixta bandeja 500 g;Sierra Azul;Carnes;Cárnicas Moncayo;kg;8.53;12.38;10;3;19;2027-01-17;P06-E5
+2000001444009;Tostadas 600 g;La Ribera;Panadería;Panificadora Aragonesa;ud;2.16;2.54;10;151;28;2027-02-08;P04-E6
+2000001444375;Champú pack 4;Doña Pilar;Higiene;Higiénicos Levante;ud;0.99;1.37;21;53;11;;P10-E4
+2000001444740;Pechuga de pollo bandeja 500 g;Valdeoro;Carnes;Cárnicas Moncayo;kg;6.41;7.81;10;;21;2027-01-07;P06-E3
+2000001445112;Cerveza tostada pack 6;El Molino;Bebidas;Distribuciones Ebro;ud;3.62;5.28;21;60;21;2027-07-06;P02-E3
+2000001445488;Croquetas 600 g;Mi Despensa;Congelados;Frío Pirineos;ud;8.66;10.10;10;73;16;2028-02-28;P07-E8
+2000001445853;Suavizante 2 L;Mi Despensa;Limpieza;Higiénicos Levante;ud;10.99;17.58;21;88;7;;P09-E6
+2000001446225;Cerveza rubia 33 cl;El Molino;Bebidas;Distribuciones Ebro;ud;3.19;5.40;21;54;12;2027-09-10;P02-E4
+2000001446591;Patata granel;Brisa;Frutas y verduras;Huerta del Jalón;kg;2.39;2.84;4;186;9;2027-01-09;P05-E4
+2000001446966;Bizcocho 250 g;El Molino;Panadería;Panificadora Aragonesa;ud;2.85;4.22;10;98;14;2027-02-28;P04-E8
+2000001447338;Suavizante 1 L;Sierra Azul;Limpieza;Higiénicos Levante;ud;9.66;15.70;21;50;13;;P09-E8
+2000001447703;Magdalenas pack 6;Doña Pilar;Panadería;Panificadora Aragonesa;ud;1.71;2.71;10;28;22;2027-01-09;P04-E8
+2000001448076;Lejía 500 ml;Mi Despensa;Limpieza;Higiénicos Levante;ud;9.22;13.97;21;191;18;;P09-E1
+2000001448441;Harina de trigo 2 kg;Mi Despensa;Despensa;Alimentación Ibérica;ud;2.90;3.74;10;44;22;2027-10-11;P08-E6
+2000001448816;Pechuga de pollo bandeja 300 g;El Molino;Carnes;Cárnicas Moncayo;kg;15.31;18.80;10;139;20;2027-01-05;P06-E3
+2000001449189;Tostadas 600 g;Doña Pilar;Panadería;Panificadora Aragonesa;ud;0.89;1.36;10;2;5;2027-02-04;P04-E1
+2000001449554;Croquetas 450 g;Doña Pilar;Congelados;Frío Pirineos;ud;7.55;12.03;10;171;30;2027-12-05;P07-E1
+2000001449929;Bizcocho 250 g;Doña Pilar;Panadería;Panificadora Aragonesa;ud;3.13;4.21;10;126;18;2027-01-10;P04-E2
+2000001450291;Lomo de cerdo bandeja 300 g;Campo Claro;Carnes;Cárnicas Moncayo;kg;17.96;28.66;10;124;26;2027-01-05;P06-E1
+2000001450666;Cebolla extra;El Molino;Frutas y verduras;Huerta del Jalón;kg;2.30;3.31;4;172;6;2027-01-13;P05-E3
+2000001451038;Menestra 1 kg;El Molino;Congelados;Frío Pirineos;ud;8.33;10.09;10;62;22;2027-09-07;P07-E3
+2000001451403;Magdalenas 350 g;Sierra Azul;Panadería;Panificadora Aragonesa;ud;0.88;1.25;10;5;18;2027-13-01;P04-E8
+2000001451779;Arroz redondo 2 kg;La Ribera;Despensa;Alimentación Ibérica;ud;2.67;4.13;10;37;19;2028-12-01;P08-E2
+2000001452141;Cerveza tostada 50 cl;El Molino;Bebidas;Distribuciones Ebro;ud;5.96;7.84;21;69;15;2027-11-24;P02-E1
+2000001452516;Croquetas pack 2;Campo Claro;Congelados;Frío Pirineos;ud;8.61;10.22;10;70;10;2027-05-30;P07-E8
+2000001452882;Tomate extra;Doña Pilar;Frutas y verduras;Huerta del Jalón;kg;0.86;1.44;4;28;14;2027-01-13;P05-E6
+2000001453254;Pizza de jamón 1 kg;Doña Pilar;Congelados;Frío Pirineos;ud;5.08;7.95;10;124;16;2027-12-12;P07-E5
+2000001453629;Lavavajillas 500 ml;El Molino;Limpieza;Higiénicos Levante;ud;9.46;11.87;21;66;18;;P09-E3
+2000001453995;Atún en aceite de oliva pack 3;Mi Despensa;Conservas;Conservas Cantábrico;ud;4.78;7.53;10;170;17;2029-04-15;P03-E1
+2000001454367;Arroz redondo 500 g;Sierra Azul;Despensa;Alimentación Ibérica;ud;2.20;3.72;10;99;17;2027-11-03;P08-E6
+2000001454732;Lomo de cerdo bandeja 500 g;Campo Claro;Carnes;Cárnicas Moncayo;kg;16.08;18.78;10;28;6;2027-01-06;P06-E1
+2000001455104;Filetes de ternera bandeja 300 g;Sierra Azul;Carnes;Cárnicas Moncayo;kg;12.11;16.73;10;137;24;2027-01-07;P06-E7
+2000001455470;Nata para cocinar pack 6;El Molino;Lácteos;Lácteos del Norte;ud;1.79;2.94;4;97;22;2027-01-19;P01-E8
+2000001455845;Detergente líquido 500 ml;Sierra Azul;Limpieza;Higiénicos Levante;ud;4.58;6.28;21;64;19;;P09-E3
+2000001456217;Magdalenas 600 g;Doña Pilar;Panadería;Panificadora Aragonesa;ud;3.32;4.75;10;1;30;2027-02-05;P04-E2
+2000001456583;Limpiacristales 500 ml;El Molino;Limpieza;Higiénicos Levante;ud;9.65;13.22;21;124;12;;P09-E1
+2000001456958;Leche semidesnatada 200 g;Valdeoro;Lácteos;Lácteos del Norte;ud;4.18;6.32;4;167;11;2027-07-18;P01-E5
+2000001457320;Cebolla malla 2 kg;La Ribera;Frutas y verduras;Huerta del Jalón;kg;4.17;5.12;4;115;28;2027-01-24;P05-E6
+2000001457696;Lavavajillas 500 ml;Mi Despensa;Limpieza;Higiénicos Levante;ud;5.86;8.22;21;11;18;;P09-E2
+2000001458068;Bebida isotónica 1,5 L;Mi Despensa;Bebidas;Distribuciones Ebro;ud;1.48;1.92;21;117;18;2028-10-26;P02-E5
+2000001458433;Pan de molde 450 g;Campo Claro;Panadería;Panificadora Aragonesa;ud;2.73;4.44;10;8;18;2027-01-31;P04-E8
+2000001458808;Menestra 450 g;Sierra Azul;Congelados;Frío Pirineos;ud;6.54;9.99;10;168;12;2027-07-05;P07-E5
+2000001459171;Leche entera 500 g;Valdeoro;Lácteos;Lácteos del Norte;ud;3.58;5.96;4;130;19;2027-07-05;P01-E2
+2000001459546;Filetes de ternera pack familiar;Mi Despensa;Carnes;Cárnicas Moncayo;kg;9.09;12.23;10;99;6;2027-01-16;P06-E2
+2000001459911;Pasta de dientes 300 ml;Valdeoro;Higiene;Higiénicos Levante;ud;5.84;8.65;21;47;26;;P10-E3
+2000001460283;Leche entera pack 4;Brisa;Lácteos;Lácteos del Norte;ud;5.49;6.75;4;20;23;2027-04-05;P01-E1
+2000001460658;;Brisa;Conservas;Conservas Cantábrico;ud;6.22;7.57;10;119;9;2028-04-18;P03-E8
+2000001461020;Yogur natural 500 g;El Molino;Lácteos;Lácteos del Norte;ud;5.90;9.41;4;73;23;2027-03-23;P01-E5
+2000001461396;Refresco de cola pack 6;La Ribera;Bebidas;Distribuciones Ebro;ud;5.71;8.50;21;63;27;2028-05-26;P02-E2
+2000001461761;Harina de trigo 2 kg;Campo Claro;Despensa;Alimentación Ibérica;ud;2.15;3.47;10;177;21;2028-05-04;P08-E7
+2000001462133;Pechuga de pollo bandeja 300 g;La Ribera;Carnes;Cárnicas Moncayo;kg;3.91;4.71;10;115;26;2027-01-06;P06-E5
+2000001081402;Bizcocho 450 g;Brisa;Panadería;Panificadora Aragonesa;ud;3.02;4.66;10;112;11;2027-01-13;P04-E6
+2000001462874;Nata para cocinar pack 6;Brisa;Lácteos;Lácteos del Norte;ud;0.82;1.10;4;182;24;2027-06-30;P01-E6
+2000001463246;Garbanzos cocidos pack 3;Brisa;Conservas;Conservas Cantábrico;ud;4.62;5.57;10;90;27;2028-06-06;P03-E7
+2000001463611;Carne picada mixta bandeja 500 g;El Molino;Carnes;Cárnicas Moncayo;kg;3.13;4.48;10;45;15;2027-01-08;P06-E4
+2000001463987;Espaguetis 250 g;Campo Claro;Despensa;Alimentación Ibérica;ud;7.87;13.36;10;198;19;2029-01-25;P08-E6
+2000001464359;Pera bandeja 500 g;Brisa;Frutas y verduras;Huerta del Jalón;kg;1.39;1.86;4;59;30;2027-01-15;P05-E7
+2000001464724;Guisantes 1 kg;El Molino;Congelados;Frío Pirineos;ud;5.73;6.77;10;27;21;2028-01-07;P07-E2
+2000001465097;Refresco de cola 33 cl;Brisa;Bebidas;Distribuciones Ebro;ud;4.55;5.25;21;96;8;2027-07-01;P02-E1
+2000001465462;Bolsas de basura pack 2;Brisa;Limpieza;Higiénicos Levante;ud;2.85;3.50;21;27;12;;P09-E8
+2000001465837;Lentejas 2 kg;Doña Pilar;Despensa;Alimentación Ibérica;ud;4.80;7.12;10;59;22;2028-08-14;P08-E5
+2000001466209;Guisantes pack 2;La Ribera;Lacteoss;Frío Pirineos;ud;7.45;10.76;10;46;7;2027-10-04;P07-E6
+2000001466575;Pechuga de pollo al corte;Valdeoro;Carnes;Cárnicas Moncayo;kg;15.89;21.80;10;4;9;2027-01-21;P06-E3
+2000001466940;Galletas María 1 kg;El Molino;Despensa;Alimentación Ibérica;ud;2.29;3.28;10;70;22;2029-02-16;P08-E6
+2000001467312;Champú 750 ml;El Molino;Higiene;Higiénicos Levante;ud;2.83;4.03;21;100;16;;P10-E5
+2000001467688;Leche entera pack 4;Campo Claro;Lácteos;Lácteos del Norte;ud;1.23;1.61;4;155;9;2027-07-03;P01-E3
+2000001468050;Carne picada mixta bandeja 300 g;Sierra Azul;Carnes;Cárnicas Moncayo;kg;7.58;9.57;10;135;6;2027-01-08;P06-E7
+2000001468425;Pan de molde 250 g;Valdeoro;Panadería;Panificadora Aragonesa;ud;3.77;5.85;10;172;17;2027-02-28;P04-E2
+2000001468791;Croquetas 300 g;Campo Claro;Congelados;Frío Pirineos;ud;4.57;7.07;10;200;11;2028-02-24;P07-E5
+2000001469163;Pera granel;Sierra Azul;Frutas y verduras;Huerta del Jalón;kg;3.41;4.49;4;65;13;2027-01-18;P05-E5
+2000001469538;Pasta de dientes 75 ml;Mi Despensa;Higiene;Higiénicos Levante;ud;1.31;1.80;21;152;19;;P10-E8
+2000001469903;Tónica 50 cl;Brisa;???;Distribuciones Ebro;ud;5.71;6.67;21;126;20;2027-11-24;P02-E3
+2000001470275;Helado de vainilla pack 2;Campo Claro;Congelados;Frío Pirineos;ud;8.67;12.81;10;11;11;2027-12-28;P07-E8
+;Carne picada mixta bandeja 1 kg;Doña Pilar;Carnes;Cárnicas Moncayo;kg;4.24;6.40;10;29;29;2027-01-13;P06-E5
+2000001471012;Sardinas en tomate pack 3;Sierra Azul;Conservas;Conservas Cantábrico;ud;5.25;8.42;10;152;18;2030-05-12;P03-E1
+2000001471388;Suavizante 1 L;Doña Pilar;Limpieza;Higiénicos Levante;ud;1.94;abc;21;177;6;;P09-E6
+2000001471753;Lavavajillas pack 2;Mi Despensa;Limpieza;Higiénicos Levante;ud;8.76;12.86;21;189;19;;P09-E2
+2000001472125;Desodorante pack 12;Brisa;Higiene;Higiénicos Levante;ud;2.29;3.53;21;51;28;;P10-E3
+2000001472491;Nata para cocinar 1 L;La Ribera;Lácteos;Lácteos del Norte;ud;2.08;3.34;4;165;15;2027-04-20;P01-E4
+2000001472866;Pan integral 350 g;Mi Despensa;Panadería;Panificadora Aragonesa;ud;1.71;2.91;10;0;22;2027-01-20;P04-E6
+2000001473238;Refresco de cola pack 6;Valdeoro;Bebidas;Distribuciones Ebro;ud;5.04;7.99;21;150;21;2028-01-21;P02-E7
+2000001473603;Merluza en filetes 600 g;Doña Pilar;Congelados;Frío Pirineos;ud;6.53;9.18;10;94;11;2028-01-31;P07-E5
+2000001473979;Pizza de jamón pack 2;La Ribera;Congelados;Frío Pirineos;ud;6.91;8.68;10;31;26;2027-05-05;P07-E2
+2000001474341;Merluza en filetes 300 g;El Molino;Congelados;Frío Pirineos;ud;1.95;2.97;10;78;5;2027-07-08;P07-E7
+2000001474716;Arroz redondo pack 3;La Ribera;Despensa;Alimentación Ibérica;ud;6.05;9.64;10;35;23;2028-08-21;P08-E5
+2000001475089;Limpiacristales 1 L;Campo Claro;Limpieza;Higiénicos Levante;ud;6.15;8.91;21;62;17;;P09-E8
+2000001475454;Magdalenas 250 g;Doña Pilar;Panadería;Panificadora Aragonesa;ud;2.58;3.14;10;43;29;2027-01-25;P04-E6
+2000001475829;Galletas María 2 kg;Mi Despensa;Despensa;Alimentación Ibérica;ud;3.66;5.66;10;124;9;2029-01-02;P08-E2
+2000001476192;Lentejas 500 g;El Molino;Despensa;Alimentación Ibérica;ud;4.63;7.26;10;7;28;2028-02-13;P08-E7
+2000001476567;Pera malla 2 kg;La Ribera;Frutas y verduras;Huerta del Jalón;kg;0.89;1.14;4;43;20;2027-01-25;P05-E3
+2000001476932;Nata para cocinar pack 6;Doña Pilar;Lácteos;Lácteos del Norte;ud;1.65;2.21;4;183;30;2027-06-15;P01-E1
+2000001477304;Cebolla bandeja 500 g;Sierra Azul;Frutas y verduras;Huerta del Jalón;kg;4.54;7.28;4;36;22;2027-01-11;P05-E2
+2000001477670;Arroz redondo pack 3;Brisa;Despensa;Alimentación Ibérica;ud;1.58;2.13;10;45
+2000001478042;Lejía pack 2;Mi Despensa;Limpieza;Higiénicos Levante;ud;1.45;1.92;21;121;25;;P09-E6
+2000001478417;Cebolla malla 2 kg;Campo Claro;Frutas y verduras;Huerta del Jalón;kg;3.09;4.16;4;155;19;2027-01-25;P05-E8
+2000001478783;Merluza en filetes 600 g;Mi Despensa;Congelados;Frío Pirineos;ud;7.85;12.34;10;48;27;2027-09-14;P07-E1
+2000001479155;Longaniza pack familiar;Campo Claro;Carnes;Cárnicas Moncayo;kg;6.89;9.38;10;194;27;2027-01-07;P06-E5
+2000001479520;Zanahoria malla 2 kg;Sierra Azul;Frutas y verduras;Huerta del Jalón;kg;4.28;5.96;4;189;20;2027-01-26;P05-E5
+2000001479896;Detergente líquido 1 L;La Ribera;Limpieza;Higiénicos Levante;ud;2.62;4.12;21;34;24;;P09-E8
+2000001480267;Garbanzos cocidos 200 g;Mi Despensa;Conservas;Conservas Cantábrico;ud;4.66;5.86;10;diez;12;2030-07-05;P03-E7
+2000001480632;Maíz dulce 80 g;Campo Claro;Conservas;Conservas Cantábrico;ud;6.46;7.56;10;90;7;2029-05-13;P03-E2
+2000001481004;Cerveza rubia 50 cl;La Ribera;Bebidas;Distribuciones Ebro;ud;1.53;2.52;21;53;22;2028-10-15;P02-E3
+2000001481370;Maíz dulce 80 g;Mi Despensa;Conservas;Conservas Cantábrico;ud;1.30;1.85;10;187;9;2028-01-01;P03-E5
+2000001481745;Lomo de cerdo bandeja 1 kg;Mi Despensa;Carnes;Cárnicas Moncayo;kg;15.17;24.36;10;124;28;2027-01-06;P06-E6
+2000001482117;Sardinas en tomate pack 3;Doña Pilar;Conservas;Conservas Cantábrico;ud;1.78;2.68;10;127;12;2029-05-14;P03-E4
+2000001482483;Limpiacristales 750 ml;Sierra Azul;Limpieza;Higiénicos Levante;ud;6.17;9.21;21;4;14;;P09-E4
+2000001482858;Arroz redondo 500 g;La Ribera;Despensa;Alimentación Ibérica;ud;4.94;7.81;10;170;17;2027-08-29;P08-E6
+2000001483220;Suavizante 500 ml;La Ribera;Limpieza;Higiénicos Levante;ud;2.16;3.29;21;3;9;;P09-E1
+2000001483596;Cerveza rubia 1 L;La Ribera;Bebidas;Distribuciones Ebro;ud;5.29;7.65;21;111;6;2027-10-09;P02-E3
+2000001483961;Garbanzos cocidos pack 3;Mi Despensa;Conservas;Conservas Cantábrico;ud;6.82;8.86;10;190;16;2029-02-06;P03-E8
+2000001484333;Naranja malla 1 kg;Campo Claro;Frutas y verduras;Huerta del Jalón;kg;0.80;1.15;4;193;6;2027-01-26;P05-E6
+2000001484708;Nata para cocinar pack 6;Campo Claro;Lácteos;Lácteos del Norte;ud;0.95;1.56;18;71;14;2027-07-14;P01-E4
+2000001485071;Macarrones 1 kg;Campo Claro;Despensa;Alimentación Ibérica;ud;0.65;0.91;10;121;19;2028-03-13;P08-E2
+2000001485446;Croissants pack 6;La Ribera;Panadería;Panificadora Aragonesa;ud;1.60;2.05;10;184;23;2027-01-13;P04-E5
+2000001485811;Longaniza al corte;Campo Claro;Carnes;Cárnicas Moncayo;kg;17.28;24.76;10;115;24;2027-01-07;P06-E6
+2000001486184;Suavizante 2 L;Brisa;Limpieza;Higiénicos Levante;ud;4.86;6.06;21;8;16;;P09-E6
+2000001486559;Lomo de cerdo bandeja 1 kg;Campo Claro;Carnes;Cárnicas Moncayo;kg;16.01;18.70;10;31;13;2027-01-16;P06-E5
+2000001486924;Limpiacristales 750 ml;La Ribera;Limpieza;Higiénicos Levante;ud;7.52;9.20;21;78;24;;P09-E8
+2000001487297;Tostadas 350 g;La Ribera;Panadería;Panificadora Aragonesa;ud;1.19;1.75;10;89;22;2027-01-22;P04-E7
+2000001487662;Arroz redondo 500 g;Brisa;Despensa;Alimentación Ibérica;ud;5.09;5.87;10;172;6;2028-08-20;P08-E2
+2000001488034;Pera ecológico;Doña Pilar;Frutas y verduras;Huerta del Jalón;kg;4.14;6.13;4;35;29;2027-01-26;P05-E5
+2000001488409;Bolsas de basura 1 L;Valdeoro;Limpieza;Higiénicos Levante;ud;2.99;4.93;21;194;14;;P09-E2
+2000001488775;Naranja ecológico;Mi Despensa;Frutas y verduras;Huerta del Jalón;kg;0.93;1.30;4;43;12;2027-01-25;P05-E8
+2000001489147;Pasta de dientes 300 ml;Sierra Azul;Higiene;Higiénicos Levante;ud;2.87;4.33;21;11;23;;P10-E5
+2000001489512;Pera malla 1 kg;Sierra Azul;Frutas y verduras;Huerta del Jalón;kg;1.53;2.40;4;95;29;2027-01-13;P05-E1
+2000001489888;Nata para cocinar 1 L;Brisa;Lácteos;Lácteos del Norte;ud;4.28;6.61;4;182;25;2027-06-22;P01-E3
+2000001490259;Tomate malla 2 kg;Brisa;Frutas y verduras;Huerta del Jalón;kg;0.86;1.11;4;95;9;2027-01-14;P05-E3
+2000001490624;Bolsas de basura 1 L;La Ribera;Limpieza;Higiénicos Levante;ud;0.80;1.11;21;31;21;;P09-E5
+2000001490990;Naranja ecológico;Doña Pilar;Frutas y verduras;Huerta del Jalón;kg;1.91;2.30;4;124;10;2027-01-23;P05-E5
+2000001491362;Suavizante 750 ml;La Ribera;Limpieza;Higiénicos Levante;ud;8.91;12.11;21;115;15;;P09-E5
+2000001491737;Carne picada mixta pack familiar;Brisa;Carnes;Cárnicas Moncayo;kg;10.05;16.09;10;119;8;2027-01-16;P06-E6
+2000001492109;Espaguetis 1 kg;Doña Pilar;Despensa;Alimentación Ibérica;ud;3.31;4.16;10;138;5;2028-04-10;P08-E2
+2000001492475;Jabón de manos pack 12;Campo Claro;Higiene;Higiénicos Levante;ud;4.95;6.70;21;92;29;;P10-E8
+2000001492840;Manzana ecológico;La Ribera;Frutas y verduras;Huerta del Jalón;kg;4.51;7.03;4;128;23;2027-01-07;P05-E7
+2000001493212;Gel de ducha pack 12;Brisa;Higiene;Higiénicos Levante;ud;4.07;5.45;21;53;30;;P10-E7
+2000001493588;Leche entera 500 g;Campo Claro;Lácteos;Lácteos del Norte;ud;1.08;1.73;4;200;17;2027-03-26;P01-E7
+2000001493953;Croquetas pack 2;Valdeoro;Congelados;Frío Pirineos;ud;8.99;13.15;10;136;12;2027-10-18;P07-E6
+2000001494325;Croquetas 1 kg;La Ribera;Congelados;Frío Pirineos;ud;7.86;13.05;10;37;13;2027-10-06;P07-E8
+2000001494691;Maíz dulce pack 3;Brisa;Conservas;Conservas Cantábrico;ud;5.64;8.32;10;31;20;2028-02-10;P03-E3
+2000001495063;Garbanzos cocidos 800 g;Brisa;Conservas;Conservas Cantábrico;ud;4.69;7.24;10;152;7;2029-08-14;P03-E5
+2000001495438;Lejía pack 2;El Molino;Limpieza;Higiénicos Levante;ud;2.36;3.65;21;72;27;;P09-E3
+2000001495803;Pechuga de pollo bandeja 1 kg;Campo Claro;Lacteoss;Cárnicas Moncayo;kg;5.65;7.32;10;53;12;2027-01-21;P06-E3
+2000001496176;Detergente líquido 2 L;Sierra Azul;Limpieza;Higiénicos Levante;ud;7.60;10.73;21;125;25;;P09-E6
+2000001496541;Patata malla 2 kg;Doña Pilar;Frutas y verduras;Huerta del Jalón;kg;3.92;4.66;4;112;12;2027-01-09;P05-E8
+2000001496916;Champú 75 ml;Mi Despensa;Higiene;Higiénicos Levante;ud;7.15;11.65;21;9;26;;P10-E6
+2000001497289;Merluza en filetes pack 2;Doña Pilar;Congelados;Frío Pirineos;ud;8.71;11.20;10;136;6;2027-12-17;P07-E1
+2000001497654;Merluza en filetes 1 kg;Campo Claro;Congelados;Frío Pirineos;ud;3.93;6.07;10;170;24;2028-04-08;P07-E1
+2000001498026;Cebolla malla 1 kg;La Ribera;Frutas y verduras;Huerta del Jalón;kg;4.49;6.33;4;179;13;2027-01-23;P05-E1
+2000001498392;Longaniza al corte;Valdeoro;Carnes;Cárnicas Moncayo;kg;8.50;12.36;10;155;15;2027-01-05;P06-E6
+2000001498767;Cebolla ecológico;La Ribera;Frutas y verduras;Huerta del Jalón;kg;1.48;2.19;4;187;24;2027-01-09;P05-E3
+2000001499139;Tónica 1,5 L;Sierra Azul;Bebidas;Distribuciones Ebro;ud;1.42;2.11;21;167;30;2028-07-08;P02-E2
+2000001499504;Sardinas en tomate 800 g;La Ribera;Conservas;Conservas Cantábrico;ud;0.94;1.26;10;64;27;2028-07-06;P03-E4
+2000001499870;Manzana malla 2 kg;Valdeoro;Frutas y verduras;Huerta del Jalón;kg;4.53;6.76;4;3;19;2027-01-07;P05-E6
+2000001500248;Cerveza tostada 1 L;Campo Claro;Bebidas;Distribuciones Ebro;ud;2.44;3.75;21;188;17;2027-07-25;P02-E6
+2000001500613;Lentejas 2 kg;Valdeoro;Despensa;Alimentación Ibérica;ud;0.97;1.43;10;71;23;2028-05-14;P08-E7
+2000001500989;Zanahoria malla 1 kg;Campo Claro;Frutas y verduras;Huerta del Jalón;kg;2.11;2.68;4;50;26;2027-01-23;P05-E3
+2000001501351;Arroz redondo 1 kg;Campo Claro;Despensa;Alimentación Ibérica;ud;6.30;7.59;10;50;22;2029-03-29;P08-E7
+2000001501726;Tomate granel;La Ribera;Frutas y verduras;Huerta del Jalón;kg;4.34;5.30;4;121;27;2027-01-05;P05-E8
+2000001502099;Tomate triturado 800 g;Doña Pilar;Conservas;Conservas Cantábrico;ud;6.02;8.38;10;98;20;2028-09-03;P03-E3
+2000001502464;Papel higiénico pack 4;Campo Claro;Higiene;Higiénicos Levante;ud;6.92;10.00;21;99;29;;P10-E8
+2000001502839;Lentejas pack 3;Brisa;Despensa;Alimentación Ibérica;ud;5.03;7.12;10;22;9;2029-05-21;P08-E1
+2000001503201;Maíz dulce 800 g;Sierra Azul;Conservas;Conservas Cantábrico;ud;4.07;5.70;10;195;25;2029-08-14;P03-E2
+2000001503577;Longaniza bandeja 300 g;Valdeoro;Carnes;Cárnicas Moncayo;kg;10.30;14.59;10;183;16;2027-01-05;P06-E8
+2000001503942;Champú pack 4;Sierra Azul;Higiene;Higiénicos Levante;ud;5.84;9.08;21;0;20;;P10-E8
+2000001504314;Gel de ducha 75 ml;Valdeoro;Higiene;Higiénicos Levante;ud;6.07;10.07;21;140;12;;P10-E6
+2000001504680;Champú 75 ml;Doña Pilar;Higiene;Higiénicos Levante;ud;6.05;9.81;21;42;10;;P10-E1
+2000001505052;Cerveza rubia 33 cl;Valdeoro;Bebidas;Distribuciones Ebro;ud;4.00;5.13;21;81;16;2027-07-09;P02-E4
+2000001505427;Arroz redondo 1 kg;Brisa;Despensa;Alimentación Ibérica;ud;1.85;3.10;10;18;29;2028-09-05;P08-E5
+2000001505793;Carne picada mixta bandeja 300 g;Campo Claro;Carnes;Cárnicas Moncayo;kg;6.00;9.32;10;106;8;2027.05.10;P06-E4
+2000001506165;Pan de molde 350 g;Mi Despensa;Panadería;Panificadora Aragonesa;ud;2.12;3.01;10;196;12;2027-01-30;P04-E5
+2000001506530;Queso curado pack 6;El Molino;Lácteos;Lácteos del Norte;ud;4.73;7.16;4;176;17;2027-01-11;P01-E5
+2000001506905;Guisantes pack 2;Mi Despensa;Congelados;Frío Pirineos;ud;4.39;6.11;10;25;9;2027-08-22;P07-E7
+2000001507278;Patata granel;La Ribera;Frutas y verduras;Huerta del Jalón;kg;3.36;3.95;4;47;22;2027-01-11;P05-E2
+2000001507643;Patata extra;El Molino;Frutas y verduras;Huerta del Jalón;kg;2.04;3.35;4;136;29;2027-01-07;P05-E6
+2000001508015;Patata ecológico;Sierra Azul;Frutas y verduras;Huerta del Jalón;kg;4.84;5.73;4;82;22;2027-01-25;P05-E5
+2000001508381;Refresco de limón 1 L;Sierra Azul;Bebidas;Distribuciones Ebro;ud;4.13;5.58;21;60;9;2028-02-11;P02-E6
+2000001508756;Refresco de cola 2 L;Doña Pilar;Bebidas;Distribuciones Ebro;ud;2.81;3.71;21;7;25;2028-02-20;P02-E5
+2000001509128;Magdalenas 350 g;Brisa;Panadería;Panificadora Aragonesa;ud;1.00;1.41;10;41;16;2027-02-22;P04-E6
+2000001509494;Cerveza tostada 1,5 L;Campo Claro;Bebidas;Distribuciones Ebro;ud;1.09;1.81;21;109;27;2028-06-07;P02-E6
+2000001509869;Desodorante pack 4;Sierra Azul;Higiene;Higiénicos Levante;ud;0.98;1.25;21;27;30;;P10-E5
+2000001510230;Suavizante 750 ml;El Molino;Limpieza;Higiénicos Levante;ud;4.26;5.26;21;3;7;;P09-E7
+2000001510605;Chuletas de cordero al corte;El Molino;Carnes;Cárnicas Moncayo;kg;13.79;21.82;10;185;24;2027-01-08;P06-E2
+2000001510971;Tónica 33 cl;El Molino;Bebidas;Distribuciones Ebro;ud;5.06;7.51;21;146;28;2027-07-14;P02-E6
+2000001511343;Sardinas en tomate 400 g;Brisa;Conservas;Conservas Cantábrico;ud;1.79;2.52;10;115;9;2030-08-31;P03-E7
+2000001511718;Queso curado 500 g;Sierra Azul;Lácteos;Lácteos del Norte;ud;1.84;2.88;4;39;20;2027-06-26;P01-E3
+2000001512081;Pera malla 1 kg;Campo Claro;Frutas y verduras;Huerta del Jalón;kg;1.07;1.54;4;62;29;2027-01-10;P05-E3
+2000001512456;Lejía 1 L;Valdeoro;Limpieza;Higiénicos Levante;ud;6.24;9.01;21;92;23;;P09-E4
+2000001512821;Leche entera 200 g;La Ribera;Lácteos;Lácteos del Norte;ud;2.91;3.79;4;77;21;2027-04-27;P01-E8
+2000001513194;Helado de vainilla 600 g;La Ribera;Congelados;Frío Pirineos;ud;1.45;1.88;10;184;21;2027-09-06;P07-E1
+2000001513569;Garbanzos cocidos 80 g;Mi Despensa;Conservas;Conservas Cantábrico;ud;3.92;5.74;10;84;18;2028-04-04;P03-E1
+2000001513934;Arroz redondo 2 kg;Campo Claro;Despensa;Alimentación Ibérica;ud;3.92;5.29;10;146;28;2027-12-16;P08-E7
+2000001514306;Tónica 33 cl;Campo Claro;Bebidas;Distribuciones Ebro;ud;4.79;7.48;21;151;29;2027-12-09;P02-E5
+2000001514672;Nata para cocinar 200 g;Sierra Azul;Lácteos;Lácteos del Norte;ud;4.98;6.26;4;50;14;2027-01-23;P01-E7
+2000001515044;Desodorante pack 4;La Ribera;Higiene;Higiénicos Levante;ud;8.34;11.92;21;9;8;;P10-E1
+2000001392577;Espaguetis 250 g;Brisa;Despensa;Alimentación Ibérica;ud;4.32;6.13;10;119;24;2027-08-17;P08-E4
+2000001515785;Macarrones 250 g;Valdeoro;Despensa;Alimentación Ibérica;ud;0.93;1.49;10;58;23;2027-07-09;P08-E5
+2000001516157;Bolsas de basura pack 2;Mi Despensa;Limpieza;Higiénicos Levante;ud;8.74;13.71;21;148;15;;P09-E2
+2000001516522;Pizza de jamón 600 g;Brisa;Congelados;Frío Pirineos;ud;5.58;9.11;10;179;12;2028-06-06;P07-E8
+2000001516898;Helado de vainilla 1 kg;Doña Pilar;Congelados;Frío Pirineos;ud;1.45;2.40;10;159;29;2028-05-02;P07-E1
+2000001517260;Tomate triturado 80 g;Sierra Azul;Conservas;Conservas Cantábrico;ud;2.17;3.11;10;41;20;2030-05-04;P03-E1
+2000001517635;Café molido 2 kg;Brisa;Despensa;Alimentación Ibérica;ud;2.80;3.71;10;161;8;2029-03-31;P08-E1
+2000001518007;Tónica 2 L;Mi Despensa;Bebidas;Distribuciones Ebro;ud;4.46;7.44;21;42;28;2028-01-09;P02-E6
+2000001518373;Tomate ecológico;Valdeoro;Frutas y verduras;Huerta del Jalón;kg;3.14;4.64;4;150;12;2027-01-06;P05-E6
+2000001518748;Menestra 300 g;Mi Despensa;Congelados;Frío Pirineos;ud;2.35;3.69;10;48;18;2027-07-11;P07-E2
+2000001519110;Carne picada mixta bandeja 500 g;Valdeoro;Carnes;Cárnicas Moncayo;kg;16.77;27.59;10;35;20;2027-01-06;P06-E5
+2000001519486;Filetes de ternera bandeja 300 g;Doña Pilar;Carnes;Cárnicas Moncayo;kg;9.24;12.84;10;55;8;2027-01-07;P06-E2
+2000001519851;Zanahoria ecológico;Valdeoro;Frutas y verduras;Huerta del Jalón;kg;4.08;5.68;4;109;16;2027-01-11;P05-E2
+2000001520222;Manzana ecológico;Sierra Azul;Frutas y verduras;Huerta del Jalón;kg;3.99;5.82;4;145;6;2027-01-11;P05-E6
+2000001520598;Pan integral 450 g;Mi Despensa;Panadería;Panificadora Aragonesa;ud;2.88;4.16;10;165;27;2027-02-16;P04-E3
+2000001520963;Maíz dulce 400 g;Doña Pilar;Conservas;Conservas Cantábrico;ud;2.75;3.74;10;105;17;2029-11-14;P03-E4
+2000001521335;Pasta de dientes 300 ml;Brisa;Higiene;Higiénicos Levante;ud;1.44;1.68;21;46;16;;P10-E1
+2000001521700;Chuletas de cordero bandeja 300 g;El Molino;Carnes;Cárnicas Moncayo;kg;8.65;12.85;10;175;8;2027-01-19;P06-E3
+2000001522073;Gel de ducha 750 ml;Doña Pilar;Higiene;Higiénicos Levante;ud;5.29;6.33;21;134;24;;P10-E5
+2000001522448;Nata para cocinar 1 L;Doña Pilar;Lácteos;Lácteos del Norte;ud;5.16;6.40;4;173;18;2027-07-09;P01-E8
+2000001522813;Tomate triturado 80 g;La Ribera;Conservas;Conservas Cantábrico;ud;6.03;8.28;10;117;27;2030-07-29;P03-E8
+2000001523186;Filetes de ternera pack familiar;Valdeoro;Carnes;Cárnicas Moncayo;kg;12.44;18.95;10;150;25;2027-01-05;P06-E6
+2000001523551;Limpiacristales 2 L;Sierra Azul;Limpieza;Higiénicos Levante;ud;3.90;5.81;21;195;25;;P09-E5
+2000001523926;Magdalenas pack 6;Campo Claro;Panadería;Panificadora Aragonesa;ud;2.20;3.19;10;15;17;2026-09-27;P04-E3
+2000001524299;Pizza de jamón 300 g;La Ribera;Congelados;Frío Pirineos;ud;8.56;14.22;10;170;19;2028-02-02;P07-E5
+2000001524664;Manzana ecológico;El Molino;Frutas y verduras;Huerta del Jalón;kg;2.20;3.09;4;105;27;2027-01-17;P05-E2
+2000001525036;Longaniza bandeja 1 kg;Mi Despensa;Carnes;Cárnicas Moncayo;kg;15.99;26.60;10;146;5;2027-01-18;P06-E6
+2000001525401;Bizcocho 600 g;Mi Despensa;Panadería;Panificadora Aragonesa;ud;3.69;4.85;10;189;15;2027-01-24;P04-E1
+2000001525777;Leche entera 500 g;El Molino;Lácteos;Lácteos del Norte;ud;1.05;1.40;4;114;27;2027-03-12;P01-E6
+2000001526149;Cerveza rubia 1 L;Brisa;Bebidas;Distribuciones Ebro;ud;1.68;2.06;21;100;23;2028-08-01;P02-E3
+2000001526514;Magdalenas 350 g;Campo Claro;Panadería;Panificadora Aragonesa;ud;3.75;6.31;10;82;30;2027-03-02;P04-E8
+2000001526880;Zanahoria malla 1 kg;Doña Pilar;Frutas y verduras;Huerta del Jalón;kg;4.96;6.21;4;183;26;2027-01-22;P05-E2
+2000001527252;Helado de vainilla 300 g;Valdeoro;Congelados;Frío Pirineos;ud;4.51;6.31;10;40;26;2027-08-10;P07-E1
+2000001527627;Yogur natural pack 6;Campo Claro;Lácteos;Lácteos del Norte;ud;5.37;8.85;4;109;28;2027-03-04;P01-E3
+2000001527993;Magdalenas 600 g;Campo Claro;Panadería;Panificadora Aragonesa;ud;1.70;2.00;10;12;29;2027-01-25;P04-E2
+2000001528365;Bizcocho 600 g;La Ribera;Panadería;Panificadora Aragonesa;ud;1.49;1.90;10;131;11;2027-01-28;P04-E6
+2000001528730;Atún en aceite de oliva 80 g;Brisa;Conservas;Conservas Cantábrico;ud;5.86;9.52;10;26;20;2029-05-28;P03-E8
+2000001529102;Maíz dulce 800 g;El Molino;Conservas;Conservas Cantábrico;ud;2.06;2.70;10;34;8;2030-01-03;P03-E3
+2000001529478;Tomate triturado 400 g;Campo Claro;Conservas;Conservas Cantábrico;ud;3.05;3.78;10;198;6;2029-04-24;P03-E8
+2000001529843;Jabón de manos pack 4;Mi Despensa;Higiene;Higiénicos Levante;ud;5.95;8.34;21;50;15;;P10-E3
+2000001530214;Merluza en filetes 600 g;La Ribera;Congelados;Frío Pirineos;ud;7.51;10.34;10;133;10;2027-11-17;P07-E3
+200000153;Harina de trigo pack 3;Mi Despensa;Despensa;Alimentación Ibérica;ud;6.42;10.62;10;199;29;2028-03-16;P08-E1
+2000001530955;Maíz dulce 400 g;Campo Claro;Conservas;Conservas Cantábrico;ud;3.92;4.62;10;144;29;2028-12-05;P03-E5
+2000001531327;Tomate granel;Brisa;Frutas y verduras;Huerta del Jalón;kg;3.20;3.72;4;26;6;2027-01-06;P05-E5
+2000001531693;Nata para cocinar pack 4;Brisa;Lácteos;Lácteos del Norte;ud;1.89;2.79;4;158;7;2027-05-18;P01-E6
+2000001532065;Garbanzos cocidos 200 g;Brisa;Conservas;Conservas Cantábrico;ud;3.50;4.51;10;35;21;2030-02-04;P03-E6
+2000001532430;Papel higiénico 75 ml;Brisa;Higiene;Higiénicos Levante;ud;6.97;8.55;21;20;7;;P10-E8
+2000001532805;Cerveza tostada 2 L;El Molino;Bebidas;Distribuciones Ebro;ud;0.33;0.53;21;66;16;2028-04-18;P02-E6
+2000001533178;Refresco de cola pack 6;Sierra Azul;Bebidas;Distribuciones Ebro;ud;3.44;5.52;21;88;14;2028-02-19;P02-E4
+2000001533543;Zanahoria malla 1 kg;Sierra Azul;Frutas y verduras;Huerta del Jalón;kg;1.85;2.89;4;155;21;2027-01-19;P05-E8
+2000001533918;Cerveza rubia 1 L;Doña Pilar;Bebidas;Distribuciones Ebro;ud;2.02;2.74;21;46;9;2028-04-29;P02-E8
+2000001534281;Croissants 250 g;Brisa;Panadería;Panificadora Aragonesa;ud;3.93;5.99;10;162;19;2027-01-06;P04-E6
+2000001534656;Zanahoria extra;La Ribera;Frutas y verduras;Huerta del Jalón;kg;2.04;2.67;4;181;10;2027-01-24;P05-E6
+2000001535028;Merluza en filetes 1 kg;El Molino;Congelados;Frío Pirineos;ud;5.91;7.36;10;98;23;2028-02-15;P07-E4
+2000001535394;Lejía 500 ml;Valdeoro;Limpieza;Higiénicos Levante;ud;1.90;2.33;21;118;15;;P09-E3
+2000001535769;Tónica 50 cl;Sierra Azul;Bebidas;Distribuciones Ebro;ud;1.12;1.36;21;9;24;2028-02-16;P02-E5
+2000001536131;Harina de trigo 500 g;Campo Claro;Despensa;Alimentación Ibérica;ud;3.41;5.33;10;173;18;2028-09-04;P08-E2
+2000001536506;Leche semidesnatada pack 4;Valdeoro;Lácteos;Lácteos del Norte;ud;4.43;5.49;4;194;11;2027-06-01;P01-E8
+2000001536872;Tostadas 450 g;Mi Despensa;Panadería;Panificadora Aragonesa;ud;3.15;3.86;10;120;30;2027-02-25;P04-E6
+2000001537244;Pechuga de pollo pack familiar;Doña Pilar;Carnes;Cárnicas Moncayo;kg;9.03;10.60;10;13;20;2027-01-20;P06-E3
+2000001537619;Yogur natural 500 g;Campo Claro;Lácteos;Lácteos del Norte;ud;3.46;4.36;4;151;9;2026-08-13;P01-E3
+2000001537985;Gel de ducha 300 ml;Valdeoro;Higiene;Higiénicos Levante;ud;5.75;8.45;21;71;10;;P10-E5
+2000001538357;Cerveza rubia 50 cl;Sierra Azul;Bebidas;Distribuciones Ebro;ud;1.22;2.00;21;36;13;2027-09-20;P02-E1
+2000001538722;Queso fresco pack 4;Mi Despensa;Lácteos;Lácteos del Norte;ud;2.54;4.10;4;193;25;2027-04-09;P01-E3
+2000001539095;Pan integral 600 g;Brisa;Panadería;Panificadora Aragonesa;ud;2.35;3.54;10;174;6;2027-02-16;P04-E3
+2000001539460;Tónica 50 cl;Campo Claro;Bebidas;Distribuciones Ebro;ud;2.67;4.51;21;130;7;2028-07-25;P02-E4
+2000001539835;Bolsas de basura 750 ml;La Ribera;Limpieza;Higiénicos Levante;ud;6.69;7.83;21;191;16;;P09-E6
+2000001540206;Pechuga de pollo al corte;El Molino;Carnes;Cárnicas Moncayo;kg;11.25;16.31;10;74;15;2027-01-21;P06-E1
+2000001540572;Leche entera 200 g;Doña Pilar;Lácteos;Lácteos del Norte;ud;5.12;7.92;4;51;27;2027-05-18;P01-E6
+2000001540947;Pizza de jamón 600 g;Mi Despensa;Congelados;Frío Pirineos;ud;8.56;13.31;10;88;16;2027-05-17;P07-E8
+2000001541319;Patata extra;Doña Pilar;Frutas y verduras;Huerta del Jalón;kg;3.15;4.44;4;132;7;2027-01-19;P05-E8
+2000001541685;Zanahoria granel;La Ribera;Frutas y verduras;Huerta del Jalón;kg;4.67;6.03;4;182;14;2027-01-13;P05-E5
+2000001542057;Macarrones 250 g;El Molino;Despensa;Alimentación Ibérica;ud;1.99;2.87;10;137;28;2027-09-06;P08-E1
+2000001542422;Suavizante 500 ml;El Molino;Limpieza;Higiénicos Levante;ud;5.82;8.87;21;189;17;;P09-E5
+2000001542798;Tónica 1,5 L;Campo Claro;Bebidas;Distribuciones Ebro;ud;1.22;1.71;21;92;11;2027-08-04;P02-E5
+2000001543160;Café molido 250 g;La Ribera;Despensa;Alimentación Ibérica;ud;3.79;5.44;10;57;16;2028-01-08;P08-E7
+200000154;Carne picada mixta bandeja 300 g;Brisa;Carnes;Cárnicas Moncayo;kg;6.84;9.90;10;151;24;2027-01-12;P06-E2
+2000001543900;Menestra 1 kg;Mi Despensa;Congelados;Frío Pirineos;ud;5.43;8.43;10;170;6;2027-06-25;P07-E1
+2000001544273;Pera malla 2 kg;Mi Despensa;Frutas y verduras;Huerta del Jalón;kg;1.98;2.86;4;77;24;2027-01-16;P05-E2
+2000001544648;Tónica 2 L;Campo Claro;Bebidas;Distribuciones Ebro;unidades;1.61;2.12;21;193;24;2028-06-05;P02-E2
+2000001545010;Cerveza tostada 1 L;Mi Despensa;Bebidas;Distribuciones Ebro;ud;1.27;1.91;21;7;28;2027-09-07;P02-E5
+2000001545386;Zanahoria bandeja 500 g;Campo Claro;Frutas y verduras;Huerta del Jalón;kg;3.98;5.46;4;10;23;2027-01-19;P05-E6
+2000001545751;Patata malla 2 kg;Valdeoro;Frutas y verduras;Huerta del Jalón;kg;3.72;5.92;4;89;18;2027-01-08;P05-E6
+2000001546123;Magdalenas 600 g;El Molino;Panadería;Panificadora Aragonesa;ud;2.25;3.12;10;32;5;2027-01-07;P04-E6
+2000001546499;Magdalenas 600 g;Brisa;Panadería;Panificadora Aragonesa;ud;1.43;2.26;10;81;13;2027-01-07;P04-E8
+2000001546864;Pasta de dientes pack 4;Brisa;Higiene;Higiénicos Levante;ud;5.76;6.96;21;49;13;;P10-E7
+2000001547236;Pan integral pack 6;Sierra Azul;Panadería;Panificadora Aragonesa;ud;3.09;4.31;10;120;15;2027-01-24;P04-E4
+2000001547601;Chuletas de cordero bandeja 1 kg;Sierra Azul;Carnes;Cárnicas Moncayo;kg;7.99;13.30;10;182;7;2027-01-18;P06-E2
+2000001547977;Patata bandeja 500 g;Valdeoro;Frutas y verduras;Huerta del Jalón;kg;4.55;6.17;4;90;5;2027-01-09;P05-E8
+20000015483;Desodorante 75 ml;La Ribera;Higiene;Higiénicos Levante;ud;2.66;3.83;21;188;24;;P10-E6
+2000001548714;Garbanzos cocidos 800 g;Doña Pilar;Conservas;Conservas Cantábrico;ud;4.29;6.72;10;154;9;2028-08-23;P03-E5
+2000001549087;Desodorante 300 ml;Brisa;Higiene;Higiénicos Levante;ud;5.71;7.70;21;114;18;;P10-E4
+2000001549452;Manzana granel;Campo Claro;Frutas y verduras;Huerta del Jalón;kg;4.76;7.90;4;181;28;2027-01-17;P05-E6
+2000001549827;Lejía 750 ml;Sierra Azul;Limpieza;Higiénicos Levante;ud;4.91;7.13;21;156;13;;P09-E5
+2000001550199;Cerveza tostada 1 L;Brisa;Bebidas;Distribuciones Ebro;ud;2.42;4.07;21;10;5;2028-09-01;P02-E1
+2000001550564;Jabón de manos pack 4;El Molino;Higiene;Higiénicos Levante;ud;1.76;2.59;21;108;7;;P10-E3
+2000001550939;Espárragos blancos 200 g;Doña Pilar;Conservas;Conservas Cantábrico;ud;3.15;5.10;10;149;6;2028-12-10;P03-E1
+2000001551301;Bizcocho 450 g;Sierra Azul;Panadería;Panificadora Aragonesa;ud;4.00;5.46;10;178;20;2027-01-31;P04-E3
+2000001551677;Cebolla bandeja 500 g;Mi Despensa;Frutas y verduras;Huerta del Jalón;kg;2.45;3.35;4;132;13;2027-01-07;P05-E7
+2000001552049;Jabón de manos 75 ml;Valdeoro;Higiene;Higiénicos Levante;ud;1.17;1.72;21;118;14;;P10-E4
+2000001552414;Pera bandeja 500 g;El Molino;Frutas y verduras;Huerta del Jalón;kg;4.07;6.66;4;16;27;2027-01-24;P05-E4
+2000001552780;Espaguetis 1 kg;Valdeoro;Despensa;Alimentación Ibérica;ud;6.77;10.75;10;111;6;2027-10-29;P08-E7
+2000001553152;Refresco de cola 50 cl;La Ribera;Bebidas;Distribuciones Ebro;ud;5.54;9.09;21;142;27;2028-09-16;P02-E4
+2000001553527;Harina de trigo pack 3;Campo Claro;Despensa;Alimentación Ibérica;ud;2.65;4.35;10;3;7;2029-05-31;P08-E3
+2000001553893;Arroz redondo 250 g;Brisa;Despensa;Alimentación Ibérica;ud;2.13;3.23;10;129;17;2028-07-03;P08-E3
+2000001554265;Merluza en filetes 1 kg;Valdeoro;Congelados;Frío Pirineos;ud;5.97;9.50;10;122;13;2028-06-04;P07-E7
+2000001554630;Filetes de ternera bandeja 500 g;Campo Claro;Carnes;Cárnicas Moncayo;kg;14.03;20.38;10;183;17;2027-01-08;P06-E1
